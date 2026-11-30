@@ -35,7 +35,7 @@ function buildNav(header,main){
  const source=el("span","研究动态：正在读取更新日期…");source.id="morning-source-date";
  state.append(cctv,source);header.append(state);
  const actions=el("nav",undefined,"morning-shortcuts");actions.setAttribute("aria-label","晨读快捷入口");
- [["#personal-recommendations","知乎·小红书推荐"],["#morning-journal","今日想法 · 稍后阅读"],["/learn/","进入学习台"],["#morning-highlights","今日重点"],["#morning-updates","研究新讯"],["#morning-learning","每日学习"],["#overview-wrapper","全部报道"],["/research/","研究中心"],["/library/","知识库"]].forEach(([url,label])=>actions.append(internal(url,label)));
+ [["#morning-highlights","新闻重点"],["#overview-wrapper","全部报道"],["#personal-recommendations","社交推荐"],["#morning-journal","随手记"]].forEach(([url,label])=>actions.append(internal(url,label)));
  header.append(actions);
 }
 function reportData(main){
@@ -213,6 +213,9 @@ function renderJournalModule(main){
 function ready(){
  if(!["/","/index.html"].includes(location.pathname))return;
  const main=document.querySelector("body.site-news main");if(!main||document.getElementById("morning-highlights"))return;
+ // Growth-first landing: preserve original report content and scheduled generation.
+ const top=el("section",undefined,"morning-highlights");top.id="growth-home-entry";top.setAttribute("aria-label","知行个人成长入口");const label=el("span","知行 · 个人认知成长","overline");const title=el("h2","先成长，再阅读信息");const copy=el("p","今日重点、思想知识、主动复习、成果与成长反馈集中在同一个工作台。");const nav=el("nav",undefined,"morning-shortcuts");nav.setAttribute("aria-label","成长核心入口");[["/growth/","进入今日工作台 →"],["/growth/#curated","思想知识库"],["/growth/#feedback","成长反馈"],["https://xie-l.github.io/growth/","求索 · 专业成长"]].forEach(([url,name])=>nav.append(internal(url,name)));top.append(label,title,copy,nav);main.prepend(top);
+ const siteNav=document.querySelector(".site-nav");if(siteNav&&!siteNav.querySelector('a[href="/growth/"]'))siteNav.prepend(internal("/growth/","知行工作台"));
  const header=main.querySelector(":scope > header");if(!header)return;
  buildNav(header,main);
  highlights(main,reportData(main));
