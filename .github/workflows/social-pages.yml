@@ -77,6 +77,14 @@ jobs:
           for folder in archive notes reading library social research learn brain journal assets growth; do
             if [ -d "$folder" ]; then cp -R "$folder" site/; fi
           done
+      - name: Separate daily learning homepage from generated news
+        run: |
+          cp index.html site/archive/latest.html
+          cp growth/home.html site/index.html
+          test -s site/growth/daily-open.js
+          grep -q 'id="daily-lesson-slot"' site/index.html
+          grep -q '新闻联播晨读' site/archive/latest.html
+          node --check site/growth/daily-open.js
       - name: 验证个人记录库与首页预览均被打包
         run: test -s site/growth/index.html && test -s site/journal/index.html && test -s site/journal/journal.js && test -s site/journal/data.json && test -s site/assets/morning.js
       - uses: actions/upload-pages-artifact@v3
