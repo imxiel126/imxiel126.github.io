@@ -19,17 +19,23 @@ if sys.argv[1] == "home":
         browser = driver.chromium.launch()
         page = browser.new_page(timezone_id="Asia/Shanghai")
         page.goto("https://xie-l.github.io/", wait_until="domcontentloaded")
+        page.set_default_timeout(8000)
         for card in page.locator("main section").all():
             card_id = card.get_attribute("id")
-            title = card.locator("h2").first.inner_text()
+            heading = card.locator("h2").first
+            if not heading.count():
+                continue
+            title = heading.inner_text()
             if card_id == "news-feed":
                 for tab in card.locator(".news-tab").all():
-                    tab.click()
-                    card.locator(".news-item, .news-status:not(:has(.fa-spinner))").first.wait_for()
-                    section(tab.inner_text(), card.locator("#news-content").inner_text())
+                    label = tab.inner_text()
+                    try:
+                        tab.click()
+                        card.locator(".news-item, .news-status:not(:has(.fa-spinner))").first.wait_for(timeout=8000)
+                        section(label, card.locator("#news-content").inner_text())
+                    except Exception:
+                        section(label, "本栏目暂未取得实时数据，请查看原主页。")
             elif card_id == "site-health":
-                # The monitor is inserted by deferred JS and performs several async checks.
-                # Do not email its initial "正在检测…" placeholder as if it were a report.
                 try:
                     page.wait_for_function("""() => {
                         const box = document.getElementById("site-health");
@@ -37,17 +43,28 @@ if sys.argv[1] == "home":
                         const rows = box && box.querySelector('[aria-live="polite"]');
                         return !!hint && hint.textContent.startsWith("本次检测：")
                             && !!rows && rows.children.length >= 8;
-                    }""", timeout=60000)
+                    }""", timeout=15000)
                     section(title, card.inner_text().split("\n",1)[-1])
                 except Exception:
-                    section(title, "检测未在60秒内完成；请打开科研主页的运行日志查看，不将初始加载状态误报为正常。")
+                    section(title, "运行状态未核实，请查看原主页。")
             else:
-                page.wait_for_function("(id) => !document.getElementById(id).innerText.includes('加载中')", arg=card_id, timeout=30000)
-                section(title, card.inner_text().split("\n",1)[-1])
-        page.locator(".wt-tab").first.wait_for()
+                try:
+                    if card_id:
+                        page.wait_for_function("(id) => { const el = document.getElementById(id); return el && !el.innerText.includes('加载中'); }", arg=card_id, timeout=8000)
+                    body = card.inner_text().split("\n",1)[-1]
+                    section(title, body)
+                except Exception:
+                    section(title, "本栏目暂未取得实时数据，请查看原主页。")
         for city in page.locator(".wt-tab").all():
-            city.click()
-            section(city.inner_text()+"天气", page.locator("#w-weather").inner_text()+"\n"+page.locator("#w-weather-time").inner_text())
+            label = city.inner_text()
+            try:
+                city.click()
+                section(label+"天气", page.locator("#w-weather").inner_text()+"\n"+page.locator("#w-weather-time").inner_text())
+            except Exception:
+                section(label+"天气", "天气数据暂未核实，请查看原主页。")
+        if not parts or all("暂未" in part or "未核实" in part for part in parts):
+            raise ValueError("主页晨报没有可用内容，拒绝投递")
+        section("原始主页", "https://xie-l.github.io/")
         browser.close()
 else:
     url = "https://raw.githubusercontent.com/xie-l/xie-l.github.io/main/data/news.json"
