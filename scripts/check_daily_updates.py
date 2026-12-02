@@ -215,11 +215,8 @@ def main():
     for text in passed:print("OK:",text)
     for text in failed:print("FAILED:",text,file=sys.stderr)
     if failed:
-        try:
-            notify_failure(failed,now)
-            print("Health alert submitted to SMTP service.")
-        except Exception as err:
-            print("Health alert delivery failed:",type(err).__name__,file=sys.stderr)
+        # Health failures remain visible in Actions; never send alert email.
+        print("Health alert email disabled; see Actions logs.")
         return 1
     print("All daily checks passed.")
     return 0
