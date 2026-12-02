@@ -1,10 +1,10 @@
 name: 主页与氢能行业晨报
 on:
   schedule:
-    # 每20分钟补偿一次，覆盖北京时间07:00—08:50。
-    # 07:00/07:20/... 为主页；07:10/07:30/... 为氢能。
-    - cron: '10,30,50 23,0 * * *'
-    - cron: '0,20,40 23,0 * * *'
+    # 每20分钟补偿一次，覆盖北京时间07:13—08:53，避开整点高峰。
+    # 07:13/07:33/... 为主页；07:23/07:43/... 为氢能。
+    - cron: '23,43 23,0 * * *'
+    - cron: '13,33,53 23,0 * * *'
   workflow_dispatch:
     inputs:
       edition:
@@ -19,14 +19,14 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: morning-edition-${{ inputs.edition || (github.event.schedule == '0,20,40 23,0 * * *' && 'home' || 'hydrogen') }}
+  group: morning-edition-${{ inputs.edition || (github.event.schedule == '13,33,53 23,0 * * *' && 'home' || 'hydrogen') }}
   cancel-in-progress: false
 jobs:
   mail:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      EDITION: ${{ inputs.edition || (github.event.schedule == '0,20,40 23,0 * * *' && 'home' || 'hydrogen') }}
+      EDITION: ${{ inputs.edition || (github.event.schedule == '13,33,53 23,0 * * *' && 'home' || 'hydrogen') }}
       RETRY_PENDING: ${{ inputs.retry_pending || false }}
     steps:
       - uses: actions/checkout@v4
