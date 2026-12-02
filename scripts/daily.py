@@ -12,7 +12,7 @@ import sys
 from email.message import EmailMessage
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 
 from report_mail_utils import add_report_footer, make_report_id, make_report_subject
 
@@ -33,7 +33,7 @@ class Listings(HTMLParser):
         if tag != "a":
             return
         a = dict(attrs)
-        url = a.get("href", "")
+        url = urljoin("https://tv.cctv.com/", a.get("href", ""))
         if url.startswith("//"):
             url = "https:" + url
         if url.startswith("http://tv.cctv.com/"):
@@ -41,7 +41,7 @@ class Listings(HTMLParser):
         parsed = urlsplit(url)
         if parsed.scheme == "https" and parsed.netloc == "tv.cctv.com" and re.fullmatch(
                 rf"/{day:%Y/%m/%d}/VIDE[A-Za-z0-9]+\.shtml", parsed.path):
-            self.anchor = (url, a.get("title", ""), [])
+            self.anchor = ("https://tv.cctv.com" + parsed.path, a.get("title", ""), [])
         else:
             self.anchor = None
 
@@ -60,7 +60,11 @@ class Listings(HTMLParser):
 
 
 def full_program(title):
-    return "新闻联播" in title and stamp in title and bool(re.search(r"19[:：]00", title))
+    normalized = re.sub(r"\s+", "", title)
+    dates = (stamp, day.isoformat(), day.strftime("%Y/%m/%d"),
+             f"{day.year}年{day.month}月{day.day}日", day.strftime("%Y年%m月%d日"))
+    return ("新闻联播" in normalized and any(d in normalized for d in dates)
+            and bool(re.search(r"19[:：]00|完整版|完整节目", normalized)))
 
 
 def get_listings():
