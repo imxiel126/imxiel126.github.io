@@ -99,6 +99,198 @@
   "news": [
     {
       "type": "energy",
+      "title": "为何膜技术在氢能规模化进程中不可或缺-能源电力 - 至顶网",
+      "date": "2026-12-04",
+      "summary": "为何膜技术在氢能规模化进程中不可或缺-能源电力 至顶网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zcndRcXB4SlBpQjY3YTZkMUFFWlloUlJGWlJiLUhmZ0cwN1daVTBsZHd2YTlDclNBcWZETnA4WlpmMHpfbzlOQ0RpWnR1bnY5ak1KUHk5UEE5VnlTbGFKbHFVSQ?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "特朗普再次未能阻止海上风力涡轮机的建设",
+      "date": "2026-12-04",
+      "summary": "After blowing hard against the offshore wind industry since taking office last year, US President Donald Trump is suddenly changing his tune with the signing of the new BAAJA bill. What gives? The post Trump Fails To Fight Offshore Wind Turbines, Again appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/"
+    },
+    {
+      "type": "energy",
+      "title": "炙手可热的地热初创公司TerraWave不再低调行事",
+      "date": "2026-12-04",
+      "summary": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/"
+    },
+    {
+      "type": "energy",
+      "title": "多户型住宅楼宇内部的表后储能——成功的一年",
+      "date": "2026-12-04",
+      "summary": "In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of manufacturing in the United States, energy storage inside residential buildings, and fire safety concerns",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/"
+    },
+    {
+      "type": "energy",
+      "title": "Sustainability Partners开始交付新墨西哥州交通部订购的130辆电动汽车",
+      "date": "2026-12-04",
+      "summary": "Sustainability Partners (SP), a Public Benefit Company, announced today that the New Mexico Department of Transportation (NMDOT) executed its first order of 130 vehicles through SP’s Electric Vehicles as a Service™ (EVaaS) model. SP has delivered the first 30 vehicles and is building out the c",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/sustainability-partners-begins-delivery-of-130-electric-vehicles-ordered-by-new-mexico-dot/"
+    },
+    {
+      "type": "energy",
+      "title": "从太阳能EBOS到快速部署的电力：Voltage Energy应对不断变化的基础设施挑战",
+      "date": "2026-12-04",
+      "summary": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across utility-scale solar and emerging mission-critical applications. TIMBERLAKE, N.C. —",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/"
+    },
+    {
+      "type": "energy",
+      "title": "Solstice项目为当地业主提供更多获得零成本太阳能的机会",
+      "date": "2026-12-04",
+      "summary": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewab",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/"
+    },
+    {
+      "type": "energy",
+      "title": "Artisanal PV 构想末日碉堡的太阳能车棚配置",
+      "date": "2026-12-04",
+      "summary": "In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsoft, to name just a few. The institutions, organizations, and companies affected were quick to attribute",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/"
+    },
+    {
+      "type": "hydrogen",
+      "title": "意大利Simplifhy向亚洲发运120千瓦AEM电解槽设备",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-s-simplifhy-ships-120kw-aem-electrolyser-equipment-to-asia-after-four-month-build"
+    },
+    {
+      "type": "hydrogen",
+      "title": "随着日本的氢能动脉概念进入核心阶段，东京公布了管道计划",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/11/30/h2/tokyo-lays-out-pipeline-plans-as-japan-s-hydrogen-artery-concept-moves-to-its-core"
+    },
+    {
+      "type": "hydrogen",
+      "title": "VIVIFY Technology委任DNV和Airborne Labs International独立验证Pulsar™氢能技术",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/vivify-technology-names-dnv-and-airborne-labs-international-to-independently-validate-pulsar-hydrogen-technology"
+    },
+    {
+      "type": "hydrogen",
+      "title": "现代钢铁与KHNP签署CCUS和清洁氢能技术合作谅解备忘录",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/hyundai-steel-signs-mou-with-khnp-for-ccus-and-clean-hydrogen-technology-cooperation"
+    },
+    {
+      "type": "hydrogen",
+      "title": "德国将于12月9日开设两座氢气加注站，为35辆燃料电池巴士提供支持",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/01/electrolyzer/germany-to-open-two-hydrogen-refuelling-stations-on-december-9-to-support-35-fuel-cell-buses"
+    },
+    {
+      "type": "hydrogen",
+      "title": "氢气生产商Hycamite荣获欧洲EIT创业奖",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/hydrogen-producer-hycamite-wins-european-eit-venture-award"
+    },
+    {
+      "type": "hydrogen",
+      "title": "随着氢能卡车市场进入政策调整期，中国燃料电池汽车销量暴跌65%",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/china-s-fuel-cell-vehicle-sales-collapse-65-percent-as-hydrogen-truck-market-enters-policy-reset"
+    },
+    {
+      "type": "hydrogen",
+      "title": "燃料电池和氢能协会任命Andy Marsh为董事会主席",
+      "date": "2026-12-03",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/fuel-cell-and-hydrogen-energy-association-appoints-andy-marsh-as-board-chair"
+    },
+    {
+      "type": "papers",
+      "title": "EvEgoIMU：基于事件的以自我为中心的惯性 3D 人体动作捕捉",
+      "date": "2026-12-03",
+      "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06320v1"
+    },
+    {
+      "type": "papers",
+      "title": "分而治之，加速处理：利用源语言-目标语言不对称性实现高效视频编辑",
+      "date": "2026-12-03",
+      "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06310v1"
+    },
+    {
+      "type": "papers",
+      "title": "用于视觉-语言-行动模型中故障预测的内省特征",
+      "date": "2026-12-03",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states,",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06308v1"
+    },
+    {
+      "type": "papers",
+      "title": "强凸最大函数的次微分下降法：常数步长、两阶段收敛速率和度量缩放",
+      "date": "2026-12-03",
+      "summary": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an app",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06278v1"
+    },
+    {
+      "type": "papers",
+      "title": "退化场景中 RGB-D 高斯斑点 SLAM 的聚类稳健信息融合",
+      "date": "2026-12-03",
+      "summary": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis and additional constr",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06255v1"
+    },
+    {
+      "type": "papers",
+      "title": "通过爆炸探测普通黑洞",
+      "date": "2026-12-03",
+      "summary": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen,",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06246v1"
+    },
+    {
+      "type": "papers",
+      "title": "更少的猜测，更昂贵的猜测：格罗弗算法对密码破解的实际影响",
+      "date": "2026-12-03",
+      "summary": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requir",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06234v1"
+    },
+    {
+      "type": "papers",
+      "title": "端到端 LeVJEPA 预训练的缩放定律：计算和数据高效的表征学习",
+      "date": "2026-12-03",
+      "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06223v1"
+    },
+    {
+      "type": "energy",
       "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
@@ -107,195 +299,11 @@
     },
     {
       "type": "energy",
-      "title": "宁德时代和Octopus希望卡车车队停止购买电池",
+      "title": "关于2026年两党《美国负担能力与就业法案》的5个须知事项",
       "date": "2026-12-03",
-      "summary": "The first UK battery-swapping hubs from Octopus Energy and CATL’s Swaptopus venture are planned for 2027. Swapping a depleted pack for a charged one in minutes is the obvious attraction. The larger proposition is that freight operators could buy the truck and purchase battery access and electr",
+      "summary": "American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure faster. President Trump just signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)",
       "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/"
-    },
-    {
-      "type": "energy",
-      "title": "夏威夷进口燃料以补充其唯一的炼油厂",
-      "date": "2026-12-03",
-      "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren’t just critical for supplying the state—they also move transportation fuels between islands",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/"
-    },
-    {
-      "type": "energy",
-      "title": "2026 年行程回顾：与 Waymo 一起回顾您的这一年",
-      "date": "2026-12-03",
-      "summary": "2026 wasn’t just a year of miles—it was a year of moments. We danced through Miami with Camila Cabello, rolled into Halloween with Christina Aguilera, ferried soccer fans during the first autonomous World Cup, and cheered alongside San Francisco for the WNBA Champion Valkyries. But the real story of",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/"
-    },
-    {
-      "type": "energy",
-      "title": "投资者表示，柴油不再是卡车运输的未来",
-      "date": "2026-12-03",
-      "summary": "Investors call on the EU to maintain current truck CO2 reduction targets to ensure the competitivenes of Europe’s trucking industry under increasing global competition. Investors managing a collective €1 trillion in assets are urging the European Commission to protect its existing heavy-duty CO2 red",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/"
-    },
-    {
-      "type": "energy",
-      "title": "对货运增长的误解",
-      "date": "2026-12-03",
-      "summary": "Arie Bleijenberg breaks down one of the biggest misconceptions in thinking about transport. Cheaper transport is the main cause of the growth in freight transport. Low transport prices make it possible that supply chains cover large geographical areas, which in many cases span the entire globe. Take",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/"
-    },
-    {
-      "type": "energy",
-      "title": "别管安塔利亚了：伦敦才是欧盟真正需要坚持立场的地方",
-      "date": "2026-12-03",
-      "summary": "William Todts explains why sometimes leadership means stepping away from a bad deal COPs are important. We need ambitious global goals. But the looks on the faces of exhausted EU delegates at the end of gruelling negotiations in Turkey said it all. Instead of making meaningful progress, the EU found",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/"
-    },
-    {
-      "type": "energy",
-      "title": "VEEF漏洞：一辆虚假的清洁汽车",
-      "date": "2026-12-03",
-      "summary": "How the EU intends to deceive consumers by labelling combustion cars running on biofuels as ‘zero-emission’. The EU car CO₂ targets are delivering record electric car sales and a wave of affordable models. However, current political compromises on the car CO₂ negotiations propose to create a new com",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/the-veef-loophole-a-fake-clean-car/"
-    },
-    {
-      "type": "energy",
-      "title": "热水，做得好：认识2026年先进热水器卓越奖获奖者",
-      "date": "2026-12-03",
-      "summary": "Heat pump water heaters (HPWHs) use 75% less energy than conventional water heaters, cutting energy use, long-term costs, and emissions while still meeting hot water needs. The Advanced Water Heating Initiative’s (AWHI) 2026 Excellence in Advanced Water Heating Awards celebrated the individuals and",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/"
-    },
-    {
-      "type": "hydrogen",
-      "title": "经过氢能改造的麦赛福格森MF 6S拖拉机发动机通过台架试验",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/28/h2/massey-ferguson-mf-6s-tractor-engine-passes-bench-tests-after-hydrogen-conversion"
-    },
-    {
-      "type": "hydrogen",
-      "title": "中国氢能发展推动现代汽车广州研发和生产基地",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/china-s-hydrogen-push-lifts-hyundai-motor-s-guangzhou-r-and-d-and-production-base"
-    },
-    {
-      "type": "hydrogen",
-      "title": "韩国氢能汽车保有量接近5万辆",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/fuel-cells/south-korea-s-hydrogen-vehicle-fleet-nears-50-000"
-    },
-    {
-      "type": "hydrogen",
-      "title": "随着氢动力iX5即将上市，宝马首席执行官表示内燃机将在2035年后继续发挥作用",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/bmw-ceo-keeps-combustion-engines-in-play-beyond-2035-as-hydrogen-ix5-launch-nears"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Amey和国家公路管理局试用氢动力现场能源解决方案",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/29/electrolyzer/amey-and-national-highways-trial-hydrogen-powered-site-energy-solution"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Creos表示，17公里萨尔兰氢气管道的建设仍在按计划进行",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/h2/creos-says-construction-of-17km-saarland-hydrogen-pipeline-remains-on-schedule"
-    },
-    {
-      "type": "hydrogen",
-      "title": "PowerCell与LH2 Shipping签署价值7300万瑞典克朗的后续合同，为其再提供两艘氢动力船舶",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/clean-energy/powercell-signs-sek-73-million-follow-on-contract-with-lh2-shipping-for-two-additional-hydrogen-powered-vessels"
-    },
-    {
-      "type": "hydrogen",
-      "title": "SinoHytec详细说明采购定价管控措施，成本加成加价上限为30%",
-      "date": "2026-12-02",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/sinohytec-details-procurement-pricing-controls-with-cost-plus-mark-up-capped-at-30-percent"
-    },
-    {
-      "type": "papers",
-      "title": "对我们银河系进行不依赖于架构的逐星级E级模拟",
-      "date": "2026-12-02",
-      "summary": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve in",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04351v1"
-    },
-    {
-      "type": "papers",
-      "title": "双条件架构：一种用于优化多时域需求预测的混合神经方法",
-      "date": "2026-12-02",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forec",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04348v1"
-    },
-    {
-      "type": "papers",
-      "title": "使用PYTHIA8-PDF2ISR在低-$p_\\mathrm{T}$ Drell-Yan产生过程中的固有横向动量和软初态辐射",
-      "date": "2026-12-02",
-      "summary": "The low transverse-momentum spectrum of Drell-Yan lepton pairs provides a sensitive probe of intrinsic partonic transverse momentum and soft-gluon radiation from the initial state. In this contribution, we investigate their interplay using PYTHIA8-PDF2ISR, which implements the Parton Branching (PB)",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04343v1"
-    },
-    {
-      "type": "papers",
-      "title": "SpatialDarwin：利用进化进行空间推理",
-      "date": "2026-12-02",
-      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether a",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04338v1"
-    },
-    {
-      "type": "papers",
-      "title": "原生自回归少步视频扩散模型",
-      "date": "2026-12-02",
-      "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04334v1"
-    },
-    {
-      "type": "papers",
-      "title": "盖亚DR4黑洞形成中星团动力学效应的证据",
-      "date": "2026-12-02",
-      "summary": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inf",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04307v1"
-    },
-    {
-      "type": "papers",
-      "title": "置换进化调谐可改善蛋白质语言建模，以预测变异效应",
-      "date": "2026-12-02",
-      "summary": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04304v1"
-    },
-    {
-      "type": "papers",
-      "title": "一种基于微观结构的非线性共振动力学和颗粒岩石缓慢恢复的连续介质模型",
-      "date": "2026-12-02",
-      "summary": "Granular rocks and microcracked solids exhibit pronounced nonlinear mesoscopic elastic behavior at dynamic strain amplitudes exceeding 10^-6}, characterized by amplitude-dependent resonance frequency softening, asymmetric peak bending, recoverable hysteresis, and slow recovery following dynamic cond",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04299v1"
+      "url": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/"
     },
     {
       "type": "energy",
@@ -331,6 +339,14 @@
     },
     {
       "type": "energy",
+      "title": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 - 至顶网",
+      "date": "2026-12-01",
+      "summary": "基特·卡森电力合作社借氢能延续太阳能成功-能源电力 至顶网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMzlYWUY0TUI5UTNvRldwejVxODJJTUR4Vl9iWjBZU2g4bkNNanAzeG14c2lHeXpzdUFFeWFPT0JfNTVNQWdod2NlSGZDa3NhejVUY093TW9ZcnVYWlRhYTcxTQ?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电",
       "date": "2026-11-30",
       "summary": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
@@ -339,19 +355,19 @@
     },
     {
       "type": "energy",
-      "title": "品牌强度“AAA-级”！“青氢一号”入选央企品牌引领行动实践成果！ - 世纪新能源网",
-      "date": "2026-11-30",
-      "summary": "品牌强度“AAA-级”！“青氢一号”入选央企品牌引领行动实践成果！ 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04c2RHUFFETnYzeWtFUUdxemo4MFN1a0FPLXk1WDB5Rm5lemFyemw0VGNMNERxWlQySHhxb1BPV0tfOFdJQXJXc3d4cFlLc1ZMZTNGWg?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
       "date": "2026-11-30",
       "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
-      "source": "国家能源局",
+      "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KV05tLW1mZG5zNlp6NE96dEIwNmh1RWZTcnFQeVhTYnh0YW1ncXlIWno5dlY1X19rbmtmUFdJUlhrQS1hR1d4VDUzamZXZGRYSHpPQw?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "瓦锡兰推出首个大型氢能发电厂 - Mining Review Africa",
+      "date": "2026-11-28",
+      "summary": "瓦锡兰推出首个大型氢能发电厂 Mining Review Africa",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGI3T2cxY3VaeEE1WG9IZ0R6eWJIcHZvdGM4dk92TElwNGNna0xhREpIOFRvMVZidWVhc3VHUkY4UlEzX1RsWnNxZVFQTGJYM1R0RHpoTlRBUnV6aGlWM1NPQ3h1TTNfMGd1a2w2VUxocVM5U2V3VXhad3VYNG01WmV3TVBhdEpjQkZKemlwZzFDU3NmNVZ1TVdoX1hxVlJlSGfSAaoBQVVfeXFMTlcwVWVPNU50cUN5RzZpdmxDRjJ5NmhsTmhBUEd6RmVZY3FjWkdSblY2bW1nNUkxcWtRdnZpeUc4OUJKYlROeDVxc3NvZ19ZbUFMZURKcDNReXBZaTVya2Q3SEZ5X0JITnliQ0hkTVZsd1czUzJrcVlkMmN4QzZCN2o1Mk1IakR0bmd4UTdCcTkycTh4WGhSR2p5UzYydlV4eG1iQjd5MFgxLVE?oc=5"
     },
     {
       "type": "energy",
@@ -363,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "调控质子转移以实现从空气中稳定、高效地捕获CO 2",
+      "title": "调控质子转移以实现从空气中稳定、高效地捕获反应性CO 2",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
       "source": "Nature Energy",
@@ -386,6 +402,14 @@
       "url": "https://www.nature.com/articles/s41560-026-02174-8"
     },
     {
+      "type": "energy",
+      "title": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 - 21财经",
+      "date": "2026-11-14",
+      "summary": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 21财经",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTktV0tlR2hxSElmMXUycnA3VW5zRkpyaWlYcWRROGhOTTZqR1dQb3g3MUxTVEF1T1E4ak9pM2dTNmM0LVhadFJ0MXllTEpXd1RZNGVsWjFfMklPaEppTEs4YlhEelhhX1N5R0czUUc1VzNtRzJEaExDeTV5VkdHYmtVcW81TjB0V0dUQTBqYw?oc=5"
+    },
+    {
       "type": "policy",
       "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
       "date": "2026-11-10",
@@ -400,6 +424,22 @@
       "summary": "氢能周报|国家能源局发布2026年第5号公告，一大批氢能、氢基燃料领域核心装备上榜；9个氢能项目动态…… 碳索氢能网",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xZHJ2V3F3OG02ek12bGs1bW5yWUdEaWtIMkZueEpob05kaXpYWU8wOWE5QzZNZkY2eDF5QWdsQTQ0WFN3c2ZKQ2tySl9YZGlheXZYWGFhSG1IU1U2UVRv?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
+      "date": "2026-11-06",
+      "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 - 国际新能源网",
+      "date": "2026-10-28",
+      "summary": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 国际新能源网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZVl2TGxsM1NlVmkzUGRhbVkwVTFFSEkwYm1faGJMRkcwMmhMNjQ0ZzdKX21MdTZCNGJnYVFwalFwVWpXUE95azJydGp2S2JhVzh0TXVNOHJzcXptZkJtek1QY2hvNFZy?oc=5"
     },
     {
       "type": "energy",
@@ -458,14 +498,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUGR3cEs0b1pkMV84cWJNUXYzRU5LVEtFd3J0RVFBRjJzTnNLOEVXUVZldHhqcGppQ2Y5TUlhbDZwWFB3aW9OWFhuenNCZ0M5Vmg2VDV3S01zaWJid2RN?oc=5"
     },
     {
-      "type": "energy",
-      "title": "第十届国际氢能与燃料电池汽车大会举办 - 中国科学技术协会",
-      "date": "2026-06-12",
-      "summary": "第十届国际氢能与燃料电池汽车大会举办 中国科学技术协会",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZndNTTJ1aWduV2VIQ1E3OVMtbkV3ZWlmUVlRNzl1aTR1M3BFdDg5TzlmUzVpd1hxbmc2VjVrZ3ZHN1B6ZmxvLVRiZnRnMEpqRVNaMHMzRUZKQUw3R2ZRb0VrUThZUjJaYUJNMm8tR090QUloVkhyTDN6Sk1oSHAtWHNrMndaeHlCN2c?oc=5"
-    },
-    {
       "type": "policy",
       "title": "绿电直连进入“一对多”共享时代 - 人民日报",
       "date": "2026-05-25",
@@ -483,51 +515,11 @@
     },
     {
       "type": "policy",
-      "title": "绿电直连开启“拼单”模式：零碳园区加速落地，中小企业共享绿电红利 - ThePaper.cn",
-      "date": "2026-05-20",
-      "summary": "绿电直连开启“拼单”模式：零碳园区加速落地，中小企业共享绿电红利 ThePaper.cn",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3eVA4bksyNGlwVTEybWd0dVNXUC02aXlQWnNKS3N6b3V4Q0Iya3NaR2UzMGdxVEN0bDhyZ0E0VVc1R0IyZ3k2eGV5SFVsSkRQLU8wcE16LW5VbHB5bjhqZw?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-      "date": "2026-04-27",
-      "summary": "国家能源局新闻发布会文字实录 国家能源局",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2J2T2ljR19GSFVOUnQ4dlJmeTA1d19PY0JSbElvSlJrYmU3Q3g1RnVqbWphODVTaEtaYnNWWVZOb2ZDRlc3RmItZlRZX05adEFaWTQ5RmkxUU5Fb0NkZ3ZMLVNIYkhUWjVjNEhLZ05iVFNOZ0FERzd2dw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局新闻发布会文字实录 - 中国能源新闻网",
-      "date": "2026-04-27",
-      "summary": "国家能源局新闻发布会文字实录 中国能源新闻网",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VkFSUVBGeW8xOTRmS1JSbkNIWmNZUjgySkgzbnhKaWg0MlBXR1h0Tm96cEtEeGRKWUpFQlA2TFNfSzNldTB2dG1MMTVGZnZhV0hxVjBMd0RkOU9Ra0ZnZmNNTHJKbW9RTk1Lc0dQRXU?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
       "date": "2026-04-15",
       "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "绿氢：新兴的能源载体（院士讲科普） - 人民日报",
-      "date": "2026-03-21",
-      "summary": "绿氢：新兴的能源载体（院士讲科普） 人民日报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LRTd0X2hKTW1FMTJVNVFnTWZTdVpzSnQxd0FVYl9vaWxsMU1qZmRRUVpWajF6RVVtTzVRQkJkWFU0M2QwaVppcXhGM2xoZzZfSzBmOTNoZGcxZEdNc2pOWnFDLXpHeEpWWWlvc2JVejdLc2JTRnlGYnlPaEpnSXM?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "共探未来引擎丨未来能源：推进能源体系“质”的跃升 - 新华网",
-      "date": "2026-03-11",
-      "summary": "共探未来引擎丨未来能源：推进能源体系“质”的跃升 新华网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlVUZRekRuMlU3Yk1FenhDaDZJRl83SE9sZ3ZHemlHRGxQd25EUWR5WnJQVFhaN1ZkSXRBSl9VdHBteWJ6V3kzcmVLVUowelpEMWlFN0RfVzZ3WjFmcVlneGt4T0xkMUpIVVdRaU51TnljUFo1LVpB?oc=5"
     },
     {
       "type": "policy",
@@ -536,6 +528,14 @@
       "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
+      "date": "2026-01-30",
+      "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-04T07:49:02+00:00"
+  "synced_at": "2026-12-04T20:42:07+00:00"
 }
