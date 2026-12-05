@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-04T04:52:15.427745+00:00",
+  "updated": "2026-12-05T09:12:06.200302+00:00",
   "books": [
     {
       "id": "41807702",
@@ -1203,7 +1203,7 @@
       "id": "3300050500",
       "type": "ebook",
       "title": "实现自我：神经症与人的成长（西方心理学大师经典译丛）",
-      "author": "卡伦·霍妮",
+      "author": "[美]卡伦·霍妮",
       "cover": "https://cdn.weread.qq.com/weread/cover/98/cpplatform_k6psykolnkxjpkm5zzwcmu/t6_cpplatform_k6psykolnkxjpkm5zzwcmu1677491179.jpg",
       "link": "https://weread.qq.com/web/reader/04a32260813ab7a3ag010a54",
       "category": "心理-心理学研究",
@@ -9704,34 +9704,36 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 14028,
-      "days": 5,
-      "averageSeconds": 2805,
+      "seconds": 18654,
+      "days": 6,
+      "averageSeconds": 3109,
       "readTimes": {
         "1795968000": 4687,
         "1796054400": 5648,
         "1796140800": 1633,
         "1796227200": 1432,
-        "1796313600": 628
+        "1796313600": 3017,
+        "1796400000": 2237
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 9341,
-      "days": 4,
-      "averageSeconds": 2335,
+      "seconds": 13967,
+      "days": 5,
+      "averageSeconds": 2793,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1633,
         "1796227200": 1432,
-        "1796313600": 628
+        "1796313600": 3017,
+        "1796400000": 2237
       },
       "categories": []
     },
     "annually": {
-      "seconds": 1292146,
-      "days": 279,
-      "averageSeconds": 3822,
+      "seconds": 1296772,
+      "days": 280,
+      "averageSeconds": 3825,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9744,7 +9746,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 9341
+        "1796054400": 13967
       },
       "categories": [
         {
@@ -9774,8 +9776,8 @@
       ]
     },
     "overall": {
-      "seconds": 3444503,
-      "days": 792,
+      "seconds": 3449129,
+      "days": 793,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9786,7 +9788,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1292146
+        "1767196800": 1296772
       },
       "categories": [
         {
