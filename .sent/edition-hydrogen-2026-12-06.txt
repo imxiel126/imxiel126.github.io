@@ -1,4 +1,5 @@
 report_id=hydrogen-20261206
-status=pending
-claim_id=47606009249-1
-claimed_at=2026-12-06T04:00:20Z
+status=smtp_accepted
+smtp_accepted_at=2026-12-06T04:00:26Z
+smtp_accepted_recipients=1
+final_delivery=unverified
