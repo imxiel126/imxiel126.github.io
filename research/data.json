@@ -99,7 +99,23 @@
   "news": [
     {
       "type": "energy",
-      "title": "非洲不断发展的电动摩托车制造行业正在推动当地零部件的贡献增加，创造急需的就业机会，并降低骑行者的成本",
+      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+      "date": "2026-12-06",
+      "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million). Once again, BEVs (+17% YoY) and ...",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/"
+    },
+    {
+      "type": "energy",
+      "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+      "date": "2026-12-06",
+      "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase year over year (YoY). By comparison, in October 2025, the BEV share was 21%…. Not bad, eh? ...",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/"
+    },
+    {
+      "type": "energy",
+      "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
       "date": "2026-12-05",
       "summary": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of ca",
       "source": "CleanTechnica",
@@ -107,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "欧洲耗资2800万欧元的氢能卡车试验姗姗来迟、利用不足，且商业测试失败",
+      "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
       "date": "2026-12-05",
       "summary": "Europe’s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persist",
       "source": "CleanTechnica",
@@ -115,7 +131,7 @@
     },
     {
       "type": "energy",
-      "title": "Motional 自动驾驶出租车现已在拉斯维加斯通过优步平台提供全无人驾驶服务",
+      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
       "date": "2026-12-05",
       "summary": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shoppin",
       "source": "CleanTechnica",
@@ -123,7 +139,7 @@
     },
     {
       "type": "energy",
-      "title": "现代汽车完成蔚山电动汽车工厂的建设，引领未来出行制造创新",
+      "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
       "date": "2026-12-05",
       "summary": "Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles The KRW 2.6 trillion facility will serve as a core manufacturing base for future mobility, helping lead the next phase of electrification Mass production began ..",
       "source": "CleanTechnica",
@@ -131,7 +147,7 @@
     },
     {
       "type": "energy",
-      "title": "蔚来汽车销量下降 5%",
+      "title": "NIO Sales Down 5%",
       "date": "2026-12-05",
       "summary": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest amount) month over month, rising from 34,246 to 34,323. (Deliveries ... [continued] The post NIO Sal",
       "source": "CleanTechnica",
@@ -139,31 +155,15 @@
     },
     {
       "type": "energy",
-      "title": "小鹏汽车销量飙升 63%，打破了此前的单月最佳纪录！",
+      "title": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
       "date": "2026-12-05",
       "summary": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October’s sales were far and away a monthly best ... [continued] The post XPEN",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/"
     },
     {
-      "type": "energy",
-      "title": "驾驶的未来——会像《GTA 6》那样吗？",
-      "date": "2026-12-05",
-      "summary": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over ... [contin",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/"
-    },
-    {
-      "type": "energy",
-      "title": "“土拨鼠日”气候谈判让航运业陷入迷茫",
-      "date": "2026-12-05",
-      "summary": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&E as efforts to adopt a binding global net-zero fr",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/"
-    },
-    {
       "type": "hydrogen",
-      "title": "一个手提箱大小的制氢解决方案",
+      "title": "A Suitcase-Sized Solution to Hydrogen Production",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "下泰晤士河隧道项目部署首批氢动力充电的沃尔沃A40电动运载车",
+      "title": "Lower Thames Crossing Deploys First Volvo A40 Electric Haulers with Hydrogen-Powered Charging",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -179,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Iljin Hysolus斩获420巴氢气管式拖车订单，价值35.6亿韩元（269万美元）",
+      "title": "Iljin Hysolus Secures KRW3.56 Billion (US$2.69 Million) Order for 420-Bar Hydrogen Tube Trailers",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "埃默里希多家公司签署氢能核心网络连接协议",
+      "title": "Emmerich Companies Sign Agreements for Hydrogen Core Network Connections",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -195,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "意大利开始为阿布鲁佐的山区巴士线路建设氢能加注站",
+      "title": "Italy Begins Construction of Hydrogen Refuelling Station for Mountain Bus Routes in Abruzzo",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "将氢能推向极限：GAZOO Racing 将在 2027 年达喀尔拉力赛上迎接“达喀尔 1000 挑战”",
+      "title": "Pushing Hydrogen to the Limit: GAZOO Racing Takes on “Dakar Mission 1000” At Dakar Rally 2027",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -211,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "研究：西班牙陶瓷厂转向使用绿色氢能的成本可能高达每家56万欧元",
+      "title": "Study: Green Hydrogen Switch Could Cost Spanish Ceramic Plants Up to €560,000 Each",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -219,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "一汽解放推出首款J7氢燃料电池牵引车",
+      "title": "FAW Jiefang Rolls Out First J7 Hydrogen Fuel Cell Tractor Unit",
       "date": "2026-12-04",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -227,15 +227,15 @@
     },
     {
       "type": "energy",
-      "title": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 - 世纪新能源网",
+      "title": "为何膜技术在氢能规模化进程中不可或缺-能源电力 - 至顶网",
       "date": "2026-12-04",
-      "summary": "国富氢能ALK+PEM系统落地马来西亚TNB绿氢示范项目 世纪新能源网",
+      "summary": "为何膜技术在氢能规模化进程中不可或缺-能源电力 至顶网",
       "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OUVZwU28zc2YxZklia1lmcGpLSDgwX2VkTlZuYUlLWC1YWXUtSmRaZmFfYllNVEdOUnV0dWF6eEVRTXZIcDNnRzNMMHFtLXJrOE5Mcg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zcndRcXB4SlBpQjY3YTZkMUFFWlloUlJGWlJiLUhmZ0cwN1daVTBsZHd2YTlDclNBcWZETnA4WlpmMHpfbzlOQ0RpWnR1bnY5ak1KUHk5UEE5VnlTbGFKbHFVSQ?oc=5"
     },
     {
       "type": "papers",
-      "title": "EvEgoIMU：基于事件的以自我为中心的惯性 3D 人体动作捕捉",
+      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
       "date": "2026-12-03",
       "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res",
       "source": "arXiv",
@@ -243,7 +243,7 @@
     },
     {
       "type": "papers",
-      "title": "分而治之，加速处理：利用源语言-目标语言不对称性实现高效视频编辑",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
       "date": "2026-12-03",
       "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process",
       "source": "arXiv",
@@ -251,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "用于视觉-语言-行动模型中故障预测的内省特征",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
       "date": "2026-12-03",
       "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states,",
       "source": "arXiv",
@@ -259,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "强凸最大函数的次微分下降法：常数步长、两阶段收敛速率和度量缩放",
+      "title": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
       "date": "2026-12-03",
       "summary": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an app",
       "source": "arXiv",
@@ -267,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "退化场景中 RGB-D 高斯斑点 SLAM 的聚类稳健信息融合",
+      "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes",
       "date": "2026-12-03",
       "summary": "Despite its ability to generate photorealistic scene reconstructions, 3D Gaussian Splatting (3DGS) SLAM still faces challenges in reliable camera tracking in scenes with limited texture or poor geometric structure. Recent approaches address degeneracies through Hessian analysis and additional constr",
       "source": "arXiv",
@@ -275,7 +275,7 @@
     },
     {
       "type": "papers",
-      "title": "通过爆炸来探测普通黑洞",
+      "title": "Probing Regular Black Holes Through Their Explosions",
       "date": "2026-12-03",
       "summary": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen,",
       "source": "arXiv",
@@ -283,7 +283,7 @@
     },
     {
       "type": "papers",
-      "title": "更少的猜测，更昂贵的猜测：格罗弗算法对密码破解的实际影响",
+      "title": "Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking",
       "date": "2026-12-03",
       "summary": "Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requir",
       "source": "arXiv",
@@ -291,7 +291,7 @@
     },
     {
       "type": "papers",
-      "title": "端到端 LeVJEPA 预训练的缩放定律：计算和数据高效的表征学习",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "date": "2026-12-03",
       "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of",
       "source": "arXiv",
@@ -299,7 +299,7 @@
     },
     {
       "type": "energy",
-      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -307,7 +307,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极子",
+      "title": "Orienting molecular dipoles at soft interfaces",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -315,11 +315,19 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
+      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02165-9"
+    },
+    {
+      "type": "energy",
+      "title": "稳石氢能开平制造基地落成庆典暨全球首套大型氢基能源岛产品发布会圆满成功！ - 世纪新能源网",
+      "date": "2026-12-02",
+      "summary": "稳石氢能开平制造基地落成庆典暨全球首套大型氢基能源岛产品发布会圆满成功！ 世纪新能源网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hRGlRMFVFb1FKY0Y4OUc1Qk5ETTVBMmhtcmVEVmZsbjFoQ3BpVzdsSnhDWnRUTzkyMmpGWjFRODhDNTZ6QXAwdGFEOVZsN1BhMHJfVg?oc=5"
     },
     {
       "type": "energy",
@@ -331,23 +339,23 @@
     },
     {
       "type": "energy",
-      "title": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电",
+      "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
       "date": "2026-11-30",
       "summary": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02167-7"
     },
     {
-      "type": "energy",
+      "type": "policy",
       "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
       "date": "2026-11-30",
       "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
-      "source": "Google新闻·能源",
+      "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KV05tLW1mZG5zNlp6NE96dEIwNmh1RWZTcnFQeVhTYnh0YW1ncXlIWno5dlY1X19rbmtmUFdJUlhrQS1hR1d4VDUzamZXZGRYSHpPQw?oc=5"
     },
     {
       "type": "energy",
-      "title": "锂离子的分子锁定可提高钙钛矿太阳能电池的效率和稳定性",
+      "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02173-9 Spiro-OMeTAD is a common hole-transporting material in n–i–p perovskite solar cells but suffers from instabilities caused by mobile lithium dopant ions. Pan et al. incorporate a molecular locking additive in Spiro-OMeT",
       "source": "Nature Energy",
@@ -355,7 +363,7 @@
     },
     {
       "type": "energy",
-      "title": "调控质子转移以实现从空气中稳定高效地捕获反应性CO 2",
+      "title": "Regulation of proton transference for stable and efficient reactive capture of CO 2 from air",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
       "source": "Nature Energy",
@@ -363,7 +371,15 @@
     },
     {
       "type": "energy",
-      "title": "轮廓化可减轻固态电池放电时锂/陶瓷电解质界面的空隙",
+      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+      "date": "2026-11-27",
+      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
       "date": "2026-11-23",
       "summary": "Nature Energy, Published online: 23 November 2026; doi:10.1038/s41560-026-02172-w Discharge-induced voids are a major barrier to practical lithium metal solid-state batteries. Here the authors show that an egg-box-contoured lithium–electrolyte interface increases the voiding threshold by an order of",
       "source": "Nature Energy",
@@ -371,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "提高混合基质膜的相容性",
+      "title": "Improving compatibility in mixed-matrix membranes",
       "date": "2026-11-20",
       "summary": "Nature Energy, Published online: 20 November 2026; doi:10.1038/s41560-026-02174-8 Mixed-matrix membranes promise to combine the processability of polymers with the transport advantages of porous fillers, yet poor compatibility between the two limits their performance. New research shows that tailori",
       "source": "Nature Energy",
@@ -384,6 +400,22 @@
       "summary": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 21财经",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTktV0tlR2hxSElmMXUycnA3VW5zRkpyaWlYcWRROGhOTTZqR1dQb3g3MUxTVEF1T1E4ak9pM2dTNmM0LVhadFJ0MXllTEpXd1RZNGVsWjFfMklPaEppTEs4YlhEelhhX1N5R0czUUc1VzNtRzJEaExDeTV5VkdHYmtVcW81TjB0V0dUQTBqYw?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "国家能源局公示“人工智能+”氢能试点项目- 资讯 - 新能源网 - 弗戈工业在线",
+      "date": "2026-11-10",
+      "summary": "国家能源局公示“人工智能+”氢能试点项目- 资讯 - 新能源网 弗戈工业在线",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tUE54QldYclMwX0llOUJTcFpxZ0dVVTJnQ2V0ZEU1TTlxVlJueV91Rl90ZFVOUHFEUEp3M3lxc0xLNkFDdmVFVWhtLWlpQQ?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "【新华网】华北电力大学团委联合国华投资团委打造“党建带团建”特色能源思政课 - 华北电力大学",
+      "date": "2026-11-10",
+      "summary": "【新华网】华北电力大学团委联合国华投资团委打造“党建带团建”特色能源思政课 华北电力大学",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZUUNTaFE0YkdNYWJOd2R4bHdTTm43aVZfTjgydlV2ZktaNVdIbnBQMkV2Y2lMMHBBbkdpRTRtUGpqUDBTeXg1TEwxWS1JNEI4U3J5N25RMlhSWGdlcng3MmRyRXJHRzB0TVNWa0xETnFBUGh0YUE?oc=5"
     },
     {
       "type": "policy",
@@ -408,14 +440,6 @@
       "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "填补行业空白！可再生能源电解水制氢专项国家标准发布 - 中国能源新闻网",
-      "date": "2026-10-21",
-      "summary": "填补行业空白！可再生能源电解水制氢专项国家标准发布 中国能源新闻网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PcFhrcElTZkwxaVVDeEdpWjB5dmZpS1dIbFJuQzJlcndQV0tIYm5UcDN2OGN0WUUzOW8yN09jYkxObVp2RFJIemY5aFFaWW9OVW1mWEx1SkNMRmlLTDhLVDVHRlJmdmpXNVdqQXJR?oc=5"
     },
     {
       "type": "energy",
@@ -459,27 +483,27 @@
     },
     {
       "type": "policy",
+      "title": "重磅 | 国家能源局发布《中国氢能发展报告（2026）》 - 新浪财经",
+      "date": "2026-08-13",
+      "summary": "重磅 | 国家能源局发布《中国氢能发展报告（2026）》 新浪财经",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZ1hUaG9YeGlVLVdLRjRmelpMUEd1SUtqZWFUYlI4X1ZlWXJXSzNuaFk5OFREd0V6S3ZVOFhLdENuZ1lrLWk3M3ZST29EZ3R5QVhuc3g4WWZnUzVjRnJEYmFWVHQ0RnhFNjlsTFY3TFlFSE9HZGtudA?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "《中国氢能发展报告（2026）》发布 - 能源界",
+      "date": "2026-08-11",
+      "summary": "《中国氢能发展报告（2026）》发布 能源界",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZ2RwMGxVaWZJcEVFblhib3VaamdrZzBnQ3ZYRzBOaFV1eS1VcU1lUEJWSDZYTXVYVzdZSE5RYUk1aTBIMlAzaHFKOVhYNzJHdV9MenIzNVhKNjA?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 - 安全内参",
       "date": "2026-08-03",
       "summary": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 安全内参",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBNlRYUU1POGlUTGJqamNqUV9vcmw3NUt2ZEhIUzJ4QzZRVnNOWnU0Q2dja3VnUGpWajJoWGhHNDNITFh0VHR2RDlZazI3QQ?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "国家能源局，拟立项48项氢基能源行业标准 - 碳索氢能网",
-      "date": "2026-07-30",
-      "summary": "国家能源局，拟立项48项氢基能源行业标准 碳索氢能网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZ1J2SUgwbG1xc2NJSVlhUm5LbGVnZFRZNlRnM0E4M256bnVQQVpYY2hUVGoxdEhuU0t4TEQ1S2NLWnB6aC1OanZXR2t3aUlBMVpUbEFrY2hHYmpTYUFz?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "全球氢能产业迈向规模化应用关键期（国际视点） - 人民日报",
-      "date": "2026-07-21",
-      "summary": "全球氢能产业迈向规模化应用关键期（国际视点） 人民日报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5"
     },
     {
       "type": "policy",
@@ -507,35 +531,11 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
-      "date": "2026-04-15",
-      "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "7省8.8GW绿电直连示范项目，中石油、国电投规模最大！ - 雪球",
       "date": "2026-03-05",
       "summary": "7省8.8GW绿电直连示范项目，中石油、国电投规模最大！ 雪球",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBseGdZcjhBcFk1NENXSFVMWmNWVEJpQ0dBZUpNS1B6QUMxMndReWlkNGUzWlNTeFlrVWNIWmJLNnZYSDU1Y29kbGVWQ0lpb2xo?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-      "date": "2026-02-10",
-      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
-      "date": "2026-01-30",
-      "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-05T20:21:02+00:00"
+  "synced_at": "2026-12-06T07:18:46+00:00"
 }
