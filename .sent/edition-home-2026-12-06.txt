@@ -1,4 +1,5 @@
 report_id=home-20261206
-status=pending
-claim_id=47605478464-1
-claimed_at=2026-12-06T03:53:36Z
+status=smtp_accepted
+smtp_accepted_at=2026-12-06T03:53:41Z
+smtp_accepted_recipients=1
+final_delivery=unverified
