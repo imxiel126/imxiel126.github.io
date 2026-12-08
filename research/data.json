@@ -7,7 +7,7 @@
     "paper_count": 34,
     "citation_count": 905,
     "h_index": 18,
-    "updated": "2026-11-30 13:15 UTC",
+    "updated": "2026-12-07 12:57 UTC",
     "source": "Semantic Scholar",
     "papers": [
       {
@@ -21,35 +21,35 @@
         "title": "Pulsed Electrocatalysis Enables the Stabilization and Activation of Carbon-Based Catalysts Towards H2o2 Production",
         "year": 2022,
         "venue": "Social Science Research Network",
-        "citations": 80,
+        "citations": 81,
         "doi": "10.2139/ssrn.4067023"
       },
       {
         "title": "Revealing the In Situ Dynamic Regulation of the Interfacial Microenvironment Induced by Pulsed Electrocatalysis in the Oxygen Reduction Reaction",
         "year": 2023,
         "venue": "ACS Energy Letters",
-        "citations": 65,
+        "citations": 66,
         "doi": "10.1021/acsenergylett.3c00758"
       },
       {
         "title": "O-doped Graphitic Granular Biochar Enables Pollutants Removal via Simultaneous H2O2 Generation and Activation in Neutral Fe-free Electro-Fenton Process",
         "year": 2021,
         "venue": "Separation and Purification Technology",
-        "citations": 47,
+        "citations": 48,
         "doi": "10.1016/J.SEPPUR.2021.118327"
       },
       {
         "title": "Pulsed dynamic electrolysis enhanced PEMWE hydrogen production: Revealing the effects of pulsed electric fields on protons mass transport and hydrogen bubble escape",
         "year": 2024,
         "venue": "Journal of Energy Chemistry",
-        "citations": 43,
+        "citations": 44,
         "doi": "10.1016/j.jechem.2024.08.033"
       },
       {
         "title": "Pulsed Electrocatalysis Enables Efficient 2-electron Oxygen Reduction Reaction for H2O2 Production",
         "year": 2021,
         "venue": "",
-        "citations": 43,
+        "citations": 44,
         "doi": ""
       },
       {
@@ -81,22 +81,134 @@
         "doi": "10.1016/j.joei.2022.03.010"
       },
       {
+        "title": "Efficient production of activated carbon with well-developed pore structure based on fast pyrolysis-physical activation",
+        "year": 2024,
+        "venue": "Journal of the Energy Institute",
+        "citations": 27,
+        "doi": "10.1016/j.joei.2024.101685"
+      },
+      {
         "title": "Self-sacrificing and self-supporting biomass carbon anode–assisted water electrolysis for low-cost hydrogen production",
         "year": 2024,
         "venue": "Proceedings of the National Academy of Sciences of the United States of America",
         "citations": 27,
         "doi": "10.1073/pnas.2316352121"
-      },
-      {
-        "title": "Efficient production of activated carbon with well-developed pore structure based on fast pyrolysis-physical activation",
-        "year": 2024,
-        "venue": "Journal of the Energy Institute",
-        "citations": 26,
-        "doi": "10.1016/j.joei.2024.101685"
       }
     ]
   },
   "news": [
+    {
+      "type": "hydrogen",
+      "title": "塔拉戈纳港警告称，如果没有明确的规则、基础设施和稳定的需求，氢能市场将陷入停滞",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/02/h2/port-tarragona-warns-hydrogen-market-will-stall-without-clear-rules-infrastructure-and-firm-demand"
+    },
+    {
+      "type": "hydrogen",
+      "title": "拉脱维亚制造的套件将越南铁路货运机车改装为100%氢动力",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/latvian-built-kit-to-convert-vietnam-railways-freight-locomotive-to-100-percent-hydrogen"
+    },
+    {
+      "type": "hydrogen",
+      "title": "中国燃料电池和氢能新闻亮点：2026年11月30日至12月4日",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/06/electrolyzer/fuel-cell-and-hydrogen-news-highlights-from-china-nov-30-dec-4-2026"
+    },
+    {
+      "type": "hydrogen",
+      "title": "PowerCell斩获氢电航空领域价值1500万瑞典克朗的工程合同",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/07/electrolyzer/powercell-sweden-secures-sek-15-million-engineering-contract-within-hydrogen-electric-aviation"
+    },
+    {
+      "type": "hydrogen",
+      "title": "创纪录的氢能赛车成为加州大学洛杉矶分校可持续能源论坛的头条新闻",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/11/24/h2/record-setting-hydrogen-race-car-headlines-ucla-sustainable-energy-forum"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Korail将8辆机场柴油巴士替换为现代氢能大巴",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/07/fuel-cells/korail-replaces-eight-diesel-airport-buses-with-hyundai-hydrogen-coaches"
+    },
+    {
+      "type": "hydrogen",
+      "title": "印度石油公司初步批准在印度建设一座年产能50万吨的绿色氢氨工厂，投资额为10.9亿美元",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/07/h2/indian-oil-gives-initial-approval-for-1-09-billion-green-ammonia-plant-in-india-with-500-000-tonne-annual-capacity"
+    },
+    {
+      "type": "hydrogen",
+      "title": "德国研究人员启动现场试验，使用移动式500巴氢气加注系统，对燃料电池拖拉机与芬特柴油拖拉机进行比较",
+      "date": "2026-12-07",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/01/fuel-cells/university-of-bonn-tests-175hp-hydrogen-fuel-cell-tractor-against-fendt-diesel"
+    },
+    {
+      "type": "energy",
+      "title": "天加能源亮相上海国际电力展， 展示绿氢全链路解决方案 - 美通社",
+      "date": "2026-12-07",
+      "summary": "天加能源亮相上海国际电力展， 展示绿氢全链路解决方案 美通社",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51Ri1LdkRrVE55em9WeDdzMnpjemx5bHk0VDZBNmlYekNnOUxHU3ZGbEZSTnVNWVRMOERRMlZXeGlfY0thRW10TVgyeUh4dU5YWGJKN1IzMA?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "Trabant让美国一窥封闭市场的未来",
+      "date": "2026-12-07",
+      "summary": "This week, the lame duck US legislature is set to vote on a measure that would block Chinese cars, Chinese manufacturers and related technologies for the next 15 years. Politicians are trying to erect a trade wall to isolate our market from competition, reminiscent of the walls erected by Eastern ..",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/07/trabant-gives-america-a-glimpse-of-a-closed-market-future/"
+    },
+    {
+      "type": "energy",
+      "title": "人工智能正在颠覆数学和物理学。我们应该感到担忧吗？",
+      "date": "2026-12-07",
+      "summary": "This post contains 100 percent real words. No AI generated language is included. According to a report in The Guardian, AI companies are sitting on a “bombshell” that could disrupt a cornerstone of security for banks and governments early next year. Scott Aaronson, a preeminent theoretical computer",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/07/ai-is-upending-mathematics-and-physics-should-we-be-concerned/"
+    },
+    {
+      "type": "energy",
+      "title": "时断时续的SpaceX与特斯拉合并谈判再次告吹",
+      "date": "2026-12-07",
+      "summary": "Is Tesla really being left to twist in the wind? Or, considering the reports about SpaceX's behavior in the Ukraine and Iran wars, does Tesla come out the winner? The post On-Again, Off-Again SpaceX-Tesla Merger Talks Are Off, Again appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/07/tesla-spacex-merger-sec-filing-final-maybe/"
+    },
+    {
+      "type": "energy",
+      "title": "随着更便宜的工业选择被阻挡，欧洲的氢气需求将增加2.7倍",
+      "date": "2026-12-07",
+      "summary": "Europe’s hydrogen infrastructure plans depend on what its factories, airlines and shipping companies can buy instead. A new TFIE Strategy scenario analysis finds that physical hydrogen use across selected European industrial and transport markets rises from 1.887 million tons a year in 2050 to",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/07/europes-hydrogen-needs-jump-2-7-times-when-cheaper-industrial-options-are-blocked/"
+    },
+    {
+      "type": "energy",
+      "title": "特朗普再次将煤矿工人抛弃……令人震惊！",
+      "date": "2026-12-07",
+      "summary": "The new BAAJA permitting reforms all but guarantee that the US will continue to shed more coal jobs while making more space for other energy resources. The post Trump Throws Coal Miners Under The Bus, Again…Shocker! appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/06/coal-jobs-us-mines-closing-baaja-trump-fail/"
+    },
     {
       "type": "energy",
       "title": "EP电力展折射我国能源转型新成就 - 新浪网",
@@ -115,7 +227,7 @@
     },
     {
       "type": "energy",
-      "title": "特斯拉FSD新闻——为HW3购买者伸张正义！在中国获批。Robotaxi发展。",
+      "title": "特斯拉FSD新闻——为HW3购买者伸张正义！在中国获得批准。Robotaxi发展。",
       "date": "2026-12-06",
       "summary": "Tesla’s “Full Self Driving” technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla’s annual meeting just passed, a handful of updates have come out about “Full Self Driving&#",
       "source": "CleanTechnica",
@@ -123,179 +235,75 @@
     },
     {
       "type": "energy",
-      "title": "澳大利亚的电动汽车普及率略高于全球水平",
+      "title": "澳大利亚在电动汽车普及率方面略高于全球水平",
       "date": "2026-12-06",
       "summary": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen … which had a total of zero). Of these, 26,303 were full battery electric (24.8% of the market). That was a year-on-year increase of 189.7%. They are currently in third place behi",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/"
     },
     {
-      "type": "energy",
-      "title": "第四代 EcoFlow DELTA 3000 和 DELTA 3800 的正面交锋测试",
-      "date": "2026-12-06",
-      "summary": "EcoFlow has been developing and delivering some of the best portable power stations in the business for years now, and there’s no sign of them stopping. With each new generation of products, they improve the energy density, reduce the weight, and somehow still manage to cram even more capacity",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/"
-    },
-    {
-      "type": "energy",
-      "title": "一座正在运营的氢气加注站无人出价。德国氢能卡车退出市场面临处置难题",
-      "date": "2026-12-06",
-      "summary": "A hydrogen refuelling station in northern Germany was offered for sale for €246,000 in September. It was functional, had been serviced six months earlier, and nobody bid. The successful buyer would have been responsible for dismantling and removing the equipment. The completed Zoll-Auktion listing s",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/"
-    },
-    {
-      "type": "energy",
-      "title": "全球最畅销的电动汽车——11月电动汽车占比32%！",
-      "date": "2026-12-06",
-      "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million). Once again, BEVs (+17% YoY) and ...",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/"
-    },
-    {
-      "type": "energy",
-      "title": "宝马在欧洲市场纯电动汽车份额中占比32%——10月电动汽车销量最新情况",
-      "date": "2026-12-06",
-      "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase year over year (YoY). By comparison, in October 2025, the BEV share was 21%…. Not bad, eh? ...",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/"
-    },
-    {
-      "type": "energy",
-      "title": "非洲不断发展的电动摩托车制造行业正在推动本地零部件的贡献增加，创造急需的就业机会，并降低骑行者的成本",
-      "date": "2026-12-05",
-      "summary": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of ca",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/"
-    },
-    {
-      "type": "hydrogen",
-      "title": "一款手提箱大小的制氢解决方案",
+      "type": "papers",
+      "title": "测试中微子辅助早期暗能量的极限",
       "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/04/green-hydrogen/a-suitcase-sized-solution-to-hydrogen-production-e41069012"
-    },
-    {
-      "type": "hydrogen",
-      "title": "下泰晤士河隧道项目部署首批氢动力充电的沃尔沃A40电动运载车",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/29/h2/lower-thames-crossing-deploys-first-volvo-a40-electric-haulers-with-hydrogen-powered-charging"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Iljin Hysolus斩获420巴氢气管式拖车的35.6亿韩元（269万美元）订单",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/04/h2/iljin-hysolus-secures-krw3-56-billion-us-2-69-million-order-for-420-bar-hydrogen-tube-trailers"
-    },
-    {
-      "type": "hydrogen",
-      "title": "埃默里希各公司签署氢能核心网络连接协议",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/29/h2/emmerich-companies-sign-agreements-for-hydrogen-core-network-connections"
-    },
-    {
-      "type": "hydrogen",
-      "title": "意大利开始为阿布鲁佐的山区巴士线路建设加氢站",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/electrolyzer/italy-begins-construction-of-hydrogen-refuelling-station-for-mountain-bus-routes-in-abruzzo"
-    },
-    {
-      "type": "hydrogen",
-      "title": "将氢能推向极限：TOYOTA GAZOO Racing 将在 2027 年达喀尔拉力赛上迎接“达喀尔 1000 挑战”",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/02/h2/pushing-hydrogen-to-the-limit-gazoo-racing-takes-on-dakar-mission-1000-at-dakar-rally-2027"
-    },
-    {
-      "type": "hydrogen",
-      "title": "研究：西班牙陶瓷厂转向使用绿氢的成本可能高达每家56万欧元",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/04/h2/study-green-hydrogen-switch-could-cost-spanish-ceramic-plants-up-to-560-000-each"
-    },
-    {
-      "type": "hydrogen",
-      "title": "一汽解放推出首款J7氢燃料电池牵引车",
-      "date": "2026-12-04",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/11/30/fuel-cells/faw-jiefang-rolls-out-first-j7-hydrogen-fuel-cell-tractor-unit"
+      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Do",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07982v1"
     },
     {
       "type": "papers",
-      "title": "UrbanAtlas：用于动态城市感知时空推理的代理式视觉-语言模型",
+      "title": "具有规定邻近点计数的线段上的几何图形编辑",
       "date": "2026-12-04",
-      "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolutio",
+      "summary": "We study the minimum number of point insertions and deletions needed to realize prescribed geometric pair counts. On the line, for a fixed number of statistics specified by a fixed number of rational affine comparisons, we compute every profile attainable within edit budget $B$, with optimal costs a",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07530v1"
+      "url": "https://arxiv.org/abs/2612.07972v1"
     },
     {
       "type": "papers",
-      "title": "单位圆盘图上L(2, 1)-标记问题的NP-困难性",
+      "title": "浆状岩浆海洋的快速凝固将水封存在地幔中，并抑制了化学分馏",
       "date": "2026-12-04",
-      "summary": "The L(2, 1)-labeling problem is a classical distance-constrained labeling problem motivated by frequency assignment. Although several polynomial-time approximation algorithms are known for unit disk graphs, the computational complexity of the problem on this graph class has remained open. We prove t",
+      "summary": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-cons",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07528v1"
+      "url": "https://arxiv.org/abs/2612.07971v1"
     },
     {
       "type": "papers",
-      "title": "EuSpRIG 25周年：从单元错误到人工智能时代的社会技术风险",
+      "title": "JWST/MIRI日冕仪在HD 181327星系中发现了一条内带",
       "date": "2026-12-04",
-      "summary": "Over the past twenty-five years, the EuSpRIG community has traced the evolution of spreadsheet risk from a relatively narrow concern with cell-level errors to a broad sociotechnical understanding of spreadsheet systems embedded in organisational governance. Early research established the empirical f",
+      "summary": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical influence of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR and submillimeter wavelengths, the JWST now allows high-contrast imaging in the",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07519v1"
+      "url": "https://arxiv.org/abs/2612.07962v1"
     },
     {
       "type": "papers",
-      "title": "通过正无标签学习对 MDT 测量进行可靠性感知过滤，以绘制准确的蜂窝覆盖图",
+      "title": "并发随机博弈的对称性规约",
       "date": "2026-12-04",
-      "summary": "Coverage maps drive the planning, optimization and regulatory reporting of mobile networks; minimization of drive tests (MDT) lets operators build them from measurements reported by terminals. Only a small fraction of MDT reports carries a position computed by the global navigation satellite system",
+      "summary": "In concurrent stochastic games (CSGs), the number of joint actions that need to be constructed can be exponential in the number of players. This can make the verification of a model computationally expensive even in the case where it has relatively few states. In this paper we focus on the cases whe",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07507v1"
+      "url": "https://arxiv.org/abs/2612.07957v1"
     },
     {
       "type": "papers",
-      "title": "经过验证的编译模块自定义类型和函数实现",
+      "title": "横向动量相关分布：现象学",
       "date": "2026-12-04",
-      "summary": "In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified extraction pipelines do not support custom extraction schemes that allow a user to customize the output of extraction, at least in part because their theorems pin t",
+      "summary": "This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD). We discuss the t",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07505v1"
+      "url": "https://arxiv.org/abs/2612.07954v1"
     },
     {
       "type": "papers",
-      "title": "超越经典扩散：量子游走是否能改善期权价格的刻画？",
+      "title": "三个时钟足以证明带加性约束的定时自动机的不可判定性",
       "date": "2026-12-04",
-      "summary": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the unde",
+      "summary": "Bérard and Dufourd studied timed automata whose guards may compare the sum of two clocks with a constant. They showed that emptiness is decidable with two clocks and undecidable with four, and left the case of three clocks open. We show that three clocks suffice for undecidability, by a reduction fr",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07502v1"
+      "url": "https://arxiv.org/abs/2612.07953v1"
     },
     {
       "type": "papers",
-      "title": "使用量子计算机计算有机电池材料的还原性质：当前的量子模拟与现实有多接近？",
+      "title": "UnderPar：用于精益证明优化的预算受限 LLM 代理工具",
       "date": "2026-12-04",
-      "summary": "In this work, we present a comprehensive quantum simulation study of key organic materials relevant for battery technology, using a novel variational quantum eigensolver (VQE) ansatz called hybrid digitized counterdiabatic quantum computing (h-DCQC). We focus on benzoquinone (BQ), a prototypical bui",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patche",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07492v1"
-    },
-    {
-      "type": "papers",
-      "title": "$^{123}$Te缺失的$L_3$-壳层电子俘获和轻子-核因子化的破缺",
-      "date": "2026-12-04",
-      "summary": "Ratios of electron-capture rates from different atomic shells are usually regarded as free of nuclear-structure uncertainties, because a single nuclear matrix element factorizes out of all shells. The second-forbidden unique electron-capture transition $^{123}\\mathrm{Te}(1/2^+)\\to{}^{123}\\mathrm{Sb}",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07488v1"
+      "url": "https://arxiv.org/abs/2612.07926v1"
     },
     {
       "type": "energy",
@@ -315,7 +323,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
+      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -347,7 +355,7 @@
     },
     {
       "type": "energy",
-      "title": "调控质子转移以实现从空气中稳定、高效地捕获反应性CO 2",
+      "title": "调控质子转移以实现从空气中稳定、高效地捕获CO 2",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
       "source": "Nature Energy",
@@ -384,14 +392,6 @@
       "summary": "重大利好！氢能正式纳入可再生能源法 世纪新能源网",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYThpWDN0S2lkNEZDdzg4bFZBMmFFeWJ4QzBCaVlwZzRUZG5PY0laTVYtdnhkaTVEN21BRUt1UWRteHozOWRGU0t2aDUyZ2ZCVHc?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 - 21财经",
-      "date": "2026-11-14",
-      "summary": "《“十五五”新型储能实施方案》发布 支持氢储能等前沿技术储备 21财经",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTktV0tlR2hxSElmMXUycnA3VW5zRkpyaWlYcWRROGhOTTZqR1dQb3g3MUxTVEF1T1E4ak9pM2dTNmM0LVhadFJ0MXllTEpXd1RZNGVsWjFfMklPaEppTEs4YlhEelhhX1N5R0czUUc1VzNtRzJEaExDeTV5VkdHYmtVcW81TjB0V0dUQTBqYw?oc=5"
     },
     {
       "type": "policy",
@@ -491,6 +491,14 @@
     },
     {
       "type": "policy",
+      "title": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ - 国际新能源网",
+      "date": "2026-06-26",
+      "summary": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ 国际新能源网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdlQ4TjA2WmM3SzFhTEtrbXRLelZocERhTzltaUdWT2NmLWI5bkFwakxqeTY1SENPTHpzMEZTcDkxY05kaWxwdUxpWlkxZFcxX0trXzhqZXFZM0RCcmNuM1hpZ2p3dlpn?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "绿电直连进入“一对多”共享时代 - 人民日报",
       "date": "2026-05-25",
       "summary": "绿电直连进入“一对多”共享时代 人民日报",
@@ -520,14 +528,6 @@
       "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-      "date": "2026-02-10",
-      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-07T07:52:55+00:00"
+  "synced_at": "2026-12-08T01:51:07+00:00"
 }
