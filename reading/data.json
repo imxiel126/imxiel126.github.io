@@ -1,8 +1,51 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-09T17:26:09.227169+00:00",
+  "updated": "2026-12-10T15:27:38.127418+00:00",
   "books": [
+    {
+      "id": "561816",
+      "type": "ebook",
+      "title": "逆天邪神",
+      "author": "火星引力",
+      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
+      "link": "https://weread.qq.com/web/reader/08632a005892980860a4192",
+      "category": "男生小说-奇幻异界",
+      "finished": false,
+      "lastRead": 1796893583,
+      "progress": 99,
+      "notes": {
+        "highlights": 1,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "掌天毒之珠，承邪神之血，修逆天之力，一代邪神，君临天下！网游大神火星引力转型之作。",
+        "publisher": "",
+        "rating": null,
+        "ratingCount": 24254,
+        "keywords": [
+          "男生小说",
+          "奇幻异界"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "三年，已经三年了！你知道这三年我是怎么过的吗！”",
+          "highlights": 495
+        },
+        "review": {
+          "text": "情节精彩，人物塑造鲜明，虽然迎合大众加入了不少“俗”主题（如美食），但还算自洽。次次反转都有根有据，文笔也不错",
+          "author": "汉斯",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
     {
       "id": "41807702",
       "type": "ebook",
@@ -244,49 +287,6 @@
           "highlights": 7359
         },
         "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "561816",
-      "type": "ebook",
-      "title": "逆天邪神",
-      "author": "火星引力",
-      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
-      "link": "https://weread.qq.com/web/reader/08632a005892980860a4192",
-      "category": "男生小说-奇幻异界",
-      "finished": false,
-      "lastRead": 1794496741,
-      "progress": 99,
-      "notes": {
-        "highlights": 1,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "掌天毒之珠，承邪神之血，修逆天之力，一代邪神，君临天下！网游大神火星引力转型之作。",
-        "publisher": "",
-        "rating": null,
-        "ratingCount": 24254,
-        "keywords": [
-          "男生小说",
-          "奇幻异界"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "三年，已经三年了！你知道这三年我是怎么过的吗！”",
-          "highlights": 495
-        },
-        "review": {
-          "text": "情节精彩，人物塑造鲜明，虽然迎合大众加入了不少“俗”主题（如美食），但还算自洽。次次反转都有根有据，文笔也不错",
-          "author": "汉斯",
-          "stars": 5
-        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-23",
         "reviewCheckedOn": "2026-11-23"
@@ -9704,20 +9704,21 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 22645,
-      "days": 3,
-      "averageSeconds": 5661,
+      "seconds": 26740,
+      "days": 4,
+      "averageSeconds": 6685,
       "readTimes": {
         "1796572800": 8045,
         "1796659200": 7297,
-        "1796745600": 7303
+        "1796745600": 7394,
+        "1796832000": 4004
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 46659,
-      "days": 9,
-      "averageSeconds": 4665,
+      "seconds": 50754,
+      "days": 10,
+      "averageSeconds": 5075,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9727,7 +9728,8 @@
         "1796486400": 9351,
         "1796572800": 8045,
         "1796659200": 7297,
-        "1796745600": 7303
+        "1796745600": 7394,
+        "1796832000": 4004
       },
       "categories": [
         {
@@ -9757,9 +9759,9 @@
       ]
     },
     "annually": {
-      "seconds": 1329464,
-      "days": 284,
-      "averageSeconds": 3864,
+      "seconds": 1333559,
+      "days": 285,
+      "averageSeconds": 3876,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9772,7 +9774,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 46659
+        "1796054400": 50754
       },
       "categories": [
         {
@@ -9802,8 +9804,8 @@
       ]
     },
     "overall": {
-      "seconds": 3481821,
-      "days": 797,
+      "seconds": 3485916,
+      "days": 798,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9814,7 +9816,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1329464
+        "1767196800": 1333559
       },
       "categories": [
         {
