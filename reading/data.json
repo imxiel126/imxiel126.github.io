@@ -1,8 +1,47 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-10T18:59:03.894352+00:00",
+  "updated": "2026-12-11T16:30:16.214996+00:00",
   "books": [
+    {
+      "id": "3300016795",
+      "type": "ebook",
+      "title": "岛上书店（修订版）",
+      "author": "加·泽文",
+      "cover": "https://cdn.weread.qq.com/weread/cover/95/3300016795/t6_3300016795.jpg",
+      "link": "https://weread.qq.com/web/reader/c7032220813ab6d0fg015d45",
+      "category": "精品小说-治愈小说",
+      "finished": false,
+      "lastRead": 1796971775,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "岛上书店是间维多利亚风格的小屋，门廊上挂着褪色的招牌，上面写着： 没有谁是一座孤岛，每本书都是一个世界 A．J．费克里，人近中年，在一座与世隔绝的小岛上，经营一家书店。 命运从未眷顾过他，爱妻去世，书店危机，就连仅有的宝贝也遭窃。他的人生陷入僵局，他的内心沦为荒岛。 就在此时，一个神秘的包袱出现在书店中，意外地拯救了陷于孤独绝境中的A．J．，成为了连接他和妻姐伊斯梅、警长兰比亚斯、出版社女业务员阿米莉娅之间的纽带，为他的生活带来了转机。 小岛上的几个生命紧紧相依，走出了人生的困境，而所有对书和生活的热爱都周而复始，",
+        "publisher": "江苏凤凰文艺出版社",
+        "rating": null,
+        "ratingCount": 2965,
+        "keywords": [
+          "精品小说",
+          "治愈小说"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "阿米莉娅乐观的一面相信，与其跟一个并不情投意合的人在一起，倒不如自己一个人过。（的确如此，对吧？）",
+          "highlights": 3852
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
     {
       "id": "561816",
       "type": "ebook",
@@ -1237,45 +1276,6 @@
         "quote": {
           "text": "道德的目标必然是驯化或克服自然状态，而不是发展自然状态。",
           "highlights": 224
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "3300016795",
-      "type": "ebook",
-      "title": "岛上书店（修订版）",
-      "author": "加·泽文",
-      "cover": "https://cdn.weread.qq.com/weread/cover/95/3300016795/t6_3300016795.jpg",
-      "link": "https://weread.qq.com/web/reader/c7032220813ab6d0fg015d45",
-      "category": "精品小说-治愈小说",
-      "finished": false,
-      "lastRead": 1777458079,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "岛上书店是间维多利亚风格的小屋，门廊上挂着褪色的招牌，上面写着： 没有谁是一座孤岛，每本书都是一个世界 A．J．费克里，人近中年，在一座与世隔绝的小岛上，经营一家书店。 命运从未眷顾过他，爱妻去世，书店危机，就连仅有的宝贝也遭窃。他的人生陷入僵局，他的内心沦为荒岛。 就在此时，一个神秘的包袱出现在书店中，意外地拯救了陷于孤独绝境中的A．J．，成为了连接他和妻姐伊斯梅、警长兰比亚斯、出版社女业务员阿米莉娅之间的纽带，为他的生活带来了转机。 小岛上的几个生命紧紧相依，走出了人生的困境，而所有对书和生活的热爱都周而复始，",
-        "publisher": "江苏凤凰文艺出版社",
-        "rating": null,
-        "ratingCount": 2965,
-        "keywords": [
-          "精品小说",
-          "治愈小说"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "阿米莉娅乐观的一面相信，与其跟一个并不情投意合的人在一起，倒不如自己一个人过。（的确如此，对吧？）",
-          "highlights": 3852
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9380,13 +9380,13 @@
       }
     },
     {
-      "id": "913053",
+      "id": "3300044451",
       "type": "ebook",
-      "title": "个人的体验",
-      "author": "大江健三郎",
-      "cover": "https://cdn.weread.qq.com/weread/cover/79/yuewen_913053/t6_yuewen_9130531695728850.jpg",
-      "link": "https://weread.qq.com/web/reader/66032cd05dee9d660783ee9",
-      "category": "精品小说-社会小说",
+      "title": "心理治疗为什么有用：从疗愈心灵到改变大脑的神经机制",
+      "author": "路易斯·科佐利诺",
+      "cover": "https://cdn.weread.qq.com/weread/cover/19/cpPlatform_48ok3R5tkLYoth25EPdeoK/t6_cpPlatform_48ok3R5tkLYoth25EPdeoK1672909738.jpg",
+      "link": "https://weread.qq.com/web/reader/ee132bf0813ab77ddg011065",
+      "category": "心理-心理学应用",
       "finished": false,
       "lastRead": 0,
       "progress": null,
@@ -9399,18 +9399,174 @@
       "summary": "",
       "summary_hash": "",
       "guide": {
-        "intro": "诺贝尔文学奖得主大江健三郎根据亲身经历创作，大江文学的里程碑，一份寻求救赎的深刻记录。随着残疾婴儿的出生，身为父亲的“鸟”陷入了道德困境。梦想去非洲展开探险之旅的他，深怕自己就此被这婴儿拴住，可又不敢亲手了结他的生命，于是选择了逃避。鸟将新生儿弃置于医院，一心盼望他衰弱而死，自己则钻入旧情人火见子的温柔乡，用性与酒麻痹自己。陷入自我炼狱的鸟，该如何找寻人生的出路？“即使是在个人的体验里面，只要一个人渐渐深入那体验的洞穴，最终也一定会走到看得到人类普遍真实的近路上。”",
-        "publisher": "浙江文艺出版社",
+        "intro": "心理治疗是有用的，这是所有心理治疗师所接受训练的基本假设，也是所有来访者寻求帮助时怀揣的基本观念。但是，心理治疗是否真的有用？为什么有用？它究竟通过怎样的机制发挥作用？ 在本书中，路易斯·科佐利诺解释了心理治疗的底层机制，从大脑讲起，向读者介绍大脑如何进化到能够学习、遗忘和重新学习——这些正是心理治疗引起改变的基础。 你将了解到治疗师为什么必须超越语词、诊断和呈现出的问题，看到我们所属物种的深层历史和每个来访者的内在历史，并发现通往积极变化的途径。 你将了解到我们的大脑如何进化为社会器官，以及我们的人际生活如何成为",
+        "publisher": "世界图书出版有限公司",
         "rating": null,
-        "ratingCount": 1226,
+        "ratingCount": 183,
         "keywords": [
-          "精品小说",
-          "社会小说"
+          "心理",
+          "心理学应用"
         ],
         "terms": [],
         "quote": {
-          "text": "我的儿子像阿波利奈尔一样头缠绷带，他在我完全不熟悉的黑暗战场上孤独地负伤。我只能像埋葬战死者那样埋葬我的儿子。鸟热泪不止。",
-          "highlights": 576
+          "text": "不存在现在或未来，只有过去在当下一次又一次地发生。",
+          "highlights": 255
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "918297",
+      "type": "ebook",
+      "title": "激荡十年，水大鱼大：中国企业2008-2018",
+      "author": "吴晓波",
+      "cover": "https://cdn.weread.qq.com/weread/cover/48/YueWen_918297/t6_YueWen_918297.jpg",
+      "link": "https://weread.qq.com/web/reader/6b632f705e03196b61cc59d",
+      "category": "经济理财-财经",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "知名财经作者吴晓波新作，畅销十年的《激荡三十年》续篇，至此完成改革开放四十年企业史完整记录。作为时代记录者，吴晓波有意识地从1978年中国改革开放伊始，记录中国翻天覆地的变化和对我们影响至深的人物与事件，串成一部我们每个人的时代激荡史。而最近这十年，无疑更壮观，也更扑朔迷离。在这十年当中，世界500强的名单中，中国公司的数量从35家增加到了115家，有四家进入到前十大的行列中。在互联网及电子消费类公司中，腾讯和阿里巴巴的市值分别增加了15倍和70倍，闯进全球前十大市值公司之列，在智能手机领域，有四家中国公司进入前六",
+        "publisher": "中信出版社",
+        "rating": null,
+        "ratingCount": 17149,
+        "keywords": [
+          "经济理财",
+          "财经"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "商业是一场持久战，一开始比的是灵感、勇猛和运气，接下来拼的是坚忍、格局和理性。",
+          "highlights": 4728
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300023318",
+      "type": "ebook",
+      "title": "深蓝的故事（《三大队》秦昊剧版、张译电影版原著）（全4册）",
+      "author": "深蓝",
+      "cover": "https://cdn.weread.qq.com/weread/cover/75/cpplatform_gjfxbsebpdlq77nhxyhxjk/t6_cpplatform_gjfxbsebpdlq77nhxyhxjk1706775850.jpg",
+      "link": "https://weread.qq.com/web/reader/e3f329d0813ab6f9bg018b89",
+      "category": "精品小说-悬疑推理",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "一线民警真实案件记录，深挖从业多年目睹的大大小小案件。 故事中既有对子女教育问题的深思，也有对养老问题的哭笑不得，医闹与“碰瓷”的乱象，以权谋私最终自食其果的案件；有抓捕犯人不惜“卧底”11年的三大队队长，有平日冷漠脸、甩脸子实则自己连续潜伏60小时殉职的警长，还有为帮女友戒毒、自己当了警察的林所长，另外还有春节致命酒、高招诈骗、校园霸凌引发的误会和悲剧，以及改制、退休等一系列民生热点，也有对一线民警紧急忙碌工作的聚焦；另一方面，也有改过自新、重新做人的故事，活脱脱一番人间悲喜剧。 深蓝用亲身笔触写下这些，让普通读",
+        "publisher": "新星出版社",
+        "rating": null,
+        "ratingCount": 6096,
+        "keywords": [
+          "精品小说",
+          "悬疑推理"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "“难道说白书记的落马……” 朋友意味深长地看了我一眼，笑而不答。",
+          "highlights": 2480
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300172819",
+      "type": "ebook",
+      "title": "唐代长安与西域文明",
+      "author": "向达",
+      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_2gyy6fcrwbeaxc7tnltz8e/t6_cpplatform_2gyy6fcrwbeaxc7tnltz8e1761791580.jpg",
+      "link": "https://weread.qq.com/web/reader/f8f329a0813abaa01g019fc8",
+      "category": "历史-历史文化",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "《唐代长安与西域文明》博采中西史料，选取唐代长安与西域文明的有关者，诸如人物、宫室、服饰、饮食、绘画、乐舞、打毬、宗教等主题，描绘还原了一幅色彩斑斓的历史画卷，阐明了唐代在我国历史上“上汲汉、魏、六朝之余波，下启两宋文明之新运”的重要地位。向达先生除了利用传统的文献资料外，还十分重视使用新出土的墓志资料和文物材料，这样一方面大大补充了前人所辑昭武九姓粟特人的有关活动记载，另一方面也以文物材料形象地解释了西域文化在长安的表现。总之，此书是唐代中西文化交流史方面的力作，被李约瑟评价为“有关在唐代长安的西方人的zui出色",
+        "publisher": "广东旅游出版社出版发行",
+        "rating": null,
+        "ratingCount": 233,
+        "keywords": [
+          "历史",
+          "历史文化"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "康氏 康国人来中国，多以康为氏。",
+          "highlights": 64
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300062449",
+      "type": "ebook",
+      "title": "呼啸山庄（插图珍藏版）",
+      "author": "艾米莉·勃朗特",
+      "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_jvtgmzwn9vyb8rsxajadrn/t6_cpplatform_jvtgmzwn9vyb8rsxajadrn1687661753.jpg",
+      "link": "https://weread.qq.com/web/reader/1ac32fb0813ab7ee4g019746",
+      "category": "文学-外国文学",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "吉卜赛弃儿希斯克利夫偶然被呼啸山庄老主人厄恩肖收养后，与其女凯瑟琳结下了深厚情感。待老厄恩肖去世，其子欣德利对希斯克利夫百般折磨和凌辱，凯瑟琳嫁给了画眉田庄的少爷林顿，希斯克利夫不得不离开山庄。若干年后，他功成名就，回到山庄，对林顿一家及欣德利之子展开报复。",
+        "publisher": "江苏凤凰文艺出版社",
+        "rating": null,
+        "ratingCount": 714,
+        "keywords": [
+          "文学",
+          "外国文学"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "我照样忙我的家务事，深信田庄里只有一个头脑是清醒的，这个头脑就长在我身上。",
+          "highlights": 864
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9507,13 +9663,13 @@
       }
     },
     {
-      "id": "918297",
+      "id": "913053",
       "type": "ebook",
-      "title": "激荡十年，水大鱼大：中国企业2008-2018",
-      "author": "吴晓波",
-      "cover": "https://cdn.weread.qq.com/weread/cover/48/YueWen_918297/t6_YueWen_918297.jpg",
-      "link": "https://weread.qq.com/web/reader/6b632f705e03196b61cc59d",
-      "category": "经济理财-财经",
+      "title": "个人的体验",
+      "author": "大江健三郎",
+      "cover": "https://cdn.weread.qq.com/weread/cover/79/yuewen_913053/t6_yuewen_9130531695728850.jpg",
+      "link": "https://weread.qq.com/web/reader/66032cd05dee9d660783ee9",
+      "category": "精品小说-社会小说",
       "finished": false,
       "lastRead": 0,
       "progress": null,
@@ -9526,174 +9682,18 @@
       "summary": "",
       "summary_hash": "",
       "guide": {
-        "intro": "知名财经作者吴晓波新作，畅销十年的《激荡三十年》续篇，至此完成改革开放四十年企业史完整记录。作为时代记录者，吴晓波有意识地从1978年中国改革开放伊始，记录中国翻天覆地的变化和对我们影响至深的人物与事件，串成一部我们每个人的时代激荡史。而最近这十年，无疑更壮观，也更扑朔迷离。在这十年当中，世界500强的名单中，中国公司的数量从35家增加到了115家，有四家进入到前十大的行列中。在互联网及电子消费类公司中，腾讯和阿里巴巴的市值分别增加了15倍和70倍，闯进全球前十大市值公司之列，在智能手机领域，有四家中国公司进入前六",
-        "publisher": "中信出版社",
+        "intro": "诺贝尔文学奖得主大江健三郎根据亲身经历创作，大江文学的里程碑，一份寻求救赎的深刻记录。随着残疾婴儿的出生，身为父亲的“鸟”陷入了道德困境。梦想去非洲展开探险之旅的他，深怕自己就此被这婴儿拴住，可又不敢亲手了结他的生命，于是选择了逃避。鸟将新生儿弃置于医院，一心盼望他衰弱而死，自己则钻入旧情人火见子的温柔乡，用性与酒麻痹自己。陷入自我炼狱的鸟，该如何找寻人生的出路？“即使是在个人的体验里面，只要一个人渐渐深入那体验的洞穴，最终也一定会走到看得到人类普遍真实的近路上。”",
+        "publisher": "浙江文艺出版社",
         "rating": null,
-        "ratingCount": 17149,
-        "keywords": [
-          "经济理财",
-          "财经"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "商业是一场持久战，一开始比的是灵感、勇猛和运气，接下来拼的是坚忍、格局和理性。",
-          "highlights": 4728
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300044451",
-      "type": "ebook",
-      "title": "心理治疗为什么有用：从疗愈心灵到改变大脑的神经机制",
-      "author": "路易斯·科佐利诺",
-      "cover": "https://cdn.weread.qq.com/weread/cover/19/cpPlatform_48ok3R5tkLYoth25EPdeoK/t6_cpPlatform_48ok3R5tkLYoth25EPdeoK1672909738.jpg",
-      "link": "https://weread.qq.com/web/reader/ee132bf0813ab77ddg011065",
-      "category": "心理-心理学应用",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "心理治疗是有用的，这是所有心理治疗师所接受训练的基本假设，也是所有来访者寻求帮助时怀揣的基本观念。但是，心理治疗是否真的有用？为什么有用？它究竟通过怎样的机制发挥作用？ 在本书中，路易斯·科佐利诺解释了心理治疗的底层机制，从大脑讲起，向读者介绍大脑如何进化到能够学习、遗忘和重新学习——这些正是心理治疗引起改变的基础。 你将了解到治疗师为什么必须超越语词、诊断和呈现出的问题，看到我们所属物种的深层历史和每个来访者的内在历史，并发现通往积极变化的途径。 你将了解到我们的大脑如何进化为社会器官，以及我们的人际生活如何成为",
-        "publisher": "世界图书出版有限公司",
-        "rating": null,
-        "ratingCount": 183,
-        "keywords": [
-          "心理",
-          "心理学应用"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "不存在现在或未来，只有过去在当下一次又一次地发生。",
-          "highlights": 255
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300023318",
-      "type": "ebook",
-      "title": "深蓝的故事（《三大队》秦昊剧版、张译电影版原著）（全4册）",
-      "author": "深蓝",
-      "cover": "https://cdn.weread.qq.com/weread/cover/75/cpplatform_gjfxbsebpdlq77nhxyhxjk/t6_cpplatform_gjfxbsebpdlq77nhxyhxjk1706775850.jpg",
-      "link": "https://weread.qq.com/web/reader/e3f329d0813ab6f9bg018b89",
-      "category": "精品小说-悬疑推理",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "一线民警真实案件记录，深挖从业多年目睹的大大小小案件。 故事中既有对子女教育问题的深思，也有对养老问题的哭笑不得，医闹与“碰瓷”的乱象，以权谋私最终自食其果的案件；有抓捕犯人不惜“卧底”11年的三大队队长，有平日冷漠脸、甩脸子实则自己连续潜伏60小时殉职的警长，还有为帮女友戒毒、自己当了警察的林所长，另外还有春节致命酒、高招诈骗、校园霸凌引发的误会和悲剧，以及改制、退休等一系列民生热点，也有对一线民警紧急忙碌工作的聚焦；另一方面，也有改过自新、重新做人的故事，活脱脱一番人间悲喜剧。 深蓝用亲身笔触写下这些，让普通读",
-        "publisher": "新星出版社",
-        "rating": null,
-        "ratingCount": 6096,
+        "ratingCount": 1226,
         "keywords": [
           "精品小说",
-          "悬疑推理"
+          "社会小说"
         ],
         "terms": [],
         "quote": {
-          "text": "“难道说白书记的落马……” 朋友意味深长地看了我一眼，笑而不答。",
-          "highlights": 2480
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300062449",
-      "type": "ebook",
-      "title": "呼啸山庄（插图珍藏版）",
-      "author": "艾米莉·勃朗特",
-      "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_jvtgmzwn9vyb8rsxajadrn/t6_cpplatform_jvtgmzwn9vyb8rsxajadrn1687661753.jpg",
-      "link": "https://weread.qq.com/web/reader/1ac32fb0813ab7ee4g019746",
-      "category": "文学-外国文学",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "吉卜赛弃儿希斯克利夫偶然被呼啸山庄老主人厄恩肖收养后，与其女凯瑟琳结下了深厚情感。待老厄恩肖去世，其子欣德利对希斯克利夫百般折磨和凌辱，凯瑟琳嫁给了画眉田庄的少爷林顿，希斯克利夫不得不离开山庄。若干年后，他功成名就，回到山庄，对林顿一家及欣德利之子展开报复。",
-        "publisher": "江苏凤凰文艺出版社",
-        "rating": null,
-        "ratingCount": 714,
-        "keywords": [
-          "文学",
-          "外国文学"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "我照样忙我的家务事，深信田庄里只有一个头脑是清醒的，这个头脑就长在我身上。",
-          "highlights": 864
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300172819",
-      "type": "ebook",
-      "title": "唐代长安与西域文明",
-      "author": "向达",
-      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_2gyy6fcrwbeaxc7tnltz8e/t6_cpplatform_2gyy6fcrwbeaxc7tnltz8e1761791580.jpg",
-      "link": "https://weread.qq.com/web/reader/f8f329a0813abaa01g019fc8",
-      "category": "历史-历史文化",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "《唐代长安与西域文明》博采中西史料，选取唐代长安与西域文明的有关者，诸如人物、宫室、服饰、饮食、绘画、乐舞、打毬、宗教等主题，描绘还原了一幅色彩斑斓的历史画卷，阐明了唐代在我国历史上“上汲汉、魏、六朝之余波，下启两宋文明之新运”的重要地位。向达先生除了利用传统的文献资料外，还十分重视使用新出土的墓志资料和文物材料，这样一方面大大补充了前人所辑昭武九姓粟特人的有关活动记载，另一方面也以文物材料形象地解释了西域文化在长安的表现。总之，此书是唐代中西文化交流史方面的力作，被李约瑟评价为“有关在唐代长安的西方人的zui出色",
-        "publisher": "广东旅游出版社出版发行",
-        "rating": null,
-        "ratingCount": 233,
-        "keywords": [
-          "历史",
-          "历史文化"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "康氏 康国人来中国，多以康为氏。",
-          "highlights": 64
+          "text": "我的儿子像阿波利奈尔一样头缠绷带，他在我完全不熟悉的黑暗战场上孤独地负伤。我只能像埋葬战死者那样埋葬我的儿子。鸟热泪不止。",
+          "highlights": 576
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9704,21 +9704,22 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 26740,
-      "days": 4,
-      "averageSeconds": 5348,
+      "seconds": 35951,
+      "days": 5,
+      "averageSeconds": 5991,
       "readTimes": {
         "1796572800": 8045,
         "1796659200": 7297,
         "1796745600": 7394,
-        "1796832000": 4004
+        "1796832000": 4320,
+        "1796918400": 8895
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 50754,
-      "days": 10,
-      "averageSeconds": 4614,
+      "seconds": 59965,
+      "days": 11,
+      "averageSeconds": 4997,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9729,11 +9730,15 @@
         "1796572800": 8045,
         "1796659200": 7297,
         "1796745600": 7394,
-        "1796832000": 4004
+        "1796832000": 4320,
+        "1796918400": 8895
       },
       "categories": [
         {
           "name": "文学"
+        },
+        {
+          "name": "心理"
         },
         {
           "name": "个人成长"
@@ -9751,17 +9756,14 @@
           "name": "哲学宗教"
         },
         {
-          "name": "心理"
-        },
-        {
           "name": "政治军事"
         }
       ]
     },
     "annually": {
-      "seconds": 1333559,
-      "days": 285,
-      "averageSeconds": 3865,
+      "seconds": 1342770,
+      "days": 286,
+      "averageSeconds": 3880,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9774,7 +9776,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 50754
+        "1796054400": 59965
       },
       "categories": [
         {
@@ -9804,8 +9806,8 @@
       ]
     },
     "overall": {
-      "seconds": 3485916,
-      "days": 798,
+      "seconds": 3495127,
+      "days": 799,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9816,7 +9818,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1333559
+        "1767196800": 1342770
       },
       "categories": [
         {
