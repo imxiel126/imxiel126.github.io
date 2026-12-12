@@ -98,8 +98,72 @@
   },
   "news": [
     {
+      "type": "energy",
+      "title": "Why Is Anti-Renewable Energy A Conservative Principle?",
+      "date": "2026-12-12",
+      "summary": "While I was editing David Waterworth’s article on Australia’s renewable energy progress last night, a few lines caught my attention and got me reflecting. David wrote: “Possible hindrances would include extra demand from anticipated data centres coupled with political forces which",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/12/why-is-anti-renewable-energy-a-conservative-principle/"
+    },
+    {
+      "type": "energy",
+      "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
+      "date": "2026-12-12",
+      "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/"
+    },
+    {
+      "type": "energy",
+      "title": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility",
+      "date": "2026-12-12",
+      "summary": "California’s Enersponse evaluation shows why customer load, estimated demand response and planning capability are different measures of grid flexibility. The post California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility/"
+    },
+    {
+      "type": "energy",
+      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+      "date": "2026-12-12",
+      "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/"
+    },
+    {
+      "type": "energy",
+      "title": "Zoox Is Expanding Its Service in San Francisco",
+      "date": "2026-12-12",
+      "summary": "Our San Francisco waitlist is live, and Zoox Explorers are invited to ride What’s new? Zoox is now available across nearly the entire 7×7. We’ve officially expanded across San Francisco, bringing rides to Parkmerced, Bayview, Sunset, Richmond, West Portal, Presidio, Haight, and Bernal Heights,",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/"
+    },
+    {
+      "type": "energy",
+      "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+      "date": "2026-12-12",
+      "summary": "XPENG officially establishes its Hong Kong R&D Centre at Hong Kong Science Park, aiming to build its largest international R&D hub, leveraging Hong Kong’s advantages as an international research and business hub to anchor its global Physical AI layout. Moving beyond smart EVs toward br",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/"
+    },
+    {
+      "type": "energy",
+      "title": "Sunrise Wind Powers On!",
+      "date": "2026-12-12",
+      "summary": "The Offshore Wind Project Generated Its First Electricity While Construction Is Ongoing EAST SETAUKET, NY. — Sunrise Wind, New York’s largest offshore wind project, has generated its first electricity, according to project developer Orsted. Once construction is completed in late 2027, Sunrise Wind w",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/"
+    },
+    {
+      "type": "energy",
+      "title": "BYD’s Electric Bus Sales Soar 232%",
+      "date": "2026-12-12",
+      "summary": "Following up on my report on BYD’s passenger vehicle sales in November, let’s have a look at the company’s commercial vehicle sales. Starting with the buses, BYD had a bug surge in sales in November. With 1,160 electric buses delivered, the company saw a 93.3% increase month over m",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/"
+    },
+    {
       "type": "hydrogen",
-      "title": "Amogy的氨裂解模块获得韩国燃气安全公社认证",
+      "title": "Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -107,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "阿布扎比与新加坡ST工程合作探索用于巴士和出租车的绿色氢能",
+      "title": "Abu Dhabi Partners with Singapore’s ST Engineering to Explore Green Hydrogen for Buses and Taxis",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -115,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Hazer计划于2028年就澳大利亚商用规模绿松石氢气厂做出投资决策",
+      "title": "Hazer Eyes 2028 Investment Decision for Commercial-Scale Turquoise Hydrogen Plant in Australia",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -123,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "斗山燃料电池计划在韩国杨州市氢能城新建氢能发电厂",
+      "title": "Doosan Fuel Cell Plans New Hydrogen Power Plant in South Korea's Yangju Hydrogen City",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -131,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "印度的NTPC正在寻找氢燃料电池和氨燃料发动机的供应商，用于固定式发电",
+      "title": "India's NTPC Seeks Suppliers of Hydrogen Fuel Cells and Ammonia-Fired Engines for Stationary Power",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "蒂森克虏伯纽柯瑞赢得Repsol塔拉戈纳项目150兆瓦电解槽订单",
+      "title": "Thyssenkrupp Nucera Wins 150MW Electrolyser Order for Repsol’s Tarragona Project",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "随着魁北克40亿美元项目面临审查，TES Canada承认氢能卡车市场“存在风险”",
+      "title": "TES Canada Admits Hydrogen Truck Market Is ‘At Risk’ as $4 Billion Quebec Project Faces Scrutiny",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "壳牌的200兆瓦Holland Hydrogen 1工厂预计将于2027年投入运营",
+      "title": "Shell's 200MW Holland Hydrogen 1 Plant Now Expected to Begin Operations in 2027",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -178,54 +242,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UR2FfRFFDTXdzZHZ5bGJCc1RlTllEbUZJdHNvVzRvNXg1SEZZOFRlUWUzUVNRVjlYbVM2XzVXQnlTWWlkMVVSSFBDZjlmSW54aDJJOQ?oc=5"
     },
     {
-      "type": "energy",
-      "title": "英国电网灵活性节约并非收入预测",
-      "date": "2026-12-11",
-      "summary": "Grid flexibility can defer investment and lower system costs. Providers still need contracts and enough margin to deliver the service. The post Britain’s Grid Flexibility Savings Are Not a Revenue Forecast appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/britain-grid-flexibility-savings-not-revenue-forecast/"
-    },
-    {
-      "type": "energy",
-      "title": "电动飞行能否成为常态？",
-      "date": "2026-12-11",
-      "summary": "During my recent visit the XPENG headquarters, I watched the ARIDGE flying car demonstration and the reactions of nearby people. The experience started to make me think that electrified flight could become routine. Something that you could easily see on a daily basis and barely notice. This is the s",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/could-electrified-flight-become-routine/"
-    },
-    {
-      "type": "energy",
-      "title": "在航空公司游说后，各国政府延长了长途航班的免税期",
-      "date": "2026-12-11",
-      "summary": "The European Parliament still has the opportunity to ensure that international airlines pay for their pollution, when it votes early next year. The EU government’s vote to delay the scope extension of the EU’s Emissions Trading System (ETS) to long-haul flights will let millions of tonne",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/governments-extend-long-haul-flight-tax-exemptions-following-airline-lobbying/"
-    },
-    {
-      "type": "energy",
-      "title": "美国陆军正在测试比以往更多的无人驾驶电动汽车",
-      "date": "2026-12-11",
-      "summary": "US self-driving vehicle innovators are lending their expertise to a driverless EV demonstration project at Fort Benning as part of a broader project to bring autonomous operation to the Army's fleet of 150,000 vehicles. The post US Army Testing More Driverless EVs Than Ever Before appeared first on",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/"
-    },
-    {
-      "type": "energy",
-      "title": "地热供暖和制冷可降低美国建筑物的成本和碳排放",
-      "date": "2026-12-11",
-      "summary": "With federal tax credits available through 2034, schools, cities and public utilities have a chance to implement geothermal heating and cooling. Here’s how it works in practice. Heating and cooling buildings with efficient, clean systems is essential to decarbonizing the U.S. economy. Building",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/10/geothermal-heating-cooling-can-cut-costs-carbon-in-us-buildings/"
-    },
-    {
-      "type": "energy",
-      "title": "2026 年 Rivian 自动驾驶与人工智能日",
-      "date": "2026-12-11",
-      "summary": "Point to Point Autonomy+, D2 with Uber, and a Smarter Rivian Assistant At our second Autonomy & AI Day, guests got a behind-the-scenes look at where Rivian Autonomy+ is headed next. We showed what happens when autonomy, custom silicon, and in-vehicle AI are built to work together: vehicles that",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/10/rivian-autonomy-ai-day-2026/"
-    },
-    {
       "type": "policy",
       "title": "国家能源局释放光伏新信号！ - 世纪新能源网",
       "date": "2026-12-11",
@@ -235,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "重复Gutzwiller投影的量子动力学",
+      "title": "Quantum dynamics of repeated Gutzwiller projection",
       "date": "2026-12-10",
       "summary": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupan",
       "source": "arXiv",
@@ -243,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "压力凸起形态如何决定原行星盘中的行星形成效率",
+      "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
       "date": "2026-12-10",
       "summary": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and",
       "source": "arXiv",
@@ -251,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "对称群上的高效量子傅里叶变换",
+      "title": "An efficient quantum Fourier transform over the symmetric group",
       "date": "2026-12-10",
       "summary": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, G",
       "source": "arXiv",
@@ -259,7 +275,7 @@
     },
     {
       "type": "papers",
-      "title": "解锁哈勃太空望远镜的恒星宝藏：TRAPPIST-1的长期近红外光谱变异性表明恒星活动正在演化",
+      "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
       "date": "2026-12-10",
       "summary": "TRAPPIST-1 is the host star of one of the most extensively studied planetary systems, yet stellar contamination remains a major challenge for interpreting its transmission spectra. To better understand stellar contamination, we investigate the long-term near-infrared variability of TRAPPIST-1 using",
       "source": "arXiv",
@@ -267,7 +283,7 @@
     },
     {
       "type": "papers",
-      "title": "用于量子动力学的相干核模拟",
+      "title": "Coherent-core simulation for quantum dynamics",
       "date": "2026-12-10",
       "summary": "The correlations generated during the evolution of a quantum system need not be equally important for all quantities of physical interest. Motivated by this observation, we introduce a general framework for simulating quantum dynamics called coherent-core simulation (CCS). In CCS, we exploit the str",
       "source": "arXiv",
@@ -275,7 +291,7 @@
     },
     {
       "type": "papers",
-      "title": "将小-$x$威尔逊线移至目标快变数",
+      "title": "Shifting small-$x$ Wilson lines to target rapidity",
       "date": "2026-12-10",
       "summary": "We present a formalism for calculating next-to-leading order (NLO) cross sections at small $x$ using a target rapidity regulator. In this formalism, we divide the hard impact factor into modes collinear with the projectile and soft modes, based on their rapidity. The collinear modes agree with the p",
       "source": "arXiv",
@@ -283,7 +299,7 @@
     },
     {
       "type": "papers",
-      "title": "使用神经量子态采样保利传播算符：二维量子磁体的实时关联和激发谱",
+      "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
       "date": "2026-12-10",
       "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a s",
       "source": "arXiv",
@@ -291,7 +307,7 @@
     },
     {
       "type": "papers",
-      "title": "驯化魔术态平行逃逸至量子LDPC码",
+      "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
       "date": "2026-12-10",
       "summary": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher",
       "source": "arXiv",
@@ -299,23 +315,7 @@
     },
     {
       "type": "energy",
-      "title": "塞拉俱乐部在法庭上主张减少化石燃料使用、降低成本",
-      "date": "2026-12-10",
-      "summary": "WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of Appeals for the D.C. Circuit challenging the Federal Energy Regulatory Commission’s approval of the Southwest Power Pool’s grid proposal that favors costly, polluting fossil fuels over renewable",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/"
-    },
-    {
-      "type": "energy",
-      "title": "新《BAAJA法案》要求Entergy和路易斯安那州PSC重新审议Meta天然气扩建提案",
-      "date": "2026-12-10",
-      "summary": "Sierra Club motions to reopen the record based on new permitting law requiring data centers to pay Baton Rouge, Louisiana — In a legal motion filed today, the Sierra Club urges the Louisiana Public Service Commission (PSC) to start over on Entergy’s proposal to build seven new Meta gas plants in ...",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal/"
-    },
-    {
-      "type": "energy",
-      "title": "稳定间隙银实现了可扩展的碲化铋发电",
+      "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
       "date": "2026-12-08",
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
@@ -331,7 +331,7 @@
     },
     {
       "type": "energy",
-      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -339,7 +339,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极子",
+      "title": "Orienting molecular dipoles at soft interfaces",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -347,7 +347,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
+      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -363,7 +363,7 @@
     },
     {
       "type": "energy",
-      "title": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电",
+      "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
       "date": "2026-11-30",
       "summary": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
       "source": "Nature Energy",
@@ -371,7 +371,7 @@
     },
     {
       "type": "energy",
-      "title": "锂离子的分子锁定可提高钙钛矿太阳能电池的效率和稳定性",
+      "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02173-9 Spiro-OMeTAD is a common hole-transporting material in n–i–p perovskite solar cells but suffers from instabilities caused by mobile lithium dopant ions. Pan et al. incorporate a molecular locking additive in Spiro-OMeT",
       "source": "Nature Energy",
@@ -379,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "调控质子转移以实现从空气中稳定、高效地捕获CO 2",
+      "title": "Regulation of proton transference for stable and efficient reactive capture of CO 2 from air",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
       "source": "Nature Energy",
@@ -395,7 +395,7 @@
     },
     {
       "type": "energy",
-      "title": "轮廓化可减轻固态电池放电时锂/陶瓷电解质界面的空隙",
+      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
       "date": "2026-11-23",
       "summary": "Nature Energy, Published online: 23 November 2026; doi:10.1038/s41560-026-02172-w Discharge-induced voids are a major barrier to practical lithium metal solid-state batteries. Here the authors show that an egg-box-contoured lithium–electrolyte interface increases the voiding threshold by an order of",
       "source": "Nature Energy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-12T05:46:10+00:00"
+  "synced_at": "2026-12-12T21:58:46+00:00"
 }
