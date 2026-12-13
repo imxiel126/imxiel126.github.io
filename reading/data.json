@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-13T14:30:43.648149+00:00",
+  "updated": "2026-12-13T18:33:02.252515+00:00",
   "books": [
     {
       "id": "3300016795",
@@ -9704,24 +9704,16 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 39554,
-      "days": 7,
-      "averageSeconds": 5650,
-      "readTimes": {
-        "1796572800": 8045,
-        "1796659200": 7297,
-        "1796745600": 7394,
-        "1796832000": 4320,
-        "1796918400": 8895,
-        "1797004800": 3052,
-        "1797091200": 551
-      },
+      "seconds": 0,
+      "days": 0,
+      "averageSeconds": 0,
+      "readTimes": {},
       "categories": []
     },
     "monthly": {
       "seconds": 63568,
       "days": 13,
-      "averageSeconds": 4889,
+      "averageSeconds": 4540,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9767,7 +9759,7 @@
     "annually": {
       "seconds": 1346373,
       "days": 288,
-      "averageSeconds": 3880,
+      "averageSeconds": 3868,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
