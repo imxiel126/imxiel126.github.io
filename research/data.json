@@ -98,68 +98,76 @@
   },
   "news": [
     {
+      "type": "policy",
+      "title": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 - 国际氢能网",
+      "date": "2026-12-14",
+      "summary": "重磅！国家能源局：氢（氨、醇）储能纳入《新型储能项目管理规范》 国际氢能网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ES2V1NmNaY2FkWGl6MDFuS2hZdXgtRGdIUkpzeTdXU3o3cVJjaWFMVGZqa3VzX2ZZaFpCZG1QZGtBdmxscDMxT2NXNGloUkNGcHk4NQ?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "多亏了唐纳德·特朗普，能源领域有了新的世界秩序",
+      "date": "2026-12-13",
+      "summary": "Actions have consequences, even for those who think they are above the law. In 2023, Donald Trump told a group of oil and gas executives — lead by Harold Hamm, the tycoon who spearheaded the use of fracking to unlock hard to reach oil and gas reserves — to pony ... [continued] The post T",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/thanks-to-donald-trump-theres-a-new-world-order-in-energy/"
+    },
+    {
+      "type": "energy",
+      "title": "正当特斯拉利好消息不断之际，特斯拉投资者纷纷转向 SpaceX",
+      "date": "2026-12-13",
+      "summary": "A quick disclaimer before I start, this article has some negative thoughts about Elon Musk and about Tesla. I still support both of them, I’m a Tesla shareholder, I’ve driven electric for 15 years, and I believe in their future. But a fair look at this month needs both the ... [continued",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/tesla-investors-are-jumping-to-spacex-just-as-teslas-good-news-piles-up/"
+    },
+    {
+      "type": "energy",
+      "title": "趁着油价（相对）低廉，尽情享受吧……",
+      "date": "2026-12-13",
+      "summary": "An end to the Iran war is nowhere in sight, but drivers in the US are still clinging to their gasmobiles despite the high cost of fuel. The post Enjoy Those (Relatively) Low Gas Prices While You Can… appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/iran-war-fracking-wastewater-fuel-price-us-ev-sales/"
+    },
+    {
+      "type": "energy",
+      "title": "600万美元的海底采矿拍卖，美属萨摩亚却无权分享收益",
+      "date": "2026-12-13",
+      "summary": "The company that pushed Washington to open seabed leases near American Samoa did not show up to bid. When the auction closed on November 19, Wetstone U.S. Ventures was the sole bidder, offering the $3 million minimum on each of two areas covering 31.5 million acres. The provisional federal high ...",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/american-samoa-seabed-auction-revenue-share/"
+    },
+    {
+      "type": "energy",
+      "title": "德国电网改造在原煤电厂释放出4吉瓦时的电池容量",
+      "date": "2026-12-13",
+      "summary": "Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releas",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/"
+    },
+    {
+      "type": "energy",
+      "title": "菲律宾电动巴士公司希望改善当地公共交通",
+      "date": "2026-12-13",
+      "summary": "With better electric buses, software defined operations and efficient fleet management “IMAGINE, during my master’s classes in Transport and City Planning, the professor showed photos of ‘how not to engineer roads,’ and ‘how not to operate public transportation,’",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/philippine-ev-bus-company-wants-to-fix-local-public-transportation/"
+    },
+    {
+      "type": "energy",
+      "title": "VinGroup出租车公司进军瑞典市场",
+      "date": "2026-12-13",
+      "summary": "The VinFast-backed Green SM electric taxi operator enters its 10th country GREEN SM has expanded its international operations to Sweden, launching a fully electric taxi service in Stockholm as the Vietnamese mobility company continues its push into North America and Europe. The launch represents the",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/13/vingroup-taxi-company-expands-to-sweden/"
+    },
+    {
       "type": "energy",
       "title": "Rivian 是否真的会以 50 美元的点对点驾驶辅助功能与特斯拉竞争？",
       "date": "2026-12-13",
       "summary": "Tesla has been talking about point-to-point self-driving for about a decade. Remember that Elon Musk tweeted the following in January of 2016: “In ~2 years, summon should work anywhere connected by land & not blocked by borders, eg you’re in LA and the car is in NY.” Later in t",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/12/is-rivian-going-to-really-compete-with-tesla-with-50-point-to-point-driving-assistance/"
-    },
-    {
-      "type": "energy",
-      "title": "安德鲁·卡内基与“绿色长城”",
-      "date": "2026-12-13",
-      "summary": "How would you like to be known and remembered as the greatest person of the 21st century? Would you like to be a person who showed others how they can become great? Would you like to be a person who gave some benefit for everyone alive, now and for the ... [continued] The post Andrew Carnegie And Th",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/12/andrew-carnegie-and-the-great-green-wall/"
-    },
-    {
-      "type": "energy",
-      "title": "为什么反对可再生能源是一项保守主义原则？",
-      "date": "2026-12-12",
-      "summary": "While I was editing David Waterworth’s article on Australia’s renewable energy progress last night, a few lines caught my attention and got me reflecting. David wrote: “Possible hindrances would include extra demand from anticipated data centres coupled with political forces which",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/12/why-is-anti-renewable-energy-a-conservative-principle/"
-    },
-    {
-      "type": "energy",
-      "title": "固态硫化物电动汽车电池笑到了最后",
-      "date": "2026-12-12",
-      "summary": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State Sulfide EV Batteries Are Getting The Last Laugh appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/"
-    },
-    {
-      "type": "energy",
-      "title": "加州的300兆瓦用户负荷并非300兆瓦的电网灵活性",
-      "date": "2026-12-12",
-      "summary": "California’s Enersponse evaluation shows why customer load, estimated demand response and planning capability are different measures of grid flexibility. The post California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility/"
-    },
-    {
-      "type": "energy",
-      "title": "尽管存在障碍和反对声音，澳大利亚仍朝着可再生能源目标稳步前进",
-      "date": "2026-12-12",
-      "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/"
-    },
-    {
-      "type": "energy",
-      "title": "Zoox 正在旧金山拓展服务",
-      "date": "2026-12-12",
-      "summary": "Our San Francisco waitlist is live, and Zoox Explorers are invited to ride What’s new? Zoox is now available across nearly the entire 7×7. We’ve officially expanded across San Francisco, bringing rides to Parkmerced, Bayview, Sunset, Richmond, West Portal, Presidio, Haight, and Bernal Heights,",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/"
-    },
-    {
-      "type": "energy",
-      "title": "小鹏汽车成立香港物理人工智能研发中心，有望成为其最大的国际研发中心，以加速全球战略",
-      "date": "2026-12-12",
-      "summary": "XPENG officially establishes its Hong Kong R&D Centre at Hong Kong Science Park, aiming to build its largest international R&D hub, leveraging Hong Kong’s advantages as an international research and business hub to anchor its global Physical AI layout. Moving beyond smart EVs toward br",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/"
     },
     {
       "type": "policy",
@@ -179,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "阿布扎比与新加坡ST工程合作探索用于巴士和出租车的绿色氢能",
+      "title": "阿布扎比与新加坡ST工程合作，探索用于巴士和出租车的绿色氢能",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Hazer计划于2028年就澳大利亚商用规模绿松石氢气厂的投资做出决策",
+      "title": "Hazer计划于2028年就澳大利亚商用规模绿松石氢气厂做出投资决策",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "印度的NTPC正在寻求氢燃料电池和氨燃料发动机的供应商，用于固定式发电",
+      "title": "印度的NTPC正在寻求氢燃料电池和氨燃料发动机供应商，用于固定式发电",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -211,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "蒂森克虏伯纽凯萨赢得Repsol塔拉戈纳项目150兆瓦电解槽订单",
+      "title": "蒂森克虏伯纽伦获Repsol塔拉戈纳项目150兆瓦电解槽订单",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -219,7 +227,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "随着40亿美元的魁北克项目面临审查，TES Canada承认氢能卡车市场“存在风险”",
+      "title": "随着40亿美元的魁北克项目面临审查，TES加拿大承认氢能卡车市场“存在风险”",
       "date": "2026-12-11",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -232,6 +240,70 @@
       "summary": "",
       "source": "Fuel Cells Works",
       "url": "https://fuelcellsworks.com/2026/12/10/electrolyzer/shell-s-200mw-holland-hydrogen-1-plant-now-expected-to-begin-operations-in-2027"
+    },
+    {
+      "type": "papers",
+      "title": "来自盖亚DR4历元天体测量学的OB星固有多重性：双星比例以及跨质量和年龄的周期分布",
+      "date": "2026-12-11",
+      "summary": "Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. Nevertheless, massive binaries has so far been constrained by small samples, in particular for periods longer than ~100 d. Gaia DR4 epoch astrometry now enables the analysis of a large",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.19019v1"
+    },
+    {
+      "type": "papers",
+      "title": "来自动态径向模式的暗辐射",
+      "date": "2026-12-11",
+      "summary": "In the minimal Higgs portal with one complex scalar singlet, the spontaneous breaking of a global $U(1)$ symmetry produces a massive radial excitation and a Nambu-Goldstone boson, whose populations evolve cosmologically. We solve the coupled Boltzmann equations for the momentum distributions of the",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.19014v1"
+    },
+    {
+      "type": "papers",
+      "title": "用于非凸黑盒优化的随机子空间梯度下降算法",
+      "date": "2026-12-11",
+      "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluatio",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18971v1"
+    },
+    {
+      "type": "papers",
+      "title": "J-PAS考古与窄带光度法：光度法对恒星元素丰度的敏感性",
+      "date": "2026-12-11",
+      "summary": "Archaeological studies exploit measurements of chemical abundances to infer the past evolution of galaxies, including our own. To date, most of these studies have been performed with spectroscopic observations. Yet, the Javalambre Physics of the Accelerating Universe Astrophysical Survey (J-PAS) fil",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18935v1"
+    },
+    {
+      "type": "papers",
+      "title": "WBe$_2$超导能隙的软点接触光谱",
+      "date": "2026-12-11",
+      "summary": "The superconducting state of WBe$_2$ has recently been established through transport and thermodynamic measurements, but its superconducting energy gap has not yet been directly characterized spectroscopically. Here, we investigate the superconducting properties of WBe$_2$ using soft point-contact A",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18907v1"
+    },
+    {
+      "type": "papers",
+      "title": "$2.5<z\\leq5$范围内最明亮类星体的QUBRICS集合",
+      "date": "2026-12-11",
+      "summary": "The most luminous quasars provide constraints on supermassive black hole growth and the evolution of the quasar luminosity function. Their study requires large-area samples with well-characterized completeness and multiwavelength information. We present the QUBRICS Collection of luminous quasars at",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18884v1"
+    },
+    {
+      "type": "papers",
+      "title": "任意特征下平面曲线的永田不等式初等证明",
+      "date": "2026-12-11",
+      "summary": "For any field $k$ with prime field $k_0$ and any integer $r \\ge 10$, at the geometric generic $r$-tuple $P_i = (X_i:Y_i:1)$ of $\\mathbb{P}^2$ over $k$, every nonzero form $f \\in S_d(\\overline{F})$ ($d \\ge 1$, $F = k(X_1,Y_1,\\ldots,X_r,Y_r)$) satisfies $\\sum_{i=1}^r \\mathrm{mult}_{P_i}(f) < d\\sqrt{r}",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18883v1"
+    },
+    {
+      "type": "papers",
+      "title": "致密双星群体的全局结构：双星序列和混合序列",
+      "date": "2026-12-11",
+      "summary": "The growing number of gravitational-wave signals detected by the LIGO, Virgo, and KAGRA experiments is unveiling an increasingly detailed portrait of the compact binary landscape. Current datasets are indicative of complex structure in the distributions of compact binary masses, spins, and redshifts",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18858v1"
     },
     {
       "type": "energy",
@@ -247,71 +319,7 @@
       "date": "2026-12-11",
       "summary": "国家能源局释放光伏新信号！ 世纪新能源网",
       "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wdEhUOFVLaGlHZlFPMUxZV1pPckJoNkZQX2ZOdVVoVTlwTHhZWnVNb1U1QkNlRG5tdndpYjJObjdFU2ZfQUlyV044cHNUb3VYZkE?oc=5"
-    },
-    {
-      "type": "papers",
-      "title": "Quantum dynamics of repeated Gutzwiller projection",
-      "date": "2026-12-10",
-      "summary": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupan",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17337v1"
-    },
-    {
-      "type": "papers",
-      "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
-      "date": "2026-12-10",
-      "summary": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17332v1"
-    },
-    {
-      "type": "papers",
-      "title": "An efficient quantum Fourier transform over the symmetric group",
-      "date": "2026-12-10",
-      "summary": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, G",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17325v1"
-    },
-    {
-      "type": "papers",
-      "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
-      "date": "2026-12-10",
-      "summary": "TRAPPIST-1 is the host star of one of the most extensively studied planetary systems, yet stellar contamination remains a major challenge for interpreting its transmission spectra. To better understand stellar contamination, we investigate the long-term near-infrared variability of TRAPPIST-1 using",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17311v1"
-    },
-    {
-      "type": "papers",
-      "title": "Coherent-core simulation for quantum dynamics",
-      "date": "2026-12-10",
-      "summary": "The correlations generated during the evolution of a quantum system need not be equally important for all quantities of physical interest. Motivated by this observation, we introduce a general framework for simulating quantum dynamics called coherent-core simulation (CCS). In CCS, we exploit the str",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17309v1"
-    },
-    {
-      "type": "papers",
-      "title": "Shifting small-$x$ Wilson lines to target rapidity",
-      "date": "2026-12-10",
-      "summary": "We present a formalism for calculating next-to-leading order (NLO) cross sections at small $x$ using a target rapidity regulator. In this formalism, we divide the hard impact factor into modes collinear with the projectile and soft modes, based on their rapidity. The collinear modes agree with the p",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17298v1"
-    },
-    {
-      "type": "papers",
-      "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
-      "date": "2026-12-10",
-      "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a s",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17286v1"
-    },
-    {
-      "type": "papers",
-      "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
-      "date": "2026-12-10",
-      "summary": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17257v1"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVGFwT1BpNHQ0RkpoOGNVR3BVZ1djYzd6V2M2UG5iWUJZb3pyc3NINWd4TVdmR2hYSmx3ZXBMX2E4alRlU2dKMjdYdDBZcFZMR2djcQ?oc=5"
     },
     {
       "type": "energy",
@@ -379,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "调控质子转移以实现从空气中稳定、高效地捕获CO 2",
+      "title": "调控质子转移，实现从空气中稳定、高效地捕获CO 2",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02158-8 Direct air capture integrated with electrosynthesis to produce fuels and chemicals is hindered by high energy consumption and limited operational lifetimes. Here the authors identify proton management as crucial for st",
       "source": "Nature Energy",
@@ -395,7 +403,7 @@
     },
     {
       "type": "energy",
-      "title": "在固态电池放电时，轮廓化可减轻锂/陶瓷电解质界面的空隙",
+      "title": "轮廓化可减轻固态电池放电时锂/陶瓷电解质界面的空隙",
       "date": "2026-11-23",
       "summary": "Nature Energy, Published online: 23 November 2026; doi:10.1038/s41560-026-02172-w Discharge-induced voids are a major barrier to practical lithium metal solid-state batteries. Here the authors show that an egg-box-contoured lithium–electrolyte interface increases the voiding threshold by an order of",
       "source": "Nature Energy",
@@ -467,14 +475,6 @@
     },
     {
       "type": "policy",
-      "title": "开展氢能矿卡规模化替代燃油重卡！《煤炭工业发展“十五五”规划》发布 - 碳索氢能网",
-      "date": "2026-08-11",
-      "summary": "开展氢能矿卡规模化替代燃油重卡！《煤炭工业发展“十五五”规划》发布 碳索氢能网",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50MWRDNVpWQm5mRXJHMFU1OEZ0U2dtX0JkYTNVSG9qM0NlRkhrM3FOa25oenVGOWl4dFB2cGd4amEyNjI2N0liSHpiZVdBaUNTTWRyNF9GNVQwTHJjMXlv?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 - 安全内参",
       "date": "2026-08-03",
       "summary": "国家发改委、国家能源局印发《新型电力系统建设“十五五”规划》 安全内参",
@@ -523,11 +523,11 @@
     },
     {
       "type": "policy",
-      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
+      "title": "重磅！国家级绿电直连政策发布 - https://www.gdshe.org/",
       "date": "2026-05-20",
-      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
+      "summary": "重磅！国家级绿电直连政策发布 https://www.gdshe.org/",
       "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QW5pMEFqekZVQ3pLYkVqX0JhaGJuSVYxRWZKMnlvczgtVXVMQV9VaS1BY2NCdlRvNFZmLUpPcDA3bTdPT2sxbzRScE9MRkVrNUE?oc=5"
     },
     {
       "type": "energy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-13T13:13:47+00:00"
+  "synced_at": "2026-12-14T07:44:20+00:00"
 }
