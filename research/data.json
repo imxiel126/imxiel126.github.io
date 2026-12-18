@@ -99,6 +99,94 @@
   "news": [
     {
       "type": "energy",
+      "title": "Rivian以5.2万美元的价格推出R2 Premium",
+      "date": "2026-12-18",
+      "summary": "About 6 months ago, Rivian launched the R2. However, initially, it was just the $58,000 R2 Performance with Launch Package that was being delivered to customers. (Technically, the price is $57,990, but I am just irritated by pricing like this that is $10 less than $58,000 to make it seem ... [contin",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/rivian-releases-r2-premium-for-52000/"
+    },
+    {
+      "type": "energy",
+      "title": "新报告：清洁能源项目将为德州经济注入750亿美元",
+      "date": "2026-12-18",
+      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/"
+    },
+    {
+      "type": "policy",
+      "title": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 - 碳索氢能网",
+      "date": "2026-12-18",
+      "summary": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 碳索氢能网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcFJ5UzJna2tDaFNjMGpkT0lRT0hYMTdNMk14NjdvcEdYSGpjNi1taF8xN3I4OFg2N0NmOHpjZ2ROOXdFUjhveERKaUFSaHRteXlVSUs3cmNQaWlmbGhzNg?oc=5"
+    },
+    {
+      "type": "hydrogen",
+      "title": "日本通运推出日本首款量产燃料电池重型卡车",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/nippon-express-introduces-the-first-mass-produced-fuel-cell-heavy-duty-truck-in-japan"
+    },
+    {
+      "type": "hydrogen",
+      "title": "出光为丰田赛车卡丁车提供100%氢基电子燃料",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/japan-s-idemitsu-supplies-hydrogen-based-synthetic-gasoline-to-entire-toyota-kart-racing-field-in-national-first"
+    },
+    {
+      "type": "hydrogen",
+      "title": "FuelCell Energy交付首批8.75兆瓦数据中心燃料电池，年度运营亏损扩大至2.02亿美元",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/electrolyzer/fuelcell-energy-delivers-first-8-75mw-of-data-centre-fuel-cells-as-annual-operating-loss-widens-to-202m"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Horizon推出C-20k轻型燃料电池系统，提升重型无人机续航能力",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/horizon-unveils-c-20k-lightweight-fuel-cell-system-boosting-heavy-lift-uav-endurance"
+    },
+    {
+      "type": "hydrogen",
+      "title": "上海瑞华集团表示，旗下子公司将以184万欧元的价格出售四辆氢燃料电池卡车",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/shanghai-refire-group-says-unit-to-sell-four-hydrogen-fuel-cell-trucks-for-eur-1-84-million"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Greentech宣布为其Hydrogen-of-Things(R)平台推出量子安全架构的进步",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/16/clean-technology/greentech-announces-quantum-safe-architecture-advancement-for-its-hydrogen-of-things-r-platform"
+    },
+    {
+      "type": "hydrogen",
+      "title": "德国氢能网络运营商推出中央容量平台，预订量已超过3.5吉瓦",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/h2/german-hydrogen-network-operators-launch-central-capacity-platform-as-reservations-exceed-3-5gw"
+    },
+    {
+      "type": "hydrogen",
+      "title": "VINSSEN获得亚洲首个250千瓦PEM燃料电池动力装置的RINA型式认可",
+      "date": "2026-12-17",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/vinssen-secures-asia-s-first-rina-type-approval-for-a-250-kw-pem-fuel-cell-power-installation"
+    },
+    {
+      "type": "energy",
       "title": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 - 世纪新能源网",
       "date": "2026-12-17",
       "summary": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 世纪新能源网",
@@ -115,7 +203,39 @@
     },
     {
       "type": "energy",
-      "title": "想在佛罗里达州拥有一处安全的房产吗？不妨考虑在红树林附近置业。",
+      "title": "美国能源部发布紧急命令，允许田纳西河谷管理局的坎伯兰燃煤电厂免于办理许可证",
+      "date": "2026-12-17",
+      "summary": "NASHVILLE, Tennessee — The Department of Energy has issued an emergency order to keep the Tennessee Valley Authority’s coal-fired units at the Cumberland Fossil Plant online without a major air pollution permit. In February, TVA decided to keep both the Cumberland and the Kingston coal plants online",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/energy-department-issues-emergency-order-lets-tvas-cumberland-coal-plant-skip-permits/"
+    },
+    {
+      "type": "energy",
+      "title": "魁北克省环境部（UDEQ）撤销了本会允许增加污染的IPP批准令",
+      "date": "2026-12-17",
+      "summary": "Salt Lake City — The Utah Department of Environmental Quality (UDEQ) yesterday issued its decision to remand certain issues regarding an approval order that would have allowed both gas and coal units at the Intermountain Power Plant (IPP), near Delta, to operate without requiring any additional poll",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/udeq-remands-ipp-approval-order-that-would-have-allowed-increased-pollution/"
+    },
+    {
+      "type": "energy",
+      "title": "荷兰可再生柴油价格表明驳船为何需要的不只是生物燃料",
+      "date": "2026-12-17",
+      "summary": "Dutch barge operators began 2026 with an expensive surprise. On January 15, Koninklijke Binnenvaart Nederland reported renewable diesel at about €1.40 per litre, up from €0.70 the previous year, while conventional marine diesel cost roughly €0.50. For operators that had been using hydrotreated veget",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/dutch-renewable-diesel-prices-show-why-barges-need-more-than-biofuels/"
+    },
+    {
+      "type": "energy",
+      "title": "特朗普再次背叛煤炭工人，发放43亿美元地热贷款",
+      "date": "2026-12-17",
+      "summary": "Despite last year's sharp U-turn in federal energy policy, the Trump administration is putting serious money behind the domestic geothermal energy industry with a $4.3 billion loan to expand the Project Cape facility in Utah The post Trump Stabs Coal Workers In Back Again With $4.3 Billion Geotherma",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/17/fervo-geothermal-energy-trump-policy-coal-fail/"
+    },
+    {
+      "type": "energy",
+      "title": "想在佛罗里达州拥有一处安全的房产吗？不妨在红树林附近置业。",
       "date": "2026-12-17",
       "summary": "Florida’s floods have been in the news again this week. El Niño — that naturally occurring climate pattern that combines weakened trade winds with unusually warm water — is affecting areas as far removed from the central and eastern tropical Pacific Ocean as Florida. Snowbirds are",
       "source": "CleanTechnica",
@@ -128,118 +248,6 @@
       "summary": "Whether it’s toward a touchdown or a dropoff, both the 49ers and Waymo have one thing in common: drive. Now, the Faithful have a brand-new way to travel to kickoff as Waymo launches a multiyear partnership as the team’s Official Ride-Hailing Partner. Waymo provides a seamless, door-to-door rid",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers/"
-    },
-    {
-      "type": "energy",
-      "title": "5.46亿公里之后：新数据显示，Waymo每天可避免超过两起造成人员受伤的碰撞事故",
-      "date": "2026-12-17",
-      "summary": "Our latest Safety Impact Data Hub update is our most extensive safety data report to date—more than doubling our self-reporting footprint by adding newly available, statistically-significant data from our operations in six additional cities: Dallas, Houston, Miami, Nashville, Orlando, and San Antoni",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day/"
-    },
-    {
-      "type": "energy",
-      "title": "奇瑞的发展轨迹现已超越汽车领域，涉足人工智能、机器人、飞行出租车、电网储能等领域",
-      "date": "2026-12-17",
-      "summary": "CHERY is extending its technology development beyond passenger vehicles into robotics, autonomous driving, electric aviation and energy infrastructure, using its automotive engineering capabilities to support applications across multiple industries. At its Global Innovation Conference in Wuhu, China",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/chery-expands-beyond-cars-into-ai-robotics-flying-taxis-and-grid-storage/"
-    },
-    {
-      "type": "energy",
-      "title": "塞拉俱乐部对推迟在北极国家野生动物保护区进行石油勘探的决定表示欢迎",
-      "date": "2026-12-17",
-      "summary": "ANCHORAGE, Alaska — Yesterday, the Alaska Industrial Development and Export Authority (AIDEA) board approved a resolution to delay seismic testing in the Arctic National Wildlife Refuge’s coastal plain until 2028, citing outstanding permitting requirements and ongoing litigation. Under former Govern",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/sierra-club-welcomes-decision-to-delay-oil-exploration-in-arctic-national-wildlife-refuge/"
-    },
-    {
-      "type": "energy",
-      "title": "特朗普的环保署取消了更多针对燃煤电厂的公共卫生保障措施",
-      "date": "2026-12-17",
-      "summary": "Washington, D.C. — Yesterday, the Trump administration signed a rule rolling back guardrails that limit harmful pollution from coal-fired power plants and decrease cross-state air pollution. In so doing, Trump’s EPA has approved do-nothing state plans from Alabama, Arizona, Kentucky, Minnesota, Miss",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/trump-epa-eliminates-more-public-health-safeguards-for-coal-plants/"
-    },
-    {
-      "type": "energy",
-      "title": "佐治亚州公共服务委员会要求数据中心分摊燃油成本",
-      "date": "2026-12-17",
-      "summary": "ATLANTA — The Georgia Public Service Commission voted unanimously to require Georgia Power’s data centers and other large energy users to pay for additional fuel costs they cause. The decision reverses the PSC’s decision to burden everyday ratepayers with the cost of data center development. In resp",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/georgia-psc-requires-data-centers-to-pay-for-fair-share-of-fuel-costs/"
-    },
-    {
-      "type": "energy",
-      "title": "塞拉俱乐部谴责路易斯安那州公共事务委员会（PSC）非法批准Meta天然气发电厂",
-      "date": "2026-12-17",
-      "summary": "Entergy’s seven new gas plants, transmission lines, and fuel costs could increase customer prices BATON ROUGE, Louisiana — Today the Louisiana Public Service Commission (PSC) unlawfully approved a massive, polluting, and expensive gas buildout proposed by Entergy to serve one customer: Meta. T",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/16/sierra-club-denounces-unlawful-louisiana-psc-approval-of-meta-gas-plants/"
-    },
-    {
-      "type": "hydrogen",
-      "title": "英国创新企业Snowfox Discovery获得首张在加拿大勘探天然氢的许可证",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/green-hydrogen/british-innovator-snowfox-discovery-secures-first-of-a-kind-licence-to-locate-naturally-occurring-hydrogen-in-canada"
-    },
-    {
-      "type": "hydrogen",
-      "title": "WATT HOME™备用电源现已通过1-Tom-Plumber面向匹兹堡地区的业主提供",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber"
-    },
-    {
-      "type": "hydrogen",
-      "title": "GeoPura将学徒招录人数翻倍，以培养清洁能源技能",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/h2/geopura-doubles-apprentice-intake-to-develop-clean-energy-skills"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Next Hydrogen与Integrated Energy & Power Solutions签署谅解备忘录，合作开发阿尔伯塔省的绿色氢能项目",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/next-hydrogen-and-integrated-energy-and-power-solutions-sign-mou-to-co-develop-green-hydrogen-projects-in-alberta"
-    },
-    {
-      "type": "hydrogen",
-      "title": "氢能卡车穿越加拿大落基山脉，运送货物1046公里",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/hydrogen-powered-semi-truck-hauls-freight-1-046km-across-canadian-rockies-in-alberta-backed-trial"
-    },
-    {
-      "type": "hydrogen",
-      "title": "宝马集团测试燃料电池和内燃式氢动力卡车",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/bmw-group-tests-fuel-cell-and-combustion-powered-hydrogen-trucks"
-    },
-    {
-      "type": "hydrogen",
-      "title": "现代钢铁选择达涅利合作开展氢基炼钢试点项目，为58亿美元的美国工厂铺路",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/hyundai-steel-selects-danieli-for-hydrogen-based-steelmaking-pilot-ahead-of-5-8bn-us-plant"
-    },
-    {
-      "type": "hydrogen",
-      "title": "印度科钦造船厂为荷兰运营商Samskip下水氢动力集装箱船",
-      "date": "2026-12-16",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/h2/india-s-cochin-shipyard-launches-hydrogen-powered-container-ship-for-dutch-operator-samskip"
     },
     {
       "type": "papers",
@@ -299,7 +307,7 @@
     },
     {
       "type": "papers",
-      "title": "量化Minima的小提琴沟，以评估潜在的长度缩短",
+      "title": "量化Minima的小提琴通道以评估潜在的长度缩短",
       "date": "2026-12-16",
       "summary": "Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to dimensional standards that emerged during the 18th century. Identifying such alterations is of major",
       "source": "arXiv",
@@ -371,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
+      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -379,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "千克级n型碲化铋中的离子钉扎，用于高效稳定的热电发电",
+      "title": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电",
       "date": "2026-11-30",
       "summary": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
       "source": "Nature Energy",
@@ -395,19 +403,19 @@
     },
     {
       "type": "energy",
+      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+      "date": "2026-11-27",
+      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum - World Economic Forum",
       "date": "2026-11-23",
       "summary": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum World Economic Forum",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25KUU8ydzNMSlh3RzkxRU1jcWsxMFJiWW5kWG1aOXhHeEotakVndWpLY0MwY00zR1hreWN0SzVVaThnUkxlZXl6c08zQVg1SWZyTHV4eVdrOTYxUWptcF9hZ0s2Z1BibHd4Q3VxaXpRQ3VMOXV5SEktUXZEZWZkbXlqdU0wckd4WHdTX0t3S0tLQWl6SUU5QVRONUwzd3VuQ0w4cHNSbWlfcmdkX1p2bw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
-      "date": "2026-11-10",
-      "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
     },
     {
       "type": "policy",
@@ -480,14 +488,6 @@
       "summary": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 UN News",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yMnRtMXRKVER3MTFJWFp2SGNfTmlCYWctMDVwelZSNVNsUnV1T2U0dGhtbDRNM1F3MGtjeS14OHlhdFVOSi1Wa2xINWgxendJcEVzOEVLWQ?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "全球氢能产业迈向规模化应用关键期（国际视点） - 人民日报",
-      "date": "2026-07-21",
-      "summary": "全球氢能产业迈向规模化应用关键期（国际视点） 人民日报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-17T21:58:15+00:00"
+  "synced_at": "2026-12-18T05:06:27+00:00"
 }
