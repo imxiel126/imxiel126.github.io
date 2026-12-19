@@ -99,7 +99,55 @@
   "news": [
     {
       "type": "energy",
-      "title": "特朗普迫使一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨",
+      "title": "一项新研究表明，美国儿童因电动自行车和电动滑板车受伤的事件急剧增加",
+      "date": "2026-12-19",
+      "summary": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/"
+    },
+    {
+      "type": "energy",
+      "title": "太阳能与储能行业就参议院通过《农业法案》发表声明",
+      "date": "2026-12-19",
+      "summary": "Farm, Food, and National Security Act of 2026 Now Heads to President’s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the Farm, Food, and National Security Act of 2026: “This long-awaited Farm Bill w",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/"
+    },
+    {
+      "type": "energy",
+      "title": "现代汽车集团签署新万金人工智能数据中心和太阳能发电项目投资协议",
+      "date": "2026-12-19",
+      "summary": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power facilitie",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/"
+    },
+    {
+      "type": "energy",
+      "title": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电发展10周年",
+      "date": "2026-12-19",
+      "summary": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe Courtney and Aundre Bumgarder, Sierra Club, Save the Sound, and others gathered t",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/"
+    },
+    {
+      "type": "energy",
+      "title": "超越碰撞测试：成为“五星安全组织”在实践中真正意味着什么",
+      "date": "2026-12-19",
+      "summary": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical foundation of safety—and 100% of Waymo’s commercial fleet is built on vehicle platforms awarded top ratings",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/beyond-the-crash-test-what-being-a-5-star-safety-organization-actually-means-in-practice/"
+    },
+    {
+      "type": "energy",
+      "title": "塞拉俱乐部谴责特朗普政府放松重型卡车污染标准",
+      "date": "2026-12-19",
+      "summary": "Trump EPA Delivers on Request from the Trucking Industry WASHINGTON, D.C. — Today, Trump’s Environmental Protection Agency finalized a roll back weakening the standards that regulate nitrogen oxide emissions from heavy-duty vehicle engines. Weaker federal truck NOx pollution standards will lead to m",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/sierra-club-condemns-trump-administrations-weakened-pollution-standards-for-heavy-duty-trucks/"
+    },
+    {
+      "type": "energy",
+      "title": "特朗普强迫一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨",
       "date": "2026-12-19",
       "summary": "Organizations are planning to take action to contest the U.S. Department of Energy’s Section 202(c) BECKER, Minnesota — National and local environmental and public interest groups are considering legal action after the Trump administration’s Department of Energy today invoked an emergency order to f",
       "source": "CleanTechnica",
@@ -107,7 +155,7 @@
     },
     {
       "type": "energy",
-      "title": "自首个非法命令发布一年后，特朗普政府第五次延长印第安纳州的煤炭开采期限",
+      "title": "自首次非法下令以来已过去一年，特朗普政府第五次延长印第安纳州的煤炭开采期限",
       "date": "2026-12-19",
       "summary": "INDIANA — A year since the first order, the Trump Department of Energy (DOE) has renewed its illegal extension for the Culley and Schahfer coal-fired power plants a fifth time–further racking up a bill for midwest customers. Last month, the administration attempted yet another illegal renewal of the",
       "source": "CleanTechnica",
@@ -115,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动式加氢网络",
+      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂",
+      "title": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首个乙醇制氢厂",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -186,72 +234,8 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5"
     },
     {
-      "type": "energy",
-      "title": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 - 联合早报",
-      "date": "2026-12-18",
-      "summary": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 联合早报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDEyZzNhTWVQa3MtX3VVQ2FXT0VWQ1drekJJYnlGN01zM1FXcU9Ua080Y3BBYXhONVp1em9PZnBjNktuSlNGTWRfaE5RMl9ZYkxHTGMwZ21TaVhyWWgybGs1MWFsZ0p2bUZxeGE5NG8?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "Google 的数据中心拥有 1 GW 的需求响应交易。计算仍然是第一位的。",
-      "date": "2026-12-18",
-      "summary": "Google announced in March that it had signed 1 GW of data-centre demand-response capacity into electricity contracts with five US utilities. Selected machine-learning workloads can be delayed or moved when the grid is under strain, giving utilities a way to connect large new customers while power in",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/"
-    },
-    {
-      "type": "energy",
-      "title": "对交通的误解是一种有效的游说手段",
-      "date": "2026-12-18",
-      "summary": "Arie Bleijenberg explains how industry framing shapes transport myths Cheap transport is the main driver of freight transport growth and travel speed causes mobility growth. However, conventional wisdom makes us believe differently. Existing frames are in the interest of transport and mobility indus",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/misconceptions-about-transport-are-an-effective-lobby/"
-    },
-    {
-      "type": "energy",
-      "title": "中国电动汽车让德国汽车评论员落泪",
-      "date": "2026-12-18",
-      "summary": "For those of us who follow the EV market fairly closely — the whole EV market, globally — we know well that the best electric vehicles in the world are in China. Chinese EV makers produce them, and they sell them to Chinese consumers. Some of those EVs are starting ... [continued] The post Chinese E",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/chinese-ev-makes-german-car-reviewer-cry/"
-    },
-    {
-      "type": "energy",
-      "title": "新软件：“佳节将至”",
-      "date": "2026-12-18",
-      "summary": "Holiday Mode brings festive touches to your Rivian, plus new cold-weather comfort for winter driving. The holidays have a way of filling the calendar: the tree to haul, the relatives to pick up, the long drive home. We can’t clear your schedule, but we can make the ride a little ... [continued] The",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/"
-    },
-    {
-      "type": "energy",
-      "title": "特斯拉首席执行官埃隆·马斯克与国会交锋之际，自动驾驶出租车出现异常行为",
-      "date": "2026-12-18",
-      "summary": "Tesla CEO Elon Musk has some 'splaining to do before Congress with the Cybercab being just the tip of an iceberg of investigations to come (Cybercab toy; cropped, courtesy of Tesla). The post Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/"
-    },
-    {
-      "type": "energy",
-      "title": "Rivian 点对点服务：为您解答疑问",
-      "date": "2026-12-18",
-      "summary": "Most frequently asked questions about our most anticipated update yet There’s been so much excitement since we debuted Point to Point at our Autonomy & AI Day event last week. Today, as we begin rolling out the feature through our Autonomy Early Access Program, we wanted to take a minute ... [co",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/"
-    },
-    {
-      "type": "policy",
-      "title": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 - 碳索氢能网",
-      "date": "2026-12-18",
-      "summary": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 碳索氢能网",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcFJ5UzJna2tDaFNjMGpkT0lRT0hYMTdNMk14NjdvcEdYSGpjNi1taF8xN3I4OFg2N0NmOHpjZ2ROOXdFUjhveERKaUFSaHRteXlVSUs3cmNQaWlmbGhzNg?oc=5"
-    },
-    {
       "type": "papers",
-      "title": "文本嵌入的后验降维",
+      "title": "关于文本嵌入的事后降维",
       "date": "2026-12-17",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present",
       "source": "arXiv",
@@ -259,7 +243,7 @@
     },
     {
       "type": "papers",
-      "title": "相信什么，学习什么：面向自我进化的大型多模态模型的基础学习课程",
+      "title": "相信什么，学习什么：用于自我进化的大型多模态模型的基础学习课程",
       "date": "2026-12-17",
       "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human l",
       "source": "arXiv",
@@ -275,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "基准测试具身流体智力",
+      "title": "基准测试体现流体智力",
       "date": "2026-12-17",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
       "source": "arXiv",
@@ -299,7 +283,7 @@
     },
     {
       "type": "papers",
-      "title": "可编程多项式图：Andreev问题的NP-完全性和全长Nisan-Wigderson族的VNP-完全性",
+      "title": "可编程多项式图：Andreev问题的NP完全性和全长Nisan-Wigderson族的VNP完全性",
       "date": "2026-12-17",
       "summary": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $°f<\\fr",
       "source": "arXiv",
@@ -322,6 +306,14 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
     },
     {
+      "type": "policy",
+      "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
+      "date": "2026-12-15",
+      "summary": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 财联社",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5"
+    },
+    {
       "type": "energy",
       "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
       "date": "2026-12-14",
@@ -336,14 +328,6 @@
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02176-6"
-    },
-    {
-      "type": "policy",
-      "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
-      "date": "2026-12-12",
-      "summary": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 财联社",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5"
     },
     {
       "type": "policy",
@@ -400,6 +384,22 @@
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02173-9 Spiro-OMeTAD is a common hole-transporting material in n–i–p perovskite solar cells but suffers from instabilities caused by mobile lithium dopant ions. Pan et al. incorporate a molecular locking additive in Spiro-OMeT",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02173-9"
+    },
+    {
+      "type": "energy",
+      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+      "date": "2026-11-27",
+      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
+      "date": "2026-11-10",
+      "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
     },
     {
       "type": "policy",
@@ -507,6 +507,14 @@
     },
     {
       "type": "policy",
+      "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
+      "date": "2026-05-21",
+      "summary": "“绿电直连”升级版政策出台 推动绿电就近消纳 财新网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
       "date": "2026-05-20",
       "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
@@ -520,14 +528,6 @@
       "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-      "date": "2026-02-10",
-      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-19T04:57:54+00:00"
+  "synced_at": "2026-12-19T11:53:36+00:00"
 }
