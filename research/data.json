@@ -99,6 +99,86 @@
   "news": [
     {
       "type": "energy",
+      "title": "特朗普迫使一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨",
+      "date": "2026-12-19",
+      "summary": "Organizations are planning to take action to contest the U.S. Department of Energy’s Section 202(c) BECKER, Minnesota — National and local environmental and public interest groups are considering legal action after the Trump administration’s Department of Energy today invoked an emergency order to f",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/trump-forces-dirty-coal-plant-unit-to-run-past-retirement-raising-prices-for-everyday-customers/"
+    },
+    {
+      "type": "energy",
+      "title": "自首个非法命令发布一年后，特朗普政府第五次延长印第安纳州的煤炭开采期限",
+      "date": "2026-12-19",
+      "summary": "INDIANA — A year since the first order, the Trump Department of Energy (DOE) has renewed its illegal extension for the Culley and Schahfer coal-fired power plants a fifth time–further racking up a bill for midwest customers. Last month, the administration attempted yet another illegal renewal of the",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time/"
+    },
+    {
+      "type": "hydrogen",
+      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动式加氢网络",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks"
+    },
+    {
+      "type": "hydrogen",
+      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业工艺加热脱碳",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Cell Impact获得600万瑞典克朗的过桥融资",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing"
+    },
+    {
+      "type": "hydrogen",
+      "title": "德国Netze BW计划于2027年开设耗资1100万欧元的加油站，该加油站专为未来氢能转化而设计",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion"
+    },
+    {
+      "type": "hydrogen",
+      "title": "氢能是努纳武特可再生能源的答案吗？",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Move2Green：卡尔玛加入FLHyPorts项目，推动港口运营中的氢能创新",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/18/h2/move2green-kalmar-joins-the-flhyports-project-to-drive-hydrogen-innovation-in-port-operations"
+    },
+    {
+      "type": "hydrogen",
+      "title": "随着HYGUANE项目取得进展，欧洲航天局在法属圭亚那航天中心测试氢动力卡车",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/18/h2/european-space-agency-tests-hydrogen-powered-trucks-at-french-guiana-spaceport-as-hyguane-project-advances"
+    },
+    {
+      "type": "hydrogen",
+      "title": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂",
+      "date": "2026-12-18",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana"
+    },
+    {
+      "type": "energy",
       "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 - 世纪新能源网",
       "date": "2026-12-18",
       "summary": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 世纪新能源网",
@@ -147,7 +227,7 @@
     },
     {
       "type": "energy",
-      "title": "特斯拉首席执行官埃隆·马斯克与国会交锋之际，网约车行为不当",
+      "title": "特斯拉首席执行官埃隆·马斯克与国会交锋之际，自动驾驶出租车出现异常行为",
       "date": "2026-12-18",
       "summary": "Tesla CEO Elon Musk has some 'splaining to do before Congress with the Cybercab being just the tip of an iceberg of investigations to come (Cybercab toy; cropped, courtesy of Tesla). The post Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -155,27 +235,11 @@
     },
     {
       "type": "energy",
-      "title": "Rivian 点对点服务：解答您的疑问",
+      "title": "Rivian 点对点服务：为您解答疑问",
       "date": "2026-12-18",
       "summary": "Most frequently asked questions about our most anticipated update yet There’s been so much excitement since we debuted Point to Point at our Autonomy & AI Day event last week. Today, as we begin rolling out the feature through our Autonomy Early Access Program, we wanted to take a minute ... [co",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/"
-    },
-    {
-      "type": "energy",
-      "title": "Rivian 以 5.2 万美元的价格推出 R2 Premium",
-      "date": "2026-12-18",
-      "summary": "About 6 months ago, Rivian launched the R2. However, initially, it was just the $58,000 R2 Performance with Launch Package that was being delivered to customers. (Technically, the price is $57,990, but I am just irritated by pricing like this that is $10 less than $58,000 to make it seem ... [contin",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/rivian-releases-r2-premium-for-52000/"
-    },
-    {
-      "type": "energy",
-      "title": "新报告：清洁能源项目将为德克萨斯州经济注入750亿美元",
-      "date": "2026-12-18",
-      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/"
     },
     {
       "type": "policy",
@@ -186,72 +250,8 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcFJ5UzJna2tDaFNjMGpkT0lRT0hYMTdNMk14NjdvcEdYSGpjNi1taF8xN3I4OFg2N0NmOHpjZ2ROOXdFUjhveERKaUFSaHRteXlVSUs3cmNQaWlmbGhzNg?oc=5"
     },
     {
-      "type": "hydrogen",
-      "title": "日本通运推出日本首款量产燃料电池重型卡车",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/nippon-express-introduces-the-first-mass-produced-fuel-cell-heavy-duty-truck-in-japan"
-    },
-    {
-      "type": "hydrogen",
-      "title": "出光为丰田赛车卡丁车提供100%氢基电子燃料",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/japan-s-idemitsu-supplies-hydrogen-based-synthetic-gasoline-to-entire-toyota-kart-racing-field-in-national-first"
-    },
-    {
-      "type": "hydrogen",
-      "title": "FuelCell Energy交付首批8.75兆瓦数据中心燃料电池，年度运营亏损扩大至2.02亿美元",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/electrolyzer/fuelcell-energy-delivers-first-8-75mw-of-data-centre-fuel-cells-as-annual-operating-loss-widens-to-202m"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Horizon推出C-20k轻型燃料电池系统，提升重型无人机续航能力",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/horizon-unveils-c-20k-lightweight-fuel-cell-system-boosting-heavy-lift-uav-endurance"
-    },
-    {
-      "type": "hydrogen",
-      "title": "上海瑞华集团表示，其子公司将以184万欧元的价格出售四辆氢燃料电池卡车",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/fuel-cells/shanghai-refire-group-says-unit-to-sell-four-hydrogen-fuel-cell-trucks-for-eur-1-84-million"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Greentech宣布其Hydrogen-of-Things(R)平台实现量子安全架构的进步",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-technology/greentech-announces-quantum-safe-architecture-advancement-for-its-hydrogen-of-things-r-platform"
-    },
-    {
-      "type": "hydrogen",
-      "title": "德国氢能网络运营商推出中央容量平台，预订量已超过3.5吉瓦",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/h2/german-hydrogen-network-operators-launch-central-capacity-platform-as-reservations-exceed-3-5gw"
-    },
-    {
-      "type": "hydrogen",
-      "title": "VINSSEN获得亚洲首个250千瓦PEM燃料电池动力装置的RINA型式认可",
-      "date": "2026-12-17",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/fuel-cells/vinssen-secures-asia-s-first-rina-type-approval-for-a-250-kw-pem-fuel-cell-power-installation"
-    },
-    {
       "type": "papers",
-      "title": "文本嵌入的事后降维",
+      "title": "文本嵌入的后验降维",
       "date": "2026-12-17",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present",
       "source": "arXiv",
@@ -259,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "相信什么，学习什么：用于自我进化的大型多模态模型的基础学习课程",
+      "title": "相信什么，学习什么：面向自我进化的大型多模态模型的基础学习课程",
       "date": "2026-12-17",
       "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human l",
       "source": "arXiv",
@@ -267,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "在Imbrie模型中遍历性破坏边缘的弛豫时间宽泛层次结构",
+      "title": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽层次结构",
       "date": "2026-12-17",
       "summary": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of t",
       "source": "arXiv",
@@ -299,7 +299,7 @@
     },
     {
       "type": "papers",
-      "title": "可编程多项式图：Andreev问题的NP完全性和全长Nisan-Wigderson族的VNP完全性",
+      "title": "可编程多项式图：Andreev问题的NP-完全性和全长Nisan-Wigderson族的VNP-完全性",
       "date": "2026-12-17",
       "summary": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $°f<\\fr",
       "source": "arXiv",
@@ -402,6 +402,14 @@
       "url": "https://www.nature.com/articles/s41560-026-02173-9"
     },
     {
+      "type": "policy",
+      "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
+      "date": "2026-11-06",
+      "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
+    },
+    {
       "type": "energy",
       "title": "为什么氢能可能成为绿色能源的未来| World Economic Forum - World Economic Forum",
       "date": "2026-10-29",
@@ -491,14 +499,6 @@
     },
     {
       "type": "policy",
-      "title": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ - 国际新能源网",
-      "date": "2026-06-26",
-      "summary": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ 国际新能源网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdlQ4TjA2WmM3SzFhTEtrbXRLelZocERhTzltaUdWT2NmLWI5bkFwakxqeTY1SENPTHpzMEZTcDkxY05kaWxwdUxpWlkxZFcxX0trXzhqZXFZM0RCcmNuM1hpZ2p3dlpn?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "绿电直连进入“一对多”共享时代 - 人民日报",
       "date": "2026-05-25",
       "summary": "绿电直连进入“一对多”共享时代 人民日报",
@@ -507,11 +507,11 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-      "date": "2026-04-27",
-      "summary": "国家能源局新闻发布会文字实录 国家能源局",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2J2T2ljR19GSFVOUnQ4dlJmeTA1d19PY0JSbElvSlJrYmU3Q3g1RnVqbWphODVTaEtaYnNWWVZOb2ZDRlc3RmItZlRZX05adEFaWTQ5RmkxUU5Fb0NkZ3ZMLVNIYkhUWjVjNEhLZ05iVFNOZ0FERzd2dw?oc=5"
+      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
+      "date": "2026-05-20",
+      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
     },
     {
       "type": "policy",
@@ -523,19 +523,19 @@
     },
     {
       "type": "policy",
+      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
+      "date": "2026-02-10",
+      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
       "date": "2026-01-30",
       "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 - 中华人民共和国国家发展和改革委员会",
-      "date": "2023-08-17",
-      "summary": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 中华人民共和国国家发展和改革委员会",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRKY0JUY09mYnpfSmxQLWNpWDZ0OWNFUEpMaVlMLWF6U1h0V20tS1BxX1k5U2s2YkEtaTNTVVVxRmtTVEdXZGtEeERTN1pkQk9Mb0JkdHFoQUtQYmhwOXMzTm51SU1RTkRldXYxNW5ObTJzNGU2R0RPYklVV0VIdg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-18T21:52:29+00:00"
+  "synced_at": "2026-12-19T04:57:54+00:00"
 }
