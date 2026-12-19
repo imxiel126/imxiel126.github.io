@@ -99,6 +99,38 @@
   "news": [
     {
       "type": "energy",
+      "title": "加里·詹斯勒谈人工智能繁荣与萧条周期的可能性",
+      "date": "2026-12-19",
+      "summary": "“Things go up and things go down,” my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued]",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/"
+    },
+    {
+      "type": "energy",
+      "title": "ARENA资助骏马的电池快换货运走廊",
+      "date": "2026-12-19",
+      "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapp",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor/"
+    },
+    {
+      "type": "energy",
+      "title": "Diptyque只是风能冰山的一角",
+      "date": "2026-12-19",
+      "summary": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/"
+    },
+    {
+      "type": "energy",
+      "title": "日本希望从轨道上向地面输送太阳能。它已经在地球上减少了 2.5 TWh 的用电量。",
+      "date": "2026-12-19",
+      "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/"
+    },
+    {
+      "type": "energy",
       "title": "一项新研究表明，美国儿童因电动自行车和电动滑板车受伤的事件急剧增加",
       "date": "2026-12-19",
       "summary": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
@@ -123,47 +155,15 @@
     },
     {
       "type": "energy",
-      "title": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电发展10周年",
+      "title": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电10周年",
       "date": "2026-12-19",
       "summary": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe Courtney and Aundre Bumgarder, Sierra Club, Save the Sound, and others gathered t",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/"
     },
     {
-      "type": "energy",
-      "title": "超越碰撞测试：成为“五星安全组织”在实践中真正意味着什么",
-      "date": "2026-12-19",
-      "summary": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical foundation of safety—and 100% of Waymo’s commercial fleet is built on vehicle platforms awarded top ratings",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/beyond-the-crash-test-what-being-a-5-star-safety-organization-actually-means-in-practice/"
-    },
-    {
-      "type": "energy",
-      "title": "塞拉俱乐部谴责特朗普政府放松重型卡车污染标准",
-      "date": "2026-12-19",
-      "summary": "Trump EPA Delivers on Request from the Trucking Industry WASHINGTON, D.C. — Today, Trump’s Environmental Protection Agency finalized a roll back weakening the standards that regulate nitrogen oxide emissions from heavy-duty vehicle engines. Weaker federal truck NOx pollution standards will lead to m",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/sierra-club-condemns-trump-administrations-weakened-pollution-standards-for-heavy-duty-trucks/"
-    },
-    {
-      "type": "energy",
-      "title": "特朗普强迫一家污染严重的燃煤电厂机组在退役后继续运行，导致普通消费者的电价上涨",
-      "date": "2026-12-19",
-      "summary": "Organizations are planning to take action to contest the U.S. Department of Energy’s Section 202(c) BECKER, Minnesota — National and local environmental and public interest groups are considering legal action after the Trump administration’s Department of Energy today invoked an emergency order to f",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/trump-forces-dirty-coal-plant-unit-to-run-past-retirement-raising-prices-for-everyday-customers/"
-    },
-    {
-      "type": "energy",
-      "title": "自首次非法下令以来已过去一年，特朗普政府第五次延长印第安纳州的煤炭开采期限",
-      "date": "2026-12-19",
-      "summary": "INDIANA — A year since the first order, the Trump Department of Energy (DOE) has renewed its illegal extension for the Culley and Schahfer coal-fired power plants a fifth time–further racking up a bill for midwest customers. Last month, the administration attempted yet another illegal renewal of the",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time/"
-    },
-    {
       "type": "hydrogen",
-      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络",
+      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动式加氢网络",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业工艺加热脱碳",
+      "title": "HYTING为ProSYS项目获得114万欧元欧盟资助，用于工业工艺加热脱碳",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -226,16 +226,8 @@
       "url": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana"
     },
     {
-      "type": "energy",
-      "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 - 世纪新能源网",
-      "date": "2026-12-18",
-      "summary": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5"
-    },
-    {
       "type": "papers",
-      "title": "关于文本嵌入的事后降维",
+      "title": "文本嵌入的事后降维",
       "date": "2026-12-17",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present",
       "source": "arXiv",
@@ -251,7 +243,7 @@
     },
     {
       "type": "papers",
-      "title": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽层次结构",
+      "title": "在Imbrie模型中，在遍历性破坏边缘的弛豫时间宽泛层次结构",
       "date": "2026-12-17",
       "summary": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of t",
       "source": "arXiv",
@@ -259,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "基准测试体现流体智力",
+      "title": "基准测试具身流体智力",
       "date": "2026-12-17",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
       "source": "arXiv",
@@ -299,19 +291,19 @@
     },
     {
       "type": "energy",
+      "title": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 - 世纪新能源网",
+      "date": "2026-12-17",
+      "summary": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 世纪新能源网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04elVvS3dJU3YxMGpXVTladjdzTHRKRThBMWY3bERIclJVLUR3bWdTSjZxeFdERkswTWVYMWhFN2FjaUxEVDRRZWY2T25ZREN6blMySw?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
       "date": "2026-12-15",
       "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
-      "date": "2026-12-15",
-      "summary": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 财联社",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5"
     },
     {
       "type": "energy",
@@ -328,6 +320,14 @@
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02176-6"
+    },
+    {
+      "type": "policy",
+      "title": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 - 财联社",
+      "date": "2026-12-12",
+      "summary": "绿电直连政策深度落地 储能从选择题升级为AIDC刚需|2026中国智算产业大会算电协同年会 财联社",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nMlpXTzI0M2RkeGRncjFlNFlzU2NpZ3N4MlVfMTBaUTFueXZlZXJpME1xQkhGNVNpdXdNcFBpOC1UYS1YRzM1Tg?oc=5"
     },
     {
       "type": "policy",
@@ -355,7 +355,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极子",
+      "title": "在软界面上定向分子偶极矩",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -499,27 +499,19 @@
     },
     {
       "type": "policy",
+      "title": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ - 国际新能源网",
+      "date": "2026-06-26",
+      "summary": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ 国际新能源网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdlQ4TjA2WmM3SzFhTEtrbXRLelZocERhTzltaUdWT2NmLWI5bkFwakxqeTY1SENPTHpzMEZTcDkxY05kaWxwdUxpWlkxZFcxX0trXzhqZXFZM0RCcmNuM1hpZ2p3dlpn?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "绿电直连进入“一对多”共享时代 - 人民日报",
       "date": "2026-05-25",
       "summary": "绿电直连进入“一对多”共享时代 人民日报",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEUzMWJvSmpCM1ppQ0gzRWRkbU12cDRoQVpqZU5KalFla1FDV0Y1U2d0LUI3ekdCRHozQWZEbEdTU2VMY3pBcTVoWmVpdmNiZVZzYi1oNFNwVS1sZW9xVXJkcnFaZVZ4ektyYWJwa2dGM2t3MXFaZ2RyakRwbmJ4WV93?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
-      "date": "2026-05-21",
-      "summary": "“绿电直连”升级版政策出台 推动绿电就近消纳 财新网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
-      "date": "2026-05-20",
-      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
     },
     {
       "type": "policy",
@@ -536,6 +528,14 @@
       "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 - 中华人民共和国国家发展和改革委员会",
+      "date": "2023-08-17",
+      "summary": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 中华人民共和国国家发展和改革委员会",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRKY0JUY09mYnpfSmxQLWNpWDZ0OWNFUEpMaVlMLWF6U1h0V20tS1BxX1k5U2s2YkEtaTNTVVVxRmtTVEdXZGtEeERTN1pkQk9Mb0JkdHFoQUtQYmhwOXMzTm51SU1RTkRldXYxNW5ObTJzNGU2R0RPYklVV0VIdg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-19T11:53:36+00:00"
+  "synced_at": "2026-12-19T21:10:45+00:00"
 }
