@@ -1,8 +1,51 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-19T09:41:23.315003+00:00",
+  "updated": "2026-12-20T06:32:17.009446+00:00",
   "books": [
+    {
+      "id": "561816",
+      "type": "ebook",
+      "title": "逆天邪神",
+      "author": "火星引力",
+      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
+      "link": "https://weread.qq.com/web/reader/08632a005892980860a4192",
+      "category": "男生小说-奇幻异界",
+      "finished": false,
+      "lastRead": 1797687161,
+      "progress": 99,
+      "notes": {
+        "highlights": 1,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "掌天毒之珠，承邪神之血，修逆天之力，一代邪神，君临天下！网游大神火星引力转型之作。",
+        "publisher": "",
+        "rating": null,
+        "ratingCount": 24254,
+        "keywords": [
+          "男生小说",
+          "奇幻异界"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "三年，已经三年了！你知道这三年我是怎么过的吗！”",
+          "highlights": 495
+        },
+        "review": {
+          "text": "情节精彩，人物塑造鲜明，虽然迎合大众加入了不少“俗”主题（如美食），但还算自洽。次次反转都有根有据，文笔也不错",
+          "author": "汉斯",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
     {
       "id": "3300016795",
       "type": "ebook",
@@ -37,49 +80,6 @@
           "highlights": 3852
         },
         "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "561816",
-      "type": "ebook",
-      "title": "逆天邪神",
-      "author": "火星引力",
-      "cover": "https://cdn.weread.qq.com/weread/cover/37/YueWen_561816/t6_YueWen_561816.jpg",
-      "link": "https://weread.qq.com/web/reader/08632a005892980860a4192",
-      "category": "男生小说-奇幻异界",
-      "finished": false,
-      "lastRead": 1796893583,
-      "progress": 99,
-      "notes": {
-        "highlights": 1,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "掌天毒之珠，承邪神之血，修逆天之力，一代邪神，君临天下！网游大神火星引力转型之作。",
-        "publisher": "",
-        "rating": null,
-        "ratingCount": 24254,
-        "keywords": [
-          "男生小说",
-          "奇幻异界"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "三年，已经三年了！你知道这三年我是怎么过的吗！”",
-          "highlights": 495
-        },
-        "review": {
-          "text": "情节精彩，人物塑造鲜明，虽然迎合大众加入了不少“俗”主题（如美食），但还算自洽。次次反转都有根有据，文笔也不错",
-          "author": "汉斯",
-          "stars": 5
-        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-23",
         "reviewCheckedOn": "2026-11-23"
@@ -9704,23 +9704,24 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 10390,
-      "days": 6,
-      "averageSeconds": 1731,
+      "seconds": 13731,
+      "days": 7,
+      "averageSeconds": 1961,
       "readTimes": {
         "1797177600": 1573,
         "1797264000": 885,
         "1797350400": 1257,
         "1797436800": 1493,
         "1797523200": 701,
-        "1797609600": 4481
+        "1797609600": 6685,
+        "1797696000": 1137
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 74195,
-      "days": 19,
-      "averageSeconds": 3905,
+      "seconds": 77536,
+      "days": 20,
+      "averageSeconds": 3876,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9740,20 +9741,24 @@
         "1797350400": 1257,
         "1797436800": 1493,
         "1797523200": 701,
-        "1797609600": 4481
+        "1797609600": 6685,
+        "1797696000": 1137
       },
       "categories": [
+        {
+          "name": "心理"
+        },
         {
           "name": "个人成长"
         },
         {
-          "name": "心理"
+          "name": "经济理财"
         },
         {
           "name": "文学"
         },
         {
-          "name": "经济理财"
+          "name": "男生小说"
         },
         {
           "name": "历史"
@@ -9763,16 +9768,13 @@
         },
         {
           "name": "哲学宗教"
-        },
-        {
-          "name": "政治军事"
         }
       ]
     },
     "annually": {
-      "seconds": 1357000,
-      "days": 294,
-      "averageSeconds": 3844,
+      "seconds": 1360341,
+      "days": 295,
+      "averageSeconds": 3842,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9785,7 +9787,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 74195
+        "1796054400": 77536
       },
       "categories": [
         {
@@ -9815,8 +9817,8 @@
       ]
     },
     "overall": {
-      "seconds": 3509357,
-      "days": 807,
+      "seconds": 3512698,
+      "days": 808,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9827,7 +9829,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1357000
+        "1767196800": 1360341
       },
       "categories": [
         {
