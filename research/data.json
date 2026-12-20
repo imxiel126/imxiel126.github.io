@@ -99,7 +99,31 @@
   "news": [
     {
       "type": "energy",
-      "title": "加里·詹斯勒谈人工智能繁荣与萧条周期的可能性",
+      "title": "小鹏P7：一款几近完美的电动汽车，但美国政客不让您购买",
+      "date": "2026-12-20",
+      "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting ... [continued] The post XPENG",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/"
+    },
+    {
+      "type": "energy",
+      "title": "现代汽车集团将捐赠电池研究设备，以支持印度理工学院孟买分校和印度理工学院马德拉斯分校的联合研究",
+      "date": "2026-12-20",
+      "summary": "Agreement signed to donate 25 items of equipment, including charge-discharge testers, environmental chambers and chillers Hyundai CoE Mobility Innovation Ideathon final held, with Eye-20 of IIT Hyderabad named grand prize winner Research Synergy Forum held for Hyundai CoE member universities, coveri",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/"
+    },
+    {
+      "type": "energy",
+      "title": "人工智能至上（征服一切）",
+      "date": "2026-12-20",
+      "summary": "We hear so much about AI these days. Are there significant breakthroughs or is it just so much hype? I personally interact with AI primarily in three different ways: 1) Automatic driving, specifically Tesla’s “Full Self-Driving,” on my car; 2) Automatic colorization of historical photos;",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/"
+    },
+    {
+      "type": "energy",
+      "title": "加里·詹斯勒谈论人工智能繁荣与萧条周期的可能性",
       "date": "2026-12-19",
       "summary": "“Things go up and things go down,” my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued]",
       "source": "CleanTechnica",
@@ -107,7 +131,7 @@
     },
     {
       "type": "energy",
-      "title": "ARENA资助骏马的电池更换货运走廊",
+      "title": "ARENA资助骏马的换电货运走廊",
       "date": "2026-12-19",
       "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapp",
       "source": "CleanTechnica",
@@ -115,7 +139,7 @@
     },
     {
       "type": "energy",
-      "title": "Diptyque只是风能冰山的一角",
+      "title": "Diptyque 只是风能冰山的一角",
       "date": "2026-12-19",
       "summary": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -123,7 +147,7 @@
     },
     {
       "type": "energy",
-      "title": "日本希望从轨道上向地面输送太阳能。它已经在地球上削减了 2.5 TWh 的用电量。",
+      "title": "日本希望从轨道上向地面输送太阳能。它已经在地球上削减了2.5太瓦时的用电量。",
       "date": "2026-12-19",
       "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just",
       "source": "CleanTechnica",
@@ -131,35 +155,11 @@
     },
     {
       "type": "energy",
-      "title": "一项新研究表明，美国儿童因电动自行车和电动滑板车受伤的事件急剧增加",
+      "title": "美国儿童因电动自行车和电动滑板车受伤的事件急剧增加——最新研究",
       "date": "2026-12-19",
       "summary": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association. Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet,",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/"
-    },
-    {
-      "type": "energy",
-      "title": "太阳能与储能行业就参议院通过《农业法案》发表声明",
-      "date": "2026-12-19",
-      "summary": "Farm, Food, and National Security Act of 2026 Now Heads to President’s Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energy Industries Association (SEIA) on Senate passage of the Farm, Food, and National Security Act of 2026: “This long-awaited Farm Bill w",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/"
-    },
-    {
-      "type": "energy",
-      "title": "现代汽车集团签署新万金人工智能数据中心和太阳能发电项目投资协议",
-      "date": "2026-12-19",
-      "summary": "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power facilitie",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/"
-    },
-    {
-      "type": "energy",
-      "title": "拥抱风能：塞拉俱乐部、当选官员和合作伙伴庆祝美国海上风电10周年",
-      "date": "2026-12-19",
-      "summary": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering communities across the Northeast. State Representatives Joe Courtney and Aundre Bumgarder, Sierra Club, Save the Sound, and others gathered t",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/"
     },
     {
       "type": "hydrogen",
@@ -171,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳",
+      "title": "HYTING为ProSYS项目获得114万欧元欧盟资助，用于工业工艺加热脱碳",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -243,7 +243,7 @@
     },
     {
       "type": "papers",
-      "title": "文本嵌入的事后降维",
+      "title": "文本嵌入的后验降维",
       "date": "2026-12-17",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present",
       "source": "arXiv",
@@ -259,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽层次结构",
+      "title": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽泛层次结构",
       "date": "2026-12-17",
       "summary": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of t",
       "source": "arXiv",
@@ -267,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "基准测试体现流体智力",
+      "title": "基准测试具身流体智力",
       "date": "2026-12-17",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
       "source": "arXiv",
@@ -291,7 +291,7 @@
     },
     {
       "type": "papers",
-      "title": "可编程多项式图：Andreev问题的NP完全性和全长Nisan-Wigderson族的VNP完全性",
+      "title": "可编程多项式图：Andreev问题的NP-完全性和全长Nisan-Wigderson族的VNP-完全性",
       "date": "2026-12-17",
       "summary": "Given lists $S_x\\subseteq\\mathbb F_q$ for $x\\in\\mathbb F_q$, Andreev's problem asks whether a polynomial $f$ of bounded degree satisfies $f(x)\\in S_x$ for all $x$. We resolve Johnson's 1986 question by proving NP-completeness under deterministic many-one reductions at the strict degree bound $°f<\\fr",
       "source": "arXiv",
@@ -387,6 +387,14 @@
     },
     {
       "type": "energy",
+      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+      "date": "2026-11-30",
+      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "锂离子的分子锁定可提高钙钛矿太阳能电池的效率和稳定性",
       "date": "2026-11-27",
       "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02173-9 Spiro-OMeTAD is a common hole-transporting material in n–i–p perovskite solar cells but suffers from instabilities caused by mobile lithium dopant ions. Pan et al. incorporate a molecular locking additive in Spiro-OMeT",
@@ -395,11 +403,19 @@
     },
     {
       "type": "energy",
-      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
-      "date": "2026-11-27",
-      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "title": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum - World Economic Forum",
+      "date": "2026-11-23",
+      "summary": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum World Economic Forum",
       "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25KUU8ydzNMSlh3RzkxRU1jcWsxMFJiWW5kWG1aOXhHeEotakVndWpLY0MwY00zR1hreWN0SzVVaThnUkxlZXl6c08zQVg1SWZyTHV4eVdrOTYxUWptcF9hZ0s2Z1BibHd4Q3VxaXpRQ3VMOXV5SEktUXZEZWZkbXlqdU0wckd4WHdTX0t3S0tLQWl6SUU5QVRONUwzd3VuQ0w4cHNSbWlfcmdkX1p2bw?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
+      "date": "2026-11-10",
+      "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
     },
     {
       "type": "policy",
@@ -474,14 +490,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yMnRtMXRKVER3MTFJWFp2SGNfTmlCYWctMDVwelZSNVNsUnV1T2U0dGhtbDRNM1F3MGtjeS14OHlhdFVOSi1Wa2xINWgxendJcEVzOEVLWQ?oc=5"
     },
     {
-      "type": "energy",
-      "title": "全球氢能产业迈向规模化应用关键期（国际视点） - 人民日报",
-      "date": "2026-07-21",
-      "summary": "全球氢能产业迈向规模化应用关键期（国际视点） 人民日报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnLTdQNmhtdjBOTjJ0dzFFWDVnNDFPVE05Y1QwODNHMVVuQmJPTmw5bnJlYi02TUxTYVpVNEJNdGJnV2Y1eWhwSW1qVElscEZTLTNUQUNaemlfbTMySE0xTVJXRzlra2x0NU00UTJUQy1tNTNhQU9PRkE5QjU4eG8?oc=5"
-    },
-    {
       "type": "policy",
       "title": "重磅！发改委、能源局：2030年绿氢规模达到200万吨 - 碳索氢能网",
       "date": "2026-06-29",
@@ -507,27 +515,19 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-      "date": "2026-04-27",
-      "summary": "国家能源局新闻发布会文字实录 国家能源局",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2J2T2ljR19GSFVOUnQ4dlJmeTA1d19PY0JSbElvSlJrYmU3Q3g1RnVqbWphODVTaEtaYnNWWVZOb2ZDRlc3RmItZlRZX05adEFaWTQ5RmkxUU5Fb0NkZ3ZMLVNIYkhUWjVjNEhLZ05iVFNOZ0FERzd2dw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
-      "date": "2026-04-15",
-      "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
       "date": "2026-02-10",
       "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
+      "date": "2026-01-30",
+      "summary": "国家能源局新闻发布会文字实录 国家能源局",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR0k1eXlBcWtoRmNkX0RCM01XQldKMUsxdGI1ZVNTREVMbDJZNHJjTS1oV1l5Ujl5MHZETHNlNjVzRXR3YWp2MHNaYVBReFR6SWtiaXR6R0VMWUVfRml1dTJCTzNkOE52MHRKMl9CY29VeENuaW9kbzRMRQ?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-20T04:48:01+00:00"
+  "synced_at": "2026-12-20T11:59:22+00:00"
 }
