@@ -107,7 +107,7 @@
     },
     {
       "type": "energy",
-      "title": "ARENA资助骏马的电池快换货运走廊",
+      "title": "ARENA资助骏马的电池更换货运走廊",
       "date": "2026-12-19",
       "summary": "The Australian Renewable Energy Agency has approved AU$26 million to establish an electric freight corridor from Melbourne (Victoria) to Newcastle (New South Wales), a distance of over 1000 km, and one of Australia’s busiest trucking routes. Janus plans to use the money to establish 10 battery swapp",
       "source": "CleanTechnica",
@@ -123,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "日本希望从轨道上向地面输送太阳能。它已经在地球上减少了 2.5 TWh 的用电量。",
+      "title": "日本希望从轨道上向地面输送太阳能。它已经在地球上削减了 2.5 TWh 的用电量。",
       "date": "2026-12-19",
       "summary": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also curtailed 2.5 TWh of solar generation available from panels already installed on Earth. Reuters reported the curtailment on December 17, just",
       "source": "CleanTechnica",
@@ -163,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动式加氢网络",
+      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "HYTING为ProSYS项目获得114万欧元欧盟资助，用于工业工艺加热脱碳",
+      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -226,6 +226,22 @@
       "url": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana"
     },
     {
+      "type": "energy",
+      "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 - 世纪新能源网",
+      "date": "2026-12-18",
+      "summary": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发 世纪新能源网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 - 联合早报",
+      "date": "2026-12-18",
+      "summary": "圣诺哥能源增建两台氢能就绪发电机组 四年后总发电容量提升近四成 联合早报",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDEyZzNhTWVQa3MtX3VVQ2FXT0VWQ1drekJJYnlGN01zM1FXcU9Ua080Y3BBYXhONVp1em9PZnBjNktuSlNGTWRfaE5RMl9ZYkxHTGMwZ21TaVhyWWgybGs1MWFsZ0p2bUZxeGE5NG8?oc=5"
+    },
+    {
       "type": "papers",
       "title": "文本嵌入的事后降维",
       "date": "2026-12-17",
@@ -243,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "在Imbrie模型中，在遍历性破坏边缘的弛豫时间宽泛层次结构",
+      "title": "在Imbrie模型中遍历性破缺边缘的弛豫时间宽层次结构",
       "date": "2026-12-17",
       "summary": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of t",
       "source": "arXiv",
@@ -251,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "基准测试具身流体智力",
+      "title": "基准测试体现流体智力",
       "date": "2026-12-17",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
       "source": "arXiv",
@@ -291,14 +307,6 @@
     },
     {
       "type": "energy",
-      "title": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 - 世纪新能源网",
-      "date": "2026-12-17",
-      "summary": "围绕氢能等领域务实合作！国家能源集团与湖南省政府签署战略合作 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04elVvS3dJU3YxMGpXVTladjdzTHRKRThBMWY3bERIclJVLUR3bWdTSjZxeFdERkswTWVYMWhFN2FjaUxEVDRRZWY2T25ZREN6blMySw?oc=5"
-    },
-    {
-      "type": "energy",
       "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
       "date": "2026-12-15",
       "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
@@ -307,7 +315,7 @@
     },
     {
       "type": "energy",
-      "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
+      "title": "三峰型颗粒堆积可在高负载固态正极中保持离子传输",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by ine",
       "source": "Nature Energy",
@@ -355,7 +363,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极矩",
+      "title": "在软界面上定向分子偶极子",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -363,7 +371,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
+      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -395,27 +403,11 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
-      "date": "2026-11-10",
-      "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
       "date": "2026-11-06",
       "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "为什么氢能可能成为绿色能源的未来| World Economic Forum - World Economic Forum",
-      "date": "2026-10-29",
-      "summary": "为什么氢能可能成为绿色能源的未来| World Economic Forum World Economic Forum",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2k0c3pzMUg5dlhOc1V0eV9HMkJKVkJEcVVFdU5yanJQSFdGN2RrMlNsNXFqVVEwc1dBQ3BkQUh3ak5tQlBoM2JBeHNDaHVzM0l1b1Y2bXdhak5jWC1RQzF1eWhJVWw3QnJKbkhUNl9SWUcxY3RkOGNqUjhNZWdqZ2F2aFBaSjZvU3E0ejgzLUh2a1RucDllT3RKaHpvenhRQllWOVd5ZFBtNjZHOTRYeHBhZGR5bUgxMHZXNFlrZFMxTkE?oc=5"
     },
     {
       "type": "policy",
@@ -499,19 +491,27 @@
     },
     {
       "type": "policy",
-      "title": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ - 国际新能源网",
-      "date": "2026-06-26",
-      "summary": "风光装机占比超50%！国家发改委、国家能源局发布《新型能源体系建设“十五五”规划》！ 国际新能源网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdlQ4TjA2WmM3SzFhTEtrbXRLelZocERhTzltaUdWT2NmLWI5bkFwakxqeTY1SENPTHpzMEZTcDkxY05kaWxwdUxpWlkxZFcxX0trXzhqZXFZM0RCcmNuM1hpZ2p3dlpn?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "绿电直连进入“一对多”共享时代 - 人民日报",
       "date": "2026-05-25",
       "summary": "绿电直连进入“一对多”共享时代 人民日报",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEUzMWJvSmpCM1ppQ0gzRWRkbU12cDRoQVpqZU5KalFla1FDV0Y1U2d0LUI3ekdCRHozQWZEbEdTU2VMY3pBcTVoWmVpdmNiZVZzYi1oNFNwVS1sZW9xVXJkcnFaZVZ4ektyYWJwa2dGM2t3MXFaZ2RyakRwbmJ4WV93?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
+      "date": "2026-05-20",
+      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
+      "date": "2026-04-27",
+      "summary": "国家能源局新闻发布会文字实录 国家能源局",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRR2J2T2ljR19GSFVOUnQ4dlJmeTA1d19PY0JSbElvSlJrYmU3Q3g1RnVqbWphODVTaEtaYnNWWVZOb2ZDRlc3RmItZlRZX05adEFaWTQ5RmkxUU5Fb0NkZ3ZMLVNIYkhUWjVjNEhLZ05iVFNOZ0FERzd2dw?oc=5"
     },
     {
       "type": "policy",
@@ -523,19 +523,19 @@
     },
     {
       "type": "policy",
+      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
+      "date": "2026-02-10",
+      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
       "date": "2026-01-30",
       "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 - 中华人民共和国国家发展和改革委员会",
-      "date": "2023-08-17",
-      "summary": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 中华人民共和国国家发展和改革委员会",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRKY0JUY09mYnpfSmxQLWNpWDZ0OWNFUEpMaVlMLWF6U1h0V20tS1BxX1k5U2s2YkEtaTNTVVVxRmtTVEdXZGtEeERTN1pkQk9Mb0JkdHFoQUtQYmhwOXMzTm51SU1RTkRldXYxNW5ObTJzNGU2R0RPYklVV0VIdg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-19T21:10:45+00:00"
+  "synced_at": "2026-12-20T04:48:01+00:00"
 }
