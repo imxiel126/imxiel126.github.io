@@ -1,0 +1,4 @@
+report_id=home-20261222
+status=pending
+claim_id=50966891759-1
+claimed_at=2026-12-22T03:53:14Z
