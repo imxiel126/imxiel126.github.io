@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-21T11:16:05.285750+00:00",
+  "updated": "2026-12-22T07:38:18.339512+00:00",
   "books": [
     {
       "id": "561816",
@@ -4657,49 +4657,6 @@
           "highlights": 11520
         },
         "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "3300181463",
-      "type": "ebook",
-      "title": "西班牙简史",
-      "author": "[美]玛丽·普拉特·帕米利",
-      "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_7emjhabovdjmzlknscr5zt/t6_cpplatform_7emjhabovdjmzlknscr5zt1764837660.jpg",
-      "link": "https://weread.qq.com/web/reader/96e32aa0813abad62g0138ae",
-      "category": "历史-世界史",
-      "finished": false,
-      "lastRead": 1770786894,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "全书涵盖了西班牙从远古到近代的历史，从早期伊比利亚半岛的文明起源，到公元前腓尼基人的影响，再到罗马帝国的统治，以及后来西哥特人的入驻等。书中详细讲述了西班牙历史上的重大事件，如收复失地运动、西班牙帝国的崛起与扩张、殖民征服、西班牙宗教裁判所等，同时也涉及政治、社会、文化等方面的发展变迁，展现了西班牙如何从一个多元文明交融的地区，逐渐发展成为一个具有独特民族国家。作者以简洁流畅的笔触，将复杂的历史事件和人物故事进行梳理，让读者能够快速把握西班牙历史的脉络和关键节点，是了解西班牙历史的入门佳作。",
-        "publisher": "",
-        "rating": null,
-        "ratingCount": 63,
-        "keywords": [
-          "历史",
-          "世界史"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "1814年，当斐迪南七世登上被废黜的父亲卡洛斯四世的王位时，他惊愕地发现自己竟被要求在一部使西班牙近乎共和国般自由的宪法下执政。",
-          "highlights": 976
-        },
-        "review": {
-          "text": "25年读的第37本书。美式西史。",
-          "author": "刘鲁静",
-          "stars": 5
-        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-23",
         "reviewCheckedOn": "2026-11-23"
@@ -9458,6 +9415,49 @@
       }
     },
     {
+      "id": "3300181463",
+      "type": "ebook",
+      "title": "西班牙简史",
+      "author": "[美]玛丽·普拉特·帕米利",
+      "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_7emjhabovdjmzlknscr5zt/t6_cpplatform_7emjhabovdjmzlknscr5zt1764837660.jpg",
+      "link": "https://weread.qq.com/web/reader/96e32aa0813abad62g0138ae",
+      "category": "历史-世界史",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "全书涵盖了西班牙从远古到近代的历史，从早期伊比利亚半岛的文明起源，到公元前腓尼基人的影响，再到罗马帝国的统治，以及后来西哥特人的入驻等。书中详细讲述了西班牙历史上的重大事件，如收复失地运动、西班牙帝国的崛起与扩张、殖民征服、西班牙宗教裁判所等，同时也涉及政治、社会、文化等方面的发展变迁，展现了西班牙如何从一个多元文明交融的地区，逐渐发展成为一个具有独特民族国家。作者以简洁流畅的笔触，将复杂的历史事件和人物故事进行梳理，让读者能够快速把握西班牙历史的脉络和关键节点，是了解西班牙历史的入门佳作。",
+        "publisher": "",
+        "rating": null,
+        "ratingCount": 63,
+        "keywords": [
+          "历史",
+          "世界史"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "1814年，当斐迪南七世登上被废黜的父亲卡洛斯四世的王位时，他惊愕地发现自己竟被要求在一部使西班牙近乎共和国般自由的宪法下执政。",
+          "highlights": 976
+        },
+        "review": {
+          "text": "25年读的第37本书。美式西史。",
+          "author": "刘鲁静",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
       "id": "3300163780",
       "type": "ebook",
       "title": "史记•货殖列传（外三种）",
@@ -9704,18 +9704,19 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 7915,
-      "days": 1,
-      "averageSeconds": 7915,
+      "seconds": 13603,
+      "days": 2,
+      "averageSeconds": 6801,
       "readTimes": {
-        "1797782400": 7915
+        "1797782400": 10339,
+        "1797868800": 3264
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 100023,
-      "days": 21,
-      "averageSeconds": 4763,
+      "seconds": 105711,
+      "days": 22,
+      "averageSeconds": 4805,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9737,7 +9738,8 @@
         "1797523200": 701,
         "1797609600": 6685,
         "1797696000": 15709,
-        "1797782400": 7915
+        "1797782400": 10339,
+        "1797868800": 3264
       },
       "categories": [
         {
@@ -9767,9 +9769,9 @@
       ]
     },
     "annually": {
-      "seconds": 1383011,
-      "days": 296,
-      "averageSeconds": 3895,
+      "seconds": 1388516,
+      "days": 297,
+      "averageSeconds": 3900,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9782,7 +9784,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 100206
+        "1796054400": 105711
       },
       "categories": [
         {
@@ -9812,8 +9814,8 @@
       ]
     },
     "overall": {
-      "seconds": 3535368,
-      "days": 809,
+      "seconds": 3540873,
+      "days": 810,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9824,7 +9826,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1383011
+        "1767196800": 1388516
       },
       "categories": [
         {
