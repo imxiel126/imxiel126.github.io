@@ -99,6 +99,22 @@
   "news": [
     {
       "type": "energy",
+      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件",
+      "date": "2026-12-21",
+      "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
+      "source": "Nature Energy",
+      "url": "https://www.nature.com/articles/s41560-026-02140-4"
+    },
+    {
+      "type": "energy",
+      "title": "什么是绿氢，我们为何需要它？专家详解其益处 | World Economic Forum - World Economic Forum",
+      "date": "2026-12-21",
+      "summary": "什么是绿氢，我们为何需要它？专家详解其益处 | World Economic Forum World Economic Forum",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "两部门下达可再生能源电力消纳责任权重指标，六大行业纳入考核！ - 世纪新能源网",
       "date": "2026-12-21",
       "summary": "两部门下达可再生能源电力消纳责任权重指标，六大行业纳入考核！ 世纪新能源网",
@@ -107,7 +123,47 @@
     },
     {
       "type": "energy",
-      "title": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
+      "title": "12个故事：2026年美国太阳能与储能行业的蓬勃发展",
+      "date": "2026-12-21",
+      "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the w",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/"
+    },
+    {
+      "type": "energy",
+      "title": "由二氧化碳制成的可回收塑料是科学家送给世界的圣诞礼物",
+      "date": "2026-12-21",
+      "summary": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics. Some are soft and clear enough to act ... [contin",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/"
+    },
+    {
+      "type": "energy",
+      "title": "欧盟部长未能就汽车排放和“欧洲制造”法律达成一致",
+      "date": "2026-12-21",
+      "summary": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today to reach a position on the revised CO2 standards for new cars and vans. This follows France, Germany and Italy modifying the latest proposa",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/eu-ministers-fail-to-agree-car-emission-and-made-in-europe-laws/"
+    },
+    {
+      "type": "energy",
+      "title": "MEPC 85：海事气候谈判是否又回到了原点？",
+      "date": "2026-12-21",
+      "summary": "In October 2025, IMO member states delayed the adoption of a global maritime climate deal. Two weeks ago, at the end of this postponement, they were not able to reach a compromise around the Net-Zero Framework (NZF). Instead, they turned back the clock on global maritime climate negotiations and pro",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/mepc-85-are-maritime-climate-negotiations-back-to-square-one/"
+    },
+    {
+      "type": "energy",
+      "title": "Con Edison 斥资 1.62 亿美元换来电网灵活性的真正意义是什么？",
+      "date": "2026-12-21",
+      "summary": "In Brooklyn and Queens, New York’s Con Edison faced the prospect of reinforcing a heavily used electricity network as local demand grew. The utility assembled a programme of efficiency improvements, voltage management, batteries and targeted construction to relieve the most demanding hours. It",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/what-con-edison-actually-got-for-162-million-in-grid-flexibility/"
+    },
+    {
+      "type": "energy",
+      "title": "电动汽车市场份额飙升至 73%（！） ，中国初创企业大放异彩——11 月中国电动汽车销量报告",
       "date": "2026-12-21",
       "summary": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engine) vehicle crash. The overall market dro",
       "source": "CleanTechnica",
@@ -115,7 +171,7 @@
     },
     {
       "type": "energy",
-      "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
+      "title": "2027款日产Rogue Hybrid将串联式混合动力车型带到美国。这是个好选择吗？",
       "date": "2026-12-20",
       "summary": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I’ll share my driving impressions below. First, I’ll ... [conti",
       "source": "CleanTechnica",
@@ -123,55 +179,15 @@
     },
     {
       "type": "energy",
-      "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
+      "title": "“僵尸”清洁氢能项目躲过了特朗普的砍伐……现在到了最艰难的阶段",
       "date": "2026-12-20",
       "summary": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding. The post Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/"
     },
     {
-      "type": "energy",
-      "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
-      "date": "2026-12-20",
-      "summary": "Fervo Energy’s Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory records put recovery mostly between 70% and 77%. For the much larger Cape Station development in Utah, Fervo expects newer wells to recover",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/"
-    },
-    {
-      "type": "energy",
-      "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
-      "date": "2026-12-20",
-      "summary": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting with ... [continued] The post XPENG P7",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/"
-    },
-    {
-      "type": "energy",
-      "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
-      "date": "2026-12-20",
-      "summary": "Agreement signed to donate 25 items of equipment, including charge-discharge testers, environmental chambers and chillers Hyundai CoE Mobility Innovation Ideathon final held, with Eye-20 of IIT Hyderabad named grand prize winner Research Synergy Forum held for Hyundai CoE member universities, coveri",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/"
-    },
-    {
-      "type": "energy",
-      "title": "AI Über Alles (Conquers All)",
-      "date": "2026-12-20",
-      "summary": "We hear so much about AI these days. Are there significant breakthroughs or is it just so much hype? I personally interact with AI primarily in three different ways: 1) Automatic driving, specifically Tesla’s “Full Self-Driving,” on my car; 2) Automatic colorization of historical photos;",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/"
-    },
-    {
-      "type": "energy",
-      "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
-      "date": "2026-12-19",
-      "summary": "“Things go up and things go down,” my old Irish grandmother liked to say. The most famous example may be the great tulip bulb mania that took place in Amsterdam in the winter of 1636, when prices skyrocketed, then crashed as the bottom fell out of the market. Many readers ... [continued]",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/"
-    },
-    {
       "type": "hydrogen",
-      "title": "Japan’s Obayashi Trials Mobile Hydrogen Refuelling Network for Kobelco Excavators Using Toyota Tanks",
+      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -179,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "HYTING Secures €1.14 Million in EU Funding for ProSYS Project to Decarbonise Industrial Process Heating",
+      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Cell Impact Secures SEK 6 Million in Bridge Financing",
+      "title": "Cell Impact获得600万瑞典克朗的过桥融资",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -195,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Germany’s Netze BW Targets 2027 Opening of €11M Gas Station Designed for Future Hydrogen Conversion",
+      "title": "德国Netze BW计划于2027年开设耗资1100万欧元的加油站，该加油站专为未来氢能转换而设计",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Is Hydrogen the Answer to Renewable Power in Nunavut?",
+      "title": "氢能是努纳武特可再生能源的答案吗？",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -211,7 +227,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Move2Green: Kalmar Joins the FLHyPorts Project to Drive Hydrogen Innovation in Port Operations",
+      "title": "Move2Green：卡尔玛加入FLHyPorts项目，推动港口运营中的氢能创新",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -219,7 +235,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "European Space Agency Tests Hydrogen-Powered Trucks at French Guiana Spaceport as HYGUANE Project Advances",
+      "title": "随着HYGUANE项目的推进，欧洲航天局在法属圭亚那航天中心测试氢动力卡车",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -227,7 +243,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "On-Site Hydrogen, Faster Power: PCC Hydrogen Starts Up First-of-Its-Kind Ethanol-to-Hydrogen Plant in Cloverdale, Indiana",
+      "title": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂",
       "date": "2026-12-18",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -235,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
+      "title": "全局轴子弦的有效场论I. 世界面作用量的推导",
       "date": "2026-12-18",
       "summary": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the",
       "source": "arXiv",
@@ -243,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "Stasis in the string landscape",
+      "title": "弦理论景观中的停滞",
       "date": "2026-12-18",
       "summary": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution o",
       "source": "arXiv",
@@ -251,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "title": "使用结构曲率分解对未见数据进行建模，可在不同背景下生成基因表达的准确预测",
       "date": "2026-12-18",
       "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that",
       "source": "arXiv",
@@ -259,7 +275,7 @@
     },
     {
       "type": "papers",
-      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+      "title": "多舱位提货和派送问题：并行和强化学习引导的ALNS方法",
       "date": "2026-12-18",
       "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simu",
       "source": "arXiv",
@@ -267,7 +283,7 @@
     },
     {
       "type": "papers",
-      "title": "Pairwise encounter rates between range-resident animals with interdependent movement",
+      "title": "具有相互依存运动的栖息地常驻动物之间的成对遭遇率",
       "date": "2026-12-18",
       "summary": "Encounters between individuals drive a wide range of ecological processes, linking individual movement to population-level dynamics. Many animals are range resident and use a limited region of space during their daily activities. The Ornstein-Uhlenbeck (OU) process is a standard model for this behav",
       "source": "arXiv",
@@ -275,7 +291,7 @@
     },
     {
       "type": "papers",
-      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "title": "DispatchEvolve：面向工业网约车调度引擎的多目标约束自主策略演化",
       "date": "2026-12-18",
       "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising",
       "source": "arXiv",
@@ -283,7 +299,7 @@
     },
     {
       "type": "papers",
-      "title": "Intertwining between bosonic and classical Ornstein-Uhlenbeck semigroups",
+      "title": "玻色子半群与经典Ornstein-Uhlenbeck半群之间的交织",
       "date": "2026-12-18",
       "summary": "A basic fact of quantum optics is that the Schrödinger evolution induced by harmonic oscillators preserves the set of coherent states and in fact the evolution of a coherent state is obtained by solving the classical equations. We here provide a dissipative counterpart to this statement by showing t",
       "source": "arXiv",
@@ -291,11 +307,19 @@
     },
     {
       "type": "papers",
-      "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
+      "title": "用于多区域参数化几何形状局部降阶建模的分区自由形变和正交自编码器：核岭回归比较",
       "date": "2026-12-18",
       "summary": "Reduced order models (ROMs) for parametrised PDEs typically employ a single global map from a low-dimensional latent space to the high-fidelity solution. For systems with multiple well-separated geometric subdomains, a global basis may not capture zone-specific variability, which can force larger la",
       "source": "arXiv",
       "url": "https://arxiv.org/abs/2612.31296v1"
+    },
+    {
+      "type": "policy",
+      "title": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 - 碳索氢能网",
+      "date": "2026-12-18",
+      "summary": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 碳索氢能网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zT3RQblVfU05mZldXeDlxS2dmbEJpWU02Mm1Zck9tZTdHcThFTHkzY21wbEZjd2FILTJUZXFPWWFwSVl6T0Z3R1E2azR2Vk04WEJ0eTFSZ1dJbjhrSXpj?oc=5"
     },
     {
       "type": "energy",
@@ -307,7 +331,7 @@
     },
     {
       "type": "energy",
-      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+      "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by ine",
       "source": "Nature Energy",
@@ -315,7 +339,7 @@
     },
     {
       "type": "energy",
-      "title": "Resilience implications of consumer energy resources control",
+      "title": "消费者能源资源控制对韧性的影响",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
@@ -339,7 +363,7 @@
     },
     {
       "type": "energy",
-      "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
+      "title": "稳定间隙银实现了可扩展的碲化铋发电",
       "date": "2026-12-08",
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
@@ -347,7 +371,7 @@
     },
     {
       "type": "energy",
-      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -355,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "Orienting molecular dipoles at soft interfaces",
+      "title": "在软界面上定向分子偶极子",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -363,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -371,7 +395,7 @@
     },
     {
       "type": "energy",
-      "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
+      "title": "千克级n型碲化铋中的离子钉扎实现高效稳定的热电发电",
       "date": "2026-11-30",
       "summary": "Nature Energy, Published online: 30 November 2026; doi:10.1038/s41560-026-02167-7 Bismuth telluride is widely used in commercial thermoelectric generators, but improving n-type performance and stability remains challenging. Zhang, Yuan, Li et al. now show an ion-pinning strategy for kilogram-scale s",
       "source": "Nature Energy",
@@ -384,22 +408,6 @@
       "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
-      "date": "2026-11-27",
-      "summary": "Nature Energy, Published online: 27 November 2026; doi:10.1038/s41560-026-02173-9 Spiro-OMeTAD is a common hole-transporting material in n–i–p perovskite solar cells but suffers from instabilities caused by mobile lithium dopant ions. Pan et al. incorporate a molecular locking additive in Spiro-OMeT",
-      "source": "Nature Energy",
-      "url": "https://www.nature.com/articles/s41560-026-02173-9"
-    },
-    {
-      "type": "energy",
-      "title": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum - World Economic Forum",
-      "date": "2026-11-23",
-      "summary": "绿色氢能革命已经开始：电解槽与燃料电池成本大幅下降 | World Economic Forum World Economic Forum",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25KUU8ydzNMSlh3RzkxRU1jcWsxMFJiWW5kWG1aOXhHeEotakVndWpLY0MwY00zR1hreWN0SzVVaThnUkxlZXl6c08zQVg1SWZyTHV4eVdrOTYxUWptcF9hZ0s2Z1BibHd4Q3VxaXpRQ3VMOXV5SEktUXZEZWZkbXlqdU0wckd4WHdTX0t3S0tLQWl6SUU5QVRONUwzd3VuQ0w4cHNSbWlfcmdkX1p2bw?oc=5"
     },
     {
       "type": "policy",
@@ -416,14 +424,6 @@
       "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 - 国际新能源网",
-      "date": "2026-10-28",
-      "summary": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 国际新能源网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZVl2TGxsM1NlVmkzUGRhbVkwVTFFSEkwYm1faGJMRkcwMmhMNjQ0ZzdKX21MdTZCNGJnYVFwalFwVWpXUE95azJydGp2S2JhVzh0TXVNOHJzcXptZkJtek1QY2hvNFZy?oc=5"
     },
     {
       "type": "energy",
@@ -464,6 +464,14 @@
       "summary": "全球氢能产业平稳增长 中国绿氢产能占比过半 人民日报",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYU9QSzBYZ0k4bDlrRWhEb3BxVTRkRWJYZHNsYnR2LXZfWmkzb3Rfci1HTURqOHctelo5d0lENlQ0ZzFuVENoZm5VVkp0Q3YwcVBKRTB6QUR5TWdIRHhiRW9yc1pWOXJ1cEd1RFlIbEswaG9oZGxQTTZEZE44UE4zb0pR?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "湖北多用户绿电直连方案印发直连！ - 国际新能源网",
+      "date": "2026-08-17",
+      "summary": "湖北多用户绿电直连方案印发直连！ 国际新能源网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ZmpkX2psN2tFSV9qZVNVd3lvN1BIZTljZUhpR2NWNXNJcks1bGFjQnFlWGpMNzJoYTMySi1qaS15cGxiUnR6VVY3YWtOVEF1MFZENDZMYXpsd2dXeXN0ZE11WkVyd0hJ?oc=5"
     },
     {
       "type": "policy",
@@ -528,14 +536,6 @@
       "summary": "国家能源局新闻发布会文字实录 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR0k1eXlBcWtoRmNkX0RCM01XQldKMUsxdGI1ZVNTREVMbDJZNHJjTS1oV1l5Ujl5MHZETHNlNjVzRXR3YWp2MHNaYVBReFR6SWtiaXR6R0VMWUVfRml1dTJCTzNkOE52MHRKMl9CY29VeENuaW9kbzRMRQ?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 - 财联社",
-      "date": "2026-01-30",
-      "summary": "国家能源局开年首个发布会！氢能成“十五五”主攻方向 2025年产能已翻番 财联社",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAySWZBcE1vQW5XcjdtaWk0VjRoUzJQNm5XRDI4bEZoYzdFYVVKcmhVLXJBUmNNSFJfelVrV280T2ljLXJvdHhrMg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-21T14:56:50+00:00"
+  "synced_at": "2026-12-22T00:24:53+00:00"
 }
