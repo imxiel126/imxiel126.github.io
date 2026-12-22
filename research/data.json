@@ -99,6 +99,86 @@
   "news": [
     {
       "type": "energy",
+      "title": "2026年比亚迪海外销售额将增长84.7%",
+      "date": "2026-12-22",
+      "summary": "Following up on my reports on BYD’s November passenger vehicle sales and BYD’s November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the first 11 months of the year, here’s a look at BYD’s sales outside of China. O",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/"
+    },
+    {
+      "type": "energy",
+      "title": "有云层？没问题！美国空军测试新型太阳能电池板优化器",
+      "date": "2026-12-22",
+      "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions. The post Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/"
+    },
+    {
+      "type": "hydrogen",
+      "title": "波特兰试驾氢动力半挂车，该市正在考虑为其车队配备燃料电池",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/portland-road-tests-a-hydrogen-semi-as-city-weighs-fuel-cells-for-its-fleet"
+    },
+    {
+      "type": "hydrogen",
+      "title": "汉堡新港氢能就绪发电厂向城市管网输送首批区域供热",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/hamburg-s-new-port-power-hydrogen-ready-plant-sends-first-district-heat-into-the-city-grid"
+    },
+    {
+      "type": "hydrogen",
+      "title": "丰田在新专利中探索可扩展的氢储存技术",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/14/h2/toyota-explores-expandable-hydrogen-storage-technology-in-new-patent"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Solar Foods为氢基蛋白质工厂赢得50兆瓦的电网交易",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/solar-foods-secures-50mw-grid-deal-for-hydrogen-based-protein-plant"
+    },
+    {
+      "type": "hydrogen",
+      "title": "中国燃料电池和氢能新闻亮点：2026年12月14日至12月18日",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/19/clean-energy/fuel-cell-and-hydrogen-news-highlights-from-china-dec-14-dec-18-2026"
+    },
+    {
+      "type": "hydrogen",
+      "title": "来自新西兰的绿氢为新加坡的建筑工地提供动力",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/electrolyzer/green-hydrogen-from-new-zealand-powers-a-construction-site-in-singapore"
+    },
+    {
+      "type": "hydrogen",
+      "title": "美国法官下令特朗普政府恢复对加州12亿美元氢能枢纽的资助",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/us-judge-orders-trump-administration-to-restore-funding-for-california-s-1-2bn-hydrogen-hub"
+    },
+    {
+      "type": "hydrogen",
+      "title": "涟川铁路线将于2028年引进氢动力列车，耗资90亿韩元的加氢站正在建设中",
+      "date": "2026-12-21",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/19/fuel-cells/idle-yeoncheon-rail-line-to-get-hydrogen-trains-in-2028-with-a-9-billion-fuelling-station-under-way"
+    },
+    {
+      "type": "energy",
       "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
@@ -155,7 +235,7 @@
     },
     {
       "type": "energy",
-      "title": "Con Edison 斥资 1.62 亿美元换来电网灵活性的真正意义是什么？",
+      "title": "Con Edison 斥资 1.62 亿美元换来了哪些电网灵活性",
       "date": "2026-12-21",
       "summary": "In Brooklyn and Queens, New York’s Con Edison faced the prospect of reinforcing a heavily used electricity network as local demand grew. The utility assembled a programme of efficiency improvements, voltage management, batteries and targeted construction to relieve the most demanding hours. It",
       "source": "CleanTechnica",
@@ -163,155 +243,75 @@
     },
     {
       "type": "energy",
-      "title": "电动汽车市场份额飙升至 73%（！） ，中国初创企业大放异彩——11 月中国电动汽车销量报告",
+      "title": "电动汽车市场份额飙升至 73%（！） ，中国初创企业表现亮眼——中国 11 月电动汽车销量报告",
       "date": "2026-12-21",
       "summary": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engine) vehicle crash. The overall market dro",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/"
     },
     {
-      "type": "energy",
-      "title": "2027款日产Rogue Hybrid将串联式混合动力车型带到美国。这是个好选择吗？",
-      "date": "2026-12-20",
-      "summary": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I’ll share my driving impressions below. First, I’ll ... [conti",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/"
-    },
-    {
-      "type": "energy",
-      "title": "“僵尸”清洁氢能项目躲过了特朗普的砍伐……现在到了最艰难的阶段",
-      "date": "2026-12-20",
-      "summary": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding. The post Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/"
-    },
-    {
-      "type": "hydrogen",
-      "title": "日本大林组试用丰田储氢罐为小松挖掘机建立移动加氢网络",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/15/fuel-cells/japan-s-obayashi-trials-mobile-hydrogen-refuelling-network-for-kobelco-excavators-using-toyota-tanks"
-    },
-    {
-      "type": "hydrogen",
-      "title": "HYTING获得114万欧元欧盟资助，用于ProSYS项目以实现工业过程加热脱碳",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/18/h2/hyting-secures-1-14-million-in-eu-funding-for-prosys-project-to-decarbonise-industrial-process-heating"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Cell Impact获得600万瑞典克朗的过桥融资",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/18/fuel-cells/cell-impact-secures-sek-6-million-in-bridge-financing"
-    },
-    {
-      "type": "hydrogen",
-      "title": "德国Netze BW计划于2027年开设耗资1100万欧元的加油站，该加油站专为未来氢能转换而设计",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/14/h2/germany-s-netze-bw-targets-2027-opening-of-11m-gas-station-designed-for-future-hydrogen-conversion"
-    },
-    {
-      "type": "hydrogen",
-      "title": "氢能是努纳武特可再生能源的答案吗？",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/17/clean-energy/is-hydrogen-the-answer-to-renewable-power-in-nunavut"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Move2Green：卡尔玛加入FLHyPorts项目，推动港口运营中的氢能创新",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/18/h2/move2green-kalmar-joins-the-flhyports-project-to-drive-hydrogen-innovation-in-port-operations"
-    },
-    {
-      "type": "hydrogen",
-      "title": "随着HYGUANE项目的推进，欧洲航天局在法属圭亚那航天中心测试氢动力卡车",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/18/h2/european-space-agency-tests-hydrogen-powered-trucks-at-french-guiana-spaceport-as-hyguane-project-advances"
-    },
-    {
-      "type": "hydrogen",
-      "title": "现场制氢，更快供能：PCC Hydrogen在印第安纳州克洛弗代尔启动首座乙醇制氢厂",
-      "date": "2026-12-18",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/18/electrolyzer/on-site-hydrogen-faster-power-pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant-in-cloverdale-indiana"
+      "type": "papers",
+      "title": "KQS：用于长期预测的核分位数-坐标情景定律",
+      "date": "2026-12-19",
+      "summary": "Lead-wise quantiles describe plausible values at each future time without specifying which values occur together. We developed Kernel-Quantile Scenarios (KQS) to learn 64 weighted paths through a frozen forecaster's quantile field while preserving its median exactly. At 720 steps, KQS gained 0.869 E",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32505v1"
     },
     {
       "type": "papers",
-      "title": "全局轴子弦的有效场论I. 世界面作用量的推导",
-      "date": "2026-12-18",
-      "summary": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the",
+      "title": "旋转我：宽双星碳矮星的吸积加速旋转和减速旋转",
+      "date": "2026-12-19",
+      "summary": "Dwarf carbon (dC) stars are main-sequence stars that accreted carbon-rich material and angular momentum from a former asymptotic giant branch (AGB) companion, now a white dwarf (WD). All X-ray-detected dCs with known rotation periods are in short-period binaries, where tidal locking rather than accr",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31357v1"
+      "url": "https://arxiv.org/abs/2612.32503v1"
     },
     {
       "type": "papers",
-      "title": "弦理论景观中的停滞",
-      "date": "2026-12-18",
-      "summary": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution o",
+      "title": "将比特用于渲染器关注的位置：面向可观察性的动态高斯溅射压缩率失真优化",
+      "date": "2026-12-19",
+      "summary": "Compressing a trained dynamic Gaussian representation requires understanding both how parameter perturbations affect rendered images and when a primitive's contribution can be transferred to a persistent substitute. We introduce ORDO-GS (Observability-guided Rate-Distortion Optimization), a post-tra",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31355v1"
+      "url": "https://arxiv.org/abs/2612.32499v1"
     },
     {
       "type": "papers",
-      "title": "使用结构曲率分解对未见数据进行建模，可在不同背景下生成基因表达的准确预测",
-      "date": "2026-12-18",
-      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that",
+      "title": "非局域量子场论方法研究磁化对光子等离子体中的黑体辐射跃迁",
+      "date": "2026-12-19",
+      "summary": "In magnetic fields exceeding the characteristic scale of quantum electrodynamics, cyclotron resonances substantially alter the properties of thermal radiation. A nonlocal effective field theory framework is developed for stable radiation modes in an intrinsically anisotropic magnetized medium, consi",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31348v1"
+      "url": "https://arxiv.org/abs/2612.32495v1"
     },
     {
       "type": "papers",
-      "title": "多舱位提货和派送问题：并行和强化学习引导的ALNS方法",
-      "date": "2026-12-18",
-      "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simu",
+      "title": "首次观测到次埃丁顿超大质量黑洞吸积盘的连续光谱",
+      "date": "2026-12-19",
+      "summary": "Most supermassive black holes at the centres of galaxies are up to six orders of magnitude less luminous than those in quasars. Although they have sufficient surrounding mass to produce stronger radiative emission, this could be limited by an inefficient mode of accretion. Quasars produce spectra in",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31324v1"
+      "url": "https://arxiv.org/abs/2612.32493v1"
     },
     {
       "type": "papers",
-      "title": "具有相互依存运动的栖息地常驻动物之间的成对遭遇率",
-      "date": "2026-12-18",
-      "summary": "Encounters between individuals drive a wide range of ecological processes, linking individual movement to population-level dynamics. Many animals are range resident and use a limited region of space during their daily activities. The Ornstein-Uhlenbeck (OU) process is a standard model for this behav",
+      "title": "非常规超导体中的长程凝聚态干扰",
+      "date": "2026-12-19",
+      "summary": "Motivated by long-range changes observed in the tunneling spectrum near twin boundaries in FeSe, we study a simple microscopic model with competing onsite $s$-wave and nearest-neighbor $d$-wave pairing. In the homogeneous tetragonal system the two channels can form a narrow time-reversal-symmetry-br",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31318v1"
+      "url": "https://arxiv.org/abs/2612.32486v1"
     },
     {
       "type": "papers",
-      "title": "DispatchEvolve：面向工业网约车调度引擎的多目标约束自主策略演化",
-      "date": "2026-12-18",
-      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising",
+      "title": "变质新星II。仙王座V1405 - 物质喷射机制",
+      "date": "2026-12-19",
+      "summary": "We identified the slow nova V1405 Cas to be a member of the metamorphic nova class, in addition to HR Del, V723 Cas, V5558 Sgr, and Gaia22alz. In our metamorphic nova theory, a nova outburst begins from a static evolution, but through a violent relaxation phase, it eventually metamorphoses into a wi",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31313v1"
+      "url": "https://arxiv.org/abs/2612.32480v1"
     },
     {
       "type": "papers",
-      "title": "玻色子半群与经典Ornstein-Uhlenbeck半群之间的交织",
-      "date": "2026-12-18",
-      "summary": "A basic fact of quantum optics is that the Schrödinger evolution induced by harmonic oscillators preserves the set of coherent states and in fact the evolution of a coherent state is obtained by solving the classical equations. We here provide a dissipative counterpart to this statement by showing t",
+      "title": "用于 Quickback 实验的增强截断策略梯度",
+      "date": "2026-12-19",
+      "summary": "Switchback experiments are widely used to evaluate marketplace interventions in the presence of interference. Conventional switchbacks require the treatment-switching frequency to be simultaneously slow enough to mitigate carryover bias and fast enough to control variance and preserve operational fl",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31301v1"
-    },
-    {
-      "type": "papers",
-      "title": "用于多区域参数化几何形状局部降阶建模的分区自由形变和正交自编码器：核岭回归比较",
-      "date": "2026-12-18",
-      "summary": "Reduced order models (ROMs) for parametrised PDEs typically employ a single global map from a low-dimensional latent space to the high-fidelity solution. For systems with multiple well-separated geometric subdomains, a global basis may not capture zone-specific variability, which can force larger la",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.31296v1"
+      "url": "https://arxiv.org/abs/2612.32477v1"
     },
     {
       "type": "policy",
@@ -387,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
+      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-22T00:24:53+00:00"
+  "synced_at": "2026-12-22T13:52:00+00:00"
 }
