@@ -99,7 +99,39 @@
   "news": [
     {
       "type": "energy",
-      "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+      "title": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 - 华北电力大学",
+      "date": "2026-12-23",
+      "summary": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 华北电力大学",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Dck5iVnJCQ1dzWGQ1QV9YbEpBMHpQbmJSOTJqb3FNNmRVMGcwY1pyY0F3alhSaUpXeXVUSWNKM1h1WWlpZFZLWjNuNVBFSEdvOU1TWGc4UmpDaVM5ekI5cF9hMWlLSWNIRjZFWE5tS3NNQ3B0d3c?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "小鹏汽车与宝马工厂展示不同的先进制造方法",
+      "date": "2026-12-23",
+      "summary": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for global audiences. The Guangzhou XPENG factory produces some of their larger vehicles, with the more afford",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/"
+    },
+    {
+      "type": "energy",
+      "title": "从 5 座城市到 15 座城市：Waymo 将如何在 2026 年实现规模扩张",
+      "date": "2026-12-23",
+      "summary": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up to become an even better transportation option. We’ll dive deeper into all of this when our .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/"
+    },
+    {
+      "type": "energy",
+      "title": "机器人与Robotaxi相遇：现代汽车集团预告庆祝Motional在拉斯维加斯开展自动驾驶运营的宣传活动",
+      "date": "2026-12-23",
+      "summary": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation Atlas discovers an unusual character in the robotaxi’s driver’s seat and waves off the vehicle The enc",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/"
+    },
+    {
+      "type": "energy",
+      "title": "小鹏汽车在广州向公众开放 YOYO 自动驾驶出租车服务",
       "date": "2026-12-23",
       "summary": "XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. Since internal testing began in July 2026, XPENG YOYO has served more than 5,000 internal users and completed over 10,000 test rides. XPENG YOYO and XPENG’s AI cars share a full-stack in-house-develo",
       "source": "CleanTechnica",
@@ -107,7 +139,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "CRRC Sifang’s Hydrogen Train Clears 59 Tests, Hits 176 Km/H With 825 Passengers",
+      "title": "中车四方的氢能列车通过59项测试，以176公里/小时的速度运载825名乘客",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -115,7 +147,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "EU Drafts Rules to Count Natural Hydrogen, Ease Nuclear-Powered Hydrogen and Rework Blue and Turquoise Rules",
+      "title": "欧盟起草规则，以核算天然氢、放宽核能制氢以及修订蓝氢和绿松石氢规则",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -123,7 +155,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Hyundai Launches 1,130Km Elec City Low-Floor Hydrogen Regional Bus in South Korea",
+      "title": "现代汽车在韩国推出续航里程1130公里的Elec City低地板氢能区域巴士",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -131,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Dutch Farm Hydrogen Pilot Targets 50 Installations After Five-Site Trial",
+      "title": "荷兰农场氢能试点项目计划在五处试点后再建50处设施",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Hydrogen Pioneers Choose Washington for New R&D Facility",
+      "title": "氢能先驱者选择在华盛顿设立新的研发设施",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Czech Coal Region to Use Spanish Land-Mapping Tool to Identify Green Hydrogen Sites",
+      "title": "捷克煤炭产区将使用西班牙土地测绘工具来确定绿氢选址",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "U.S. Senator Alex Padilla Statement on Hydrogen Hub Ruling",
+      "title": "美国参议员亚历克斯·帕迪利亚（Alex Padilla）就氢能枢纽裁决发表声明",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -163,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "AKTOR Buys 50% of Greek LNG Project with Hydrogen-Ready Pipeline",
+      "title": "AKTOR收购希腊LNG项目50%的股份，该项目包括一条氢气兼容管道",
       "date": "2026-12-22",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,47 +203,71 @@
     },
     {
       "type": "papers",
-      "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+      "title": "两架空间望远镜、三种探测方法和一对位于偏心100天轨道上的凌星褐矮星",
       "date": "2026-12-22",
-      "summary": "Direct-thruster policies map feedback directly to actuator commands, making physical deployment sensitive to hydrodynamic mismatch, actuator dynamics, and partially observed flow disturbances. We present a sim-to-real direct-thruster policy for six-degree-of-freedom (6-DoF) underwater trajectory tra",
+      "summary": "Transiting brown dwarfs on wide orbits offer opportunities to study substellar evolution without much interference from stellar irradiation and tidal dissipation. Although wider orbits make it harder to detect and confirm transiting companions, the task has been simplified by the synergy between the",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36147v1"
+      "url": "https://arxiv.org/abs/2612.37751v1"
     },
     {
       "type": "papers",
-      "title": "Modified-Exponential \"Optimal Waveforms\" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem",
+      "title": "找到无环唯一汇点定向的汇点需要超多项式时间",
       "date": "2026-12-22",
-      "summary": "We introduce a new large-amplitude shear rheometry technique to mimic a true steady planar extensional flow in time by modifying the waveform known as Exponential Shear. This new class of strain history, termed Modified-Exponential \"Optimal Waveforms\" (MEOWs), is designed to match the stress evoluti",
+      "summary": "A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles. Szabó and Welzl (2001) asked whether there is an algorithm that identifies the sink of every USO of dimension $",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36138v1"
+      "url": "https://arxiv.org/abs/2612.37748v1"
     },
     {
       "type": "papers",
-      "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
+      "title": "用于碰撞查找的快速量子算法需要指数级内存",
       "date": "2026-12-22",
-      "summary": "Biological neural systems exhibit collective dynamics, including oscillations, temporal coherence, and dynamical transitions across diverse scales. Building on the theory of collective neural order in Part I and internal structural dynamics in Part II, we extend Cognitive Field Theory to nonequilibr",
+      "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=Ω(M^2)\\)",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36129v1"
+      "url": "https://arxiv.org/abs/2612.37740v1"
     },
     {
       "type": "papers",
-      "title": "Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations",
+      "title": "TSP 低于 $3/2$ 的领奖者",
       "date": "2026-12-22",
-      "summary": "Multiple robotic arms can improve agricultural throughput through simultaneous target handling, but their size, structural mass, and workspace requirements limit their integration within dense crop canopies. To address this challenge, this study presents the design, development, and laboratory evalu",
+      "summary": "In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36126v1"
+      "url": "https://arxiv.org/abs/2612.37730v1"
     },
     {
       "type": "papers",
-      "title": "ORBIT: Exact Symmetry Reduction for Distributed Training Simulation",
+      "title": "来自四维陈-西蒙斯理论的非局部可积方程",
       "date": "2026-12-22",
-      "summary": "Message-level simulators of distributed training replay one trace per rank, so their cost grows with the simulated cluster. Most ranks perform the same operations, but a rank can be omitted only if its messages still arrive at the right times, which depends on the placement of the ranks. Before the",
+      "summary": "We show that the nonlocal reductions of the nonlinear Schrödinger (NLS) equation follow from discrete symmetries of four-dimensional Chern-Simons theory. The singular background ties reflections of space and time to a transformation of the spectral parameter. For the positive AKNS flows the order of",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36121v1"
+      "url": "https://arxiv.org/abs/2612.37728v1"
+    },
+    {
+      "type": "papers",
+      "title": "VoxWM：一种自我演化的体素世界模型",
+      "date": "2026-12-22",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37697v1"
+    },
+    {
+      "type": "papers",
+      "title": "一维空间平流-交叉扩散系统的双曲结构",
+      "date": "2026-12-22",
+      "summary": "In the modelling of biological phenomena, several proposed systems describe the evolution of two interacting species whose densities evolve according to a common pressure, driving a joint diffusive behaviour. However, where the pressure is common across the populations, the dynamics of the two densi",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37659v1"
+    },
+    {
+      "type": "papers",
+      "title": "具有时间演化的正交量子克雷洛夫对角化及其与量子相位估算的关系",
+      "date": "2026-12-22",
+      "summary": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized eigenvalue problem. Orthogonal QKD (OQKD) overcomes this challenge by preparing orthonormal Lanczos vectors, at the price",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37649v1"
     },
     {
       "type": "energy",
-      "title": "Publisher Correction: Resilience implications of consumer energy resources control",
+      "title": "出版商更正：消费者能源资源控制的韧性影响",
       "date": "2026-12-22",
       "summary": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
       "source": "Nature Energy",
@@ -227,14 +283,6 @@
     },
     {
       "type": "energy",
-      "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
-      "date": "2026-12-22",
-      "summary": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISjVUbEFOWnZsdlZPbjZBaWdhakNWTkoxN1dwSDJvemYwWGFlRGJyTnhxUGt1Z2lIQ2tyV3hkUFR3bzduT3BoM1JOVjlsckQyRU40Rw?oc=5"
-    },
-    {
-      "type": "energy",
       "title": "储能全链条入法！电力法修订草案征求意见稿发布 - 世纪新能源网",
       "date": "2026-12-22",
       "summary": "储能全链条入法！电力法修订草案征求意见稿发布 世纪新能源网",
@@ -243,7 +291,7 @@
     },
     {
       "type": "energy",
-      "title": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
+      "title": "壳牌公司抛弃领先的独立太阳能发电商Silicon Ranch，当然他们会这么做",
       "date": "2026-12-22",
       "summary": "The leading independent solar power producer Silicon Ranch, known for its farm-friendly business model, says good-bye to Shell, hello to Apollo. The post Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -251,7 +299,7 @@
     },
     {
       "type": "energy",
-      "title": "PJM Energy Auction Caps at Record High Energy Prices",
+      "title": "PJM能源拍卖价格上限创历史新高",
       "date": "2026-12-22",
       "summary": "Audubon, PA — Today, the country’s largest electrical grid held its capacity auction for the 2029/2030 year. The auction ran December 9th through 15th, closing at the pre-determined auction cap ($337.82/MW-day UCAP or unforced capacity), a function of the legacy price collar negotiated by PJM Govern",
       "source": "CleanTechnica",
@@ -259,7 +307,7 @@
     },
     {
       "type": "energy",
-      "title": "Sometimes Survival Of The Fittest Needs A Helping Hand",
+      "title": "有时，适者生存也需要帮助",
       "date": "2026-12-22",
       "summary": "The new Animal Oddballs series from National Geographic spotlights unique survival strategies in a challenging world. The post Sometimes Survival Of The Fittest Needs A Helping Hand appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -267,7 +315,7 @@
     },
     {
       "type": "energy",
-      "title": "Why Do We Need To Protect Natural Watersheds?",
+      "title": "我们为什么要保护天然流域？",
       "date": "2026-12-22",
       "summary": "This week US Senator Alex Padilla (D-CA) announced that the Senate passed the Water Resources Development Act of 2026 (WRDA). It is legislation that would authorize flood risk management, navigation, and ecosystem restoration projects for the US Army Corps of Engineers. Padilla’s bill is part",
       "source": "CleanTechnica",
@@ -275,55 +323,7 @@
     },
     {
       "type": "energy",
-      "title": "Is Now The Time To Buy Rivian Stock?",
-      "date": "2026-12-22",
-      "summary": "I read an article this week about why Rivian stock might be “absurdly cheap” at the moment, and it piqued my interest. I don’t own Rivian stock, and I have no idea whether it would be a good or bad (or wonderful or disastrous) idea to buy Rivian stock at ... [continued] The post Is",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/22/is-now-the-time-to-buy-rivian-stock/"
-    },
-    {
-      "type": "energy",
-      "title": "The Hydrogen Fuel Cell Whack-A-Mole Continues, Railway Edition",
-      "date": "2026-12-22",
-      "summary": "Hyundai Motor Group is banking that its sleek new Hyundai Rotem hydrogen fuel cell trams will go where few, if any, trams have gone before. The post The Hydrogen Fuel Cell Whack-A-Mole Continues, Railway Edition appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/22/hydrogen-fuel-cell-tram-trains-korea-china-romania-italy/"
-    },
-    {
-      "type": "energy",
-      "title": "Britain Finally Put Hydrogen’s Customers Ahead of Production Targets",
-      "date": "2026-12-22",
-      "summary": "Britain’s December hydrogen policy has a sentence its 2021 strategy badly needed: electrification will almost always be cheaper than hydrogen where both can do the job. The Department for Energy Security and Net Zero’s new framework puts that judgement into its funding approach. Instead",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/22/britain-finally-put-hydrogens-customers-ahead-of-production-targets/"
-    },
-    {
-      "type": "papers",
-      "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates",
-      "date": "2026-12-21",
-      "summary": "Trotterization approximates molecular time evolution by applying Hamiltonian-term exponentials in sequence. Because these terms generally do not commute, choosing a better ordering can reduce error at fixed Trotter order and step count. Simulation-driven search can find effective orderings, but eval",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36032v1"
-    },
-    {
-      "type": "papers",
-      "title": "Spectral regularized density matrix downfolding: one-band model for the hydrogen chain",
-      "date": "2026-12-21",
-      "summary": "A natural way to derive an effective model Hamiltonian from first principles is to fit its spectrum to that of a high-accuracy $\\textit{ab initio}$ calculation. However, matching energies alone is ill-posed: the loss surface is rough, and the optimal model can have the wrong ground state. We present",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36012v1"
-    },
-    {
-      "type": "papers",
-      "title": "Gromov-Witten invariants with weighted twisted stable maps",
-      "date": "2026-12-21",
-      "summary": "For a smooth proper tame Deligne-Mumford stack $X$ with projective coarse moduli space, we define twisted Gromov-Witten invariants of $X$ with respect to weight data $ (a_1, \\ldots, a_n) \\in (0, 1]^n$, using the theory of generalized log twisted curves and stable maps developed by Olsson and the aut",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.36009v1"
-    },
-    {
-      "type": "energy",
-      "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气加工的钙钛矿-有机串联组件",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
       "source": "Nature Energy",
@@ -339,7 +339,7 @@
     },
     {
       "type": "energy",
-      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+      "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by ine",
       "source": "Nature Energy",
@@ -347,7 +347,7 @@
     },
     {
       "type": "energy",
-      "title": "Resilience implications of consumer energy resources control",
+      "title": "消费者能源资源控制对韧性的影响",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
@@ -371,7 +371,7 @@
     },
     {
       "type": "energy",
-      "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
+      "title": "稳定间隙银实现了可扩展的碲化铋发电",
       "date": "2026-12-08",
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
@@ -379,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -387,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "Orienting molecular dipoles at soft interfaces",
+      "title": "在软界面上定向分子偶极子",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -395,16 +395,24 @@
     },
     {
       "type": "energy",
-      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率的电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02165-9"
     },
     {
+      "type": "energy",
+      "title": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 - 国际氢能网",
+      "date": "2026-11-30",
+      "summary": "4个氢能项目！国家能源局公布93个“人工智能+”能源试点项目，涉及华电、中国能建、阳光新能源等 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTjdFT2VEWWhZQXVBbUNGVy0xejR1WDNzLTV4U3VEREJGTUNJekVIcHJqY0tMcWFfZ0FSVGhZQk9hS1JOVjVrZng5UmdxOGFHWDMwd2ln?oc=5"
+    },
+    {
       "type": "policy",
       "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
-      "date": "2026-11-10",
+      "date": "2026-11-09",
       "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
@@ -440,14 +448,6 @@
       "summary": "绿电一步直达工厂车间零碳园区、算力设施用电将更便宜- 湖北日报新闻客户端 湖北日报传媒集团",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TbXBCNUxHbHlNTmxXR2UwRFBPZ0FpMzFGYmYyb0JJYk1pSnlKbDNCam5UOV9OYXllTGRzdXdGem1rWFJ3SmZIekh6ZmZzUUtKX2x4Zy05ZHdPYTBjSXc?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 - ideacarbon.org",
-      "date": "2026-08-21",
-      "summary": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 ideacarbon.org",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPOWtVS1NIbUdyY0JvcEJIcU1NTTIxclp4enVIQ0M3aGJOdThYWDJhZUxyV2lEQUlJT0l6cUFFeF8zbWJnamNRNUt4N2VrNnM?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-23T05:50:34+00:00"
+  "synced_at": "2026-12-23T13:35:45+00:00"
 }
