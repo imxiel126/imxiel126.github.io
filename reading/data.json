@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-23T07:20:42.508781+00:00",
+  "updated": "2026-12-23T10:59:45.741525+00:00",
   "books": [
     {
       "id": "561816",
@@ -1531,7 +1531,7 @@
       "id": "38245897",
       "type": "ebook",
       "title": "自卑与超越",
-      "author": "阿尔弗雷德·阿德勒",
+      "author": "[奥]阿尔弗雷德·阿德勒",
       "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/897/38245897/t6_38245897.jpg",
       "link": "https://weread.qq.com/web/reader/b37327f072479609b371503",
       "category": "心理-心理学研究",
@@ -4045,7 +4045,7 @@
       "id": "3300079274",
       "type": "ebook",
       "title": "你的生命意味着什么",
-      "author": "阿尔弗雷德·阿德勒",
+      "author": "[奥]阿尔弗雷德·阿德勒",
       "cover": "https://cdn.weread.qq.com/weread/cover/74/cpplatform_5red56avgg71zn5ugkl1bx/t6_cpplatform_5red56avgg71zn5ugkl1bx1700721649.jpg",
       "link": "https://weread.qq.com/web/reader/8b132bc0813ab8577g014b2d",
       "category": "心理-认知与行为",
@@ -9704,20 +9704,20 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 18599,
+      "seconds": 18969,
       "days": 3,
-      "averageSeconds": 6199,
+      "averageSeconds": 6323,
       "readTimes": {
         "1797782400": 10339,
         "1797868800": 7123,
-        "1797955200": 1137
+        "1797955200": 1507
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 110707,
+      "seconds": 111077,
       "days": 23,
-      "averageSeconds": 4813,
+      "averageSeconds": 4829,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9741,7 +9741,7 @@
         "1797696000": 15709,
         "1797782400": 10339,
         "1797868800": 7123,
-        "1797955200": 1137
+        "1797955200": 1507
       },
       "categories": [
         {
@@ -9771,9 +9771,9 @@
       ]
     },
     "annually": {
-      "seconds": 1393512,
+      "seconds": 1393882,
       "days": 298,
-      "averageSeconds": 3903,
+      "averageSeconds": 3904,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9786,7 +9786,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 110707
+        "1796054400": 111077
       },
       "categories": [
         {
@@ -9816,7 +9816,7 @@
       ]
     },
     "overall": {
-      "seconds": 3545869,
+      "seconds": 3546239,
       "days": 811,
       "averageSeconds": 0,
       "readTimes": {
@@ -9828,7 +9828,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1393512
+        "1767196800": 1393882
       },
       "categories": [
         {
