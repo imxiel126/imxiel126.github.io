@@ -99,6 +99,150 @@
   "news": [
     {
       "type": "energy",
+      "title": "美国太阳能行业对《农业法案》的通过表示欢欣鼓舞",
+      "date": "2026-12-24",
+      "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and trillionaires may be flying high, but average people have been sweating just trying to get by, and that inc",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/"
+    },
+    {
+      "type": "energy",
+      "title": "美国太阳能学会面向SOLAR 2027征集参会者",
+      "date": "2026-12-24",
+      "summary": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshine, Sustainability, & the Next Gener",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/"
+    },
+    {
+      "type": "hydrogen",
+      "title": "现代汽车的氢燃料电池汽车“Nexo”将由出租车服务公司日本交通引进",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/nihon-kotsu-introduces-five-hydrogen-vehicles-nexo-with-zero-co-emissions-while-driving-as-taxi-vehicle"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Hydrogen Afloat联盟获得70.3万英镑[90万美元]的英国氢动力运河船只资助款",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat"
+    },
+    {
+      "type": "hydrogen",
+      "title": "德国为印度的Pudimadaka绿氨厂提供2997万欧元的资助",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Uniper成功完成向Hy24出售其在OPAL天然气管道中20%股份的交易",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24"
+    },
+    {
+      "type": "hydrogen",
+      "title": "FRV Pecém绿氨厂获得巴西出口区地位",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status"
+    },
+    {
+      "type": "hydrogen",
+      "title": "宾夕法尼亚大学喷气推进实验室与Valworx宣布建立合作伙伴关系，共同开发氢气供应系统和试验台",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/penn-jet-propulsion-at-the-upenn-and-valworx-announce-partnership-for-developing-a-hydrogen-feed-system-and-test-stand"
+    },
+    {
+      "type": "hydrogen",
+      "title": "GH Power获得400万加元资金，用于在安大略省扩大再生铝的氢气生产",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/07/green-investment/gh-power-secures-c-4-million-to-expand-hydrogen-production-from-recycled-aluminium-in-ontario"
+    },
+    {
+      "type": "hydrogen",
+      "title": "RealHyFC在巴黎公布最终成果！",
+      "date": "2026-12-23",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/fuel-cells/realhyfc-presents-its-final-results-in-paris"
+    },
+    {
+      "type": "papers",
+      "title": "MemReVeil：具有递归自我改进功能的代理式预测多模态记忆，用于生成不在视野范围内的视频",
+      "date": "2026-12-23",
+      "summary": "Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved. Current video generators often freeze or reset hidden processes, while memories of past observations do not explicitly specify how those processes should advance. We present \\tex",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38307v1"
+    },
+    {
+      "type": "papers",
+      "title": "用于时间外推和在精细空间网格上进行高效训练的可分离隐性演化 DeepONet",
+      "date": "2026-12-23",
+      "summary": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38293v1"
+    },
+    {
+      "type": "papers",
+      "title": "正则局部环上的多重交点重数",
+      "date": "2026-12-23",
+      "summary": "We study the Euler characteristic of the derived tensor product of several finitely generated modules over a regular local ring. For finite-length intersections of $s$ modules, a reduction formula expresses the multiple Euler characteristic as a sum of products of localized $(s-1)$-factor Euler char",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38280v1"
+    },
+    {
+      "type": "papers",
+      "title": "跨临界表面的流体动力学演化的QCD状态方程",
+      "date": "2026-12-23",
+      "summary": "We implement critical surfaces and first-order phase transitions in a four-dimensional model of the QCD equation of state with baryon, strangeness, and electric charge. The critical region of the three-dimensional Ising model is projected onto the crossover-type model of the equation of state NEOS-4",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38236v1"
+    },
+    {
+      "type": "papers",
+      "title": "证明与反驳：关于选择性价格方程的注释",
+      "date": "2026-12-23",
+      "summary": "The Price equation has been used for over half a century as an identity to partition and classify evolutionary and ecological changes into broad descriptive categories. At the most fundamental level is the variational form of the Price equation, which partitions total property change, $Δφ$, into var",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38182v1"
+    },
+    {
+      "type": "papers",
+      "title": "GeoCLNO：用于预测表面电流以进行三维PEC目标RCS分析的几何条件复杂线性神经算子",
+      "date": "2026-12-23",
+      "summary": "Efficient surface current prediction for three?dimensional (3-D) perfect electric conductor (PEC) targets provides a physical basis for rapid electromagnetic scattering analysis in radar applications. Existing prediction methods use joint nonlinear networks to map inputs to surface current density b",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38170v1"
+    },
+    {
+      "type": "papers",
+      "title": "使用GPU加速的GAMER代码对旋转和磁化核心坍缩超新星进行3D MHD模拟",
+      "date": "2026-12-23",
+      "summary": "We present 17 three-dimensional magnetohydrodynamic core-collapse supernova (CCSN) simulations of a $40M_\\odot$ progenitor using the GPU-accelerated GAMER code. We systematically investigate the effects of rotation ($Ω_0 = 0$, $0.5$, and $1.0$ rad s$^{-1}$), magnetic field strength ($B_0 = 0$ to $3",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38160v1"
+    },
+    {
+      "type": "papers",
+      "title": "DIVE：一种可微分数字孪生，通过自适应船舶速度优化实现综合航程暴露最小化",
+      "date": "2026-12-23",
+      "summary": "Commercial shipping is a major source of underwater noise worldwide. Reducing the acoustic exposure of marine mammals through ship-speed management requires balancing source level and exposure duration while satisfying voyage constraints. We develop a Differentiable Digital Twin for Integrated Voyag",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38124v1"
+    },
+    {
+      "type": "energy",
       "title": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 - 华北电力大学",
       "date": "2026-12-23",
       "summary": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 华北电力大学",
@@ -115,7 +259,7 @@
     },
     {
       "type": "energy",
-      "title": "穿越阿尔卑斯山1300公里让我对太阳能电动自行车有了哪些认识",
+      "title": "穿越阿尔卑斯山1300公里，我从太阳能电动自行车中学到了什么",
       "date": "2026-12-23",
       "summary": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-bike, I built solar-powered cameras. For more than 20 years, I have worked as a photographer and ...",
       "source": "CleanTechnica",
@@ -123,7 +267,7 @@
     },
     {
       "type": "energy",
-      "title": "SEG Solar将在德州建造一座由人工智能驱动的4吉瓦全自动化组件工厂",
+      "title": "SEG Solar将在德克萨斯州建造一座由人工智能驱动的全自动化4 GW组件工厂",
       "date": "2026-12-23",
       "summary": "HOUSTON, Texas — SEG Solar (“SEG”), a leading U.S. vertically integrated solar manufacturer, this week announced Tomball #3, its fourth U.S. module factory and its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG’s To",
       "source": "CleanTechnica",
@@ -139,7 +283,7 @@
     },
     {
       "type": "energy",
-      "title": "RadianX 的新型 Lumacore 太阳能电池板在各种光照条件下均优于主流的传统电池板",
+      "title": "RadianX的新款Lumacore太阳能电池板在各种光照条件下均优于主流的传统电池板",
       "date": "2026-12-23",
       "summary": "In field testing, RadianX’s AlphaGlass™ perovskite panel harvests 61% more energy from the same active area than a market-leading camera solar panel when facing away from the sun and 16% more in direct sun. REDWOOD CITY, California — RadianX yesterday announced the Lumacore™ Solar Panel for wi",
       "source": "CleanTechnica",
@@ -147,155 +291,11 @@
     },
     {
       "type": "energy",
-      "title": "加州745兆瓦家用电池调度显示虚拟电厂正在崛起",
+      "title": "加州745兆瓦家用电池调度显示虚拟电厂正在发展壮大",
       "date": "2026-12-23",
       "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/"
-    },
-    {
-      "type": "energy",
-      "title": "小鹏汽车与宝马工厂展示不同的先进制造方法",
-      "date": "2026-12-23",
-      "summary": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for global audiences. The Guangzhou XPENG factory produces some of their larger vehicles, with the more afford",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/"
-    },
-    {
-      "type": "energy",
-      "title": "从 5 座城市到 15 座城市：Waymo 如何在 2026 年实现规模扩张",
-      "date": "2026-12-23",
-      "summary": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up to become an even better transportation option. We’ll dive deeper into all of this when our .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/"
-    },
-    {
-      "type": "hydrogen",
-      "title": "中车四方的氢能列车通过59项测试，以176公里/小时的速度运载825名乘客",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/crrc-sifang-s-hydrogen-train-clears-59-tests-hits-176-km-h-with-825-passengers"
-    },
-    {
-      "type": "hydrogen",
-      "title": "欧盟起草规则，以计入天然氢、放宽核能制氢以及修订蓝氢和绿松石氢规则",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/22/h2/eu-drafts-rules-to-count-natural-hydrogen-ease-nuclear-powered-hydrogen-and-rework-blue-and-turquoise-rules"
-    },
-    {
-      "type": "hydrogen",
-      "title": "现代汽车在韩国推出续航里程1130公里的Elec City低地板氢能区域巴士",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/22/fuel-cells/hyundai-launches-1-130km-elec-city-low-floor-hydrogen-regional-bus-in-south-korea"
-    },
-    {
-      "type": "hydrogen",
-      "title": "荷兰农场氢能试点项目计划在五处试点后再建50个设施",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/dutch-farmers-launch-five-site-hydrogen-storage-trial-with-conditional-plan-to-scale-to-50"
-    },
-    {
-      "type": "hydrogen",
-      "title": "氢能先驱者选择在华盛顿设立新的研发设施",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/22/electrolyzer/hydrogen-pioneers-choose-washington-for-new-r-and-d-facility"
-    },
-    {
-      "type": "hydrogen",
-      "title": "捷克煤炭产区将使用西班牙土地测绘工具来确定绿氢选址",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/22/clean-energy/czech-coal-region-to-use-spanish-land-mapping-tool-to-identify-green-hydrogen-sites"
-    },
-    {
-      "type": "hydrogen",
-      "title": "美国参议员亚历克斯·帕迪利亚（Alex Padilla）就氢能枢纽裁决发表声明",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/u-s-senator-alex-padilla-statement-on-hydrogen-hub-ruling"
-    },
-    {
-      "type": "hydrogen",
-      "title": "AKTOR收购希腊LNG项目50%的股份，该项目包括一条可输送氢气的管道",
-      "date": "2026-12-22",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/22/h2/aktor-buys-50-percent-of-greek-lng-project-with-hydrogen-ready-pipeline"
-    },
-    {
-      "type": "papers",
-      "title": "两架空间望远镜、三种探测方法和一对位于偏心100天轨道上的凌星褐矮星",
-      "date": "2026-12-22",
-      "summary": "Transiting brown dwarfs on wide orbits offer opportunities to study substellar evolution without much interference from stellar irradiation and tidal dissipation. Although wider orbits make it harder to detect and confirm transiting companions, the task has been simplified by the synergy between the",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37751v1"
-    },
-    {
-      "type": "papers",
-      "title": "找到无环唯一汇点定向的汇点需要超多项式时间",
-      "date": "2026-12-22",
-      "summary": "A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles. Szabó and Welzl (2001) asked whether there is an algorithm that identifies the sink of every USO of dimension $",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37748v1"
-    },
-    {
-      "type": "papers",
-      "title": "用于碰撞查找的快速量子算法需要指数级内存",
-      "date": "2026-12-22",
-      "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=Ω(M^2)\\)",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37740v1"
-    },
-    {
-      "type": "papers",
-      "title": "TSP低于$3/2$的奖金领取",
-      "date": "2026-12-22",
-      "summary": "In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37730v1"
-    },
-    {
-      "type": "papers",
-      "title": "来自四维陈-西蒙斯理论的非局部可积方程",
-      "date": "2026-12-22",
-      "summary": "We show that the nonlocal reductions of the nonlinear Schrödinger (NLS) equation follow from discrete symmetries of four-dimensional Chern-Simons theory. The singular background ties reflections of space and time to a transformation of the spectral parameter. For the positive AKNS flows the order of",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37728v1"
-    },
-    {
-      "type": "papers",
-      "title": "VoxWM：一种自我演化的体素世界模型",
-      "date": "2026-12-22",
-      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37697v1"
-    },
-    {
-      "type": "papers",
-      "title": "一维空间平流-交叉扩散系统的双曲结构",
-      "date": "2026-12-22",
-      "summary": "In the modelling of biological phenomena, several proposed systems describe the evolution of two interacting species whose densities evolve according to a common pressure, driving a joint diffusive behaviour. However, where the pressure is common across the populations, the dynamics of the two densi",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37659v1"
-    },
-    {
-      "type": "papers",
-      "title": "具有时间演化的正交量子克雷洛夫对角化及其与量子相位估算的关系",
-      "date": "2026-12-22",
-      "summary": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized eigenvalue problem. Orthogonal QKD (OQKD) overcomes this challenge by preparing orthonormal Lanczos vectors, at the price",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37649v1"
     },
     {
       "type": "energy",
@@ -312,6 +312,14 @@
       "summary": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum World Economic Forum",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
+      "date": "2026-12-22",
+      "summary": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 世纪新能源网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5"
     },
     {
       "type": "energy",
@@ -403,7 +411,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能",
+      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -419,27 +427,11 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 - 弗戈工业在线",
-      "date": "2026-11-09",
-      "summary": "国家能源局：将重点抓好氢能产业七方面工作- 资讯 - 新能源网 弗戈工业在线",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSk9paHJFVWh0N0QxTUJ1ZktCdFg3STB1akI4VWRxLTdlenhLUURPRThxZ0c0aGI2YTFMUGxnZElJRkJZd0NkMlpfdGMzUQ?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 - ThePaper.cn",
       "date": "2026-11-06",
       "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "氢能如何从“示范”走向“市场” - 人民日报",
-      "date": "2026-10-26",
-      "summary": "氢能如何从“示范”走向“市场” 人民日报",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2dnTHQ2UVlscl8zdlJNWnE3OWQ1NnN0SnFqUmg2dzRIU2dGNTR5aXJIRm1ESE5oaXhnbTBtVk45eEF0elJhbV9STEpmYUtGTS1RVUFGVHdpYllxZ09PQTM1Y2ZxTUxhWU1ncUJsQnc5MGxQclVfVVVCWFdtaTVVUg?oc=5"
     },
     {
       "type": "energy",
@@ -520,6 +512,14 @@
       "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 - 中国日报网",
+      "date": "2026-05-08",
+      "summary": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 中国日报网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90U1BVeU1OcmZqTlpJTmJfUGNWWTdHR2FBc3h2V19CcENEeDZleFRDNHpoQjdJS1JaUGFPNG5MS1lxSXVha3NUVUVHZkNzcnhPRXZCeWJfUUt4cVFlVVpmN3J1SExqUnhLR1FWMUgzV1FLRnhXRlhHUGt3OGE?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-23T22:50:02+00:00"
+  "synced_at": "2026-12-24T05:54:52+00:00"
 }
