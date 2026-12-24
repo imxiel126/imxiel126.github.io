@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-24T07:30:07.672907+00:00",
+  "updated": "2026-12-24T10:58:37.608835+00:00",
   "books": [
     {
       "id": "561816",
@@ -3573,7 +3573,7 @@
       "id": "35458083",
       "type": "ebook",
       "title": "西线无战事（同名电影原著）（果麦经典）",
-      "author": "埃里希·玛丽亚·雷马克",
+      "author": "[德]埃里希·玛丽亚·雷马克",
       "cover": "https://cdn.weread.qq.com/weread/cover/26/YueWen_35458083/t6_YueWen_35458083.jpg",
       "link": "https://weread.qq.com/web/reader/df332790721d0c23df352fd",
       "category": "文学-外国文学",
@@ -9340,7 +9340,7 @@
       "id": "3300062449",
       "type": "ebook",
       "title": "呼啸山庄（插图珍藏版）",
-      "author": "艾米莉·勃朗特",
+      "author": "[英]艾米莉·勃朗特",
       "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_jvtgmzwn9vyb8rsxajadrn/t6_cpplatform_jvtgmzwn9vyb8rsxajadrn1687661753.jpg",
       "link": "https://weread.qq.com/web/reader/1ac32fb0813ab7ee4g019746",
       "category": "文学-外国文学",
@@ -9704,21 +9704,21 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 21846,
+      "seconds": 21978,
       "days": 4,
-      "averageSeconds": 5461,
+      "averageSeconds": 5494,
       "readTimes": {
         "1797782400": 10339,
         "1797868800": 7123,
         "1797955200": 2805,
-        "1798041600": 1579
+        "1798041600": 1711
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 113954,
+      "seconds": 114086,
       "days": 24,
-      "averageSeconds": 4748,
+      "averageSeconds": 4753,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9743,7 +9743,7 @@
         "1797782400": 10339,
         "1797868800": 7123,
         "1797955200": 2805,
-        "1798041600": 1579
+        "1798041600": 1711
       },
       "categories": [
         {
@@ -9773,7 +9773,7 @@
       ]
     },
     "annually": {
-      "seconds": 1396759,
+      "seconds": 1396891,
       "days": 299,
       "averageSeconds": 3901,
       "readTimes": {
@@ -9788,7 +9788,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 113954
+        "1796054400": 114086
       },
       "categories": [
         {
@@ -9818,7 +9818,7 @@
       ]
     },
     "overall": {
-      "seconds": 3549116,
+      "seconds": 3549248,
       "days": 812,
       "averageSeconds": 0,
       "readTimes": {
@@ -9830,7 +9830,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1396759
+        "1767196800": 1396891
       },
       "categories": [
         {
