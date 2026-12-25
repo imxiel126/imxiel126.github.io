@@ -99,6 +99,14 @@
   "news": [
     {
       "type": "energy",
+      "title": "两个月后，特斯拉的Robotaxi是否仍以每周20%的速度增长？",
+      "date": "2026-12-25",
+      "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I s",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/"
+    },
+    {
+      "type": "energy",
       "title": "特斯拉在圣诞节前夕向首位客户交付了Cybercab",
       "date": "2026-12-25",
       "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited areas where they can operate.",
@@ -115,7 +123,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助",
+      "title": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +147,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "波鸿鲁尔大学开发自主系统，以加快氢催化剂的发现",
+      "title": "鲁尔大学波鸿分校开发自主系统，以加快氢催化剂的发现",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +155,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Stadler为意大利卡拉布里亚州打造的首批氢动力列车在区域部署前进入测试阶段",
+      "title": "Stadler为意大利卡拉布里亚大区打造的首批氢动力列车在区域部署前进入测试阶段",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术",
+      "title": "将废弃物转化为氢气：弗劳恩霍夫IST和弗劳恩霍夫UMSICHT继续开发膜技术",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,67 +179,67 @@
     },
     {
       "type": "papers",
-      "title": "使用UMAP识别GWTC-5.0双黑洞并合样本中的子群和异常值",
+      "title": "五维无扭曲陈-西蒙斯引力的球面约化：永恒和蒸发的BTZ黑洞",
       "date": "2026-12-24",
-      "summary": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Pro",
+      "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches,",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39814v1"
+      "url": "https://arxiv.org/abs/2612.41452v1"
     },
     {
       "type": "papers",
-      "title": "使用类 Strassen 矩阵乘法算法更快地进行大型语言模型的推理和训练",
+      "title": "MO-GEPA：反思性文本演化中的帕累托感知多目标搜索",
       "date": "2026-12-24",
-      "summary": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performanc",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40290v1"
+      "url": "https://arxiv.org/abs/2612.41428v1"
     },
     {
       "type": "papers",
-      "title": "双重相互作用波动力学：计算波系统中的相位相干干涉和耗散积分",
+      "title": "AT 2021aeuk的第三次耀斑：更亮、更长、最后一次？",
       "date": "2026-12-24",
-      "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
+      "summary": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gai",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40287v1"
+      "url": "https://arxiv.org/abs/2612.41385v1"
     },
     {
       "type": "papers",
-      "title": "关于具有扰动谐振子的薛定谔演化算子的调制空间和维纳-融合空间估计的注记",
+      "title": "扭曲内窥镜和三元性",
       "date": "2026-12-24",
-      "summary": "In this paper, we give estimates for the solution to the Schrödinger equation with perturbed harmonic oscillators in modulation spaces by the norm of the initial functions in Wiener-amalgam spaces, which follows the paper by K. Hamaoka, S. Takizawa and one of the authors.",
+      "summary": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40284v1"
+      "url": "https://arxiv.org/abs/2612.41383v1"
     },
     {
       "type": "papers",
-      "title": "ZrTe5中的位点选择性自旋抵消和应变可调表面自旋织构",
+      "title": "高压下层流边界层中稀氢火焰的火焰-壁面相互作用",
       "date": "2026-12-24",
-      "summary": "The van der Waals material ZrTe$_5$ provides a platform for controlling electronic topology and spin-polarized surface states through strain. Using first-principles calculations combined with Wannier-based surface-state simulations, we investigate the microscopic evolution of the surface spin textur",
+      "summary": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40276v1"
+      "url": "https://arxiv.org/abs/2612.41369v1"
     },
     {
       "type": "papers",
-      "title": "二次直觉的局限性：大步长 LLM 优化中的 Hessian 矩阵旋转",
+      "title": "RSI-Galaxy：为总代理商提供演进、扩展和内部化线束",
       "date": "2026-12-24",
-      "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. T",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40275v1"
+      "url": "https://arxiv.org/abs/2612.41368v1"
     },
     {
       "type": "papers",
-      "title": "通过量子多臂老虎机进行不依赖能隙的基态制备",
+      "title": "用于高效模拟线性与非线性振动电子光谱的统一框架",
       "date": "2026-12-24",
-      "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require nei",
+      "summary": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physica",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40272v1"
+      "url": "https://arxiv.org/abs/2612.41360v1"
     },
     {
       "type": "papers",
-      "title": "CASCO：适用于分区中性原子架构的通信感知电路协同设计编译器",
+      "title": "关于GIT商上的数值平坦层",
       "date": "2026-12-24",
-      "summary": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers opt",
+      "summary": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.40270v1"
+      "url": "https://arxiv.org/abs/2612.41353v1"
     },
     {
       "type": "energy",
@@ -245,7 +253,7 @@
       "type": "energy",
       "title": "先付费，后钻井：350万口废弃油井的教训",
       "date": "2026-12-24",
-      "summary": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
+      "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/"
     },
@@ -267,7 +275,7 @@
     },
     {
       "type": "energy",
-      "title": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的质询",
+      "title": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的指责",
       "date": "2026-12-24",
       "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk. The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -299,14 +307,6 @@
     },
     {
       "type": "energy",
-      "title": "Power Roll的轻质柔性薄膜采用与印刷类似的完全卷对卷工艺制成，创下了全球效率纪录！",
-      "date": "2026-12-23",
-      "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/"
-    },
-    {
-      "type": "energy",
       "title": "出版商勘误：消费者能源资源控制的韧性影响",
       "date": "2026-12-22",
       "summary": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
@@ -322,11 +322,11 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
     },
     {
-      "type": "policy",
+      "type": "energy",
       "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
       "date": "2026-12-22",
       "summary": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 世纪新能源网",
-      "source": "国家能源局",
+      "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5"
     },
     {
@@ -392,14 +392,6 @@
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02166-8"
-    },
-    {
-      "type": "energy",
-      "title": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 - 碳索储能网",
-      "date": "2026-12-08",
-      "summary": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 碳索储能网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MXg0eHFicjRoYjI2bVluc0JLdDVJZlBPdktfdEZoTzI2eEtwVl91WG5iS2dqZ0oybVBQc0VqUjQ0clJSNTBpNnZSOGY2VVR6X0NBZmNST2tNTW5Sallj?oc=5"
     },
     {
       "type": "energy",
@@ -531,6 +523,14 @@
     },
     {
       "type": "policy",
+      "title": "国家能源局召开能源领域氢能区域试点工作推进会 - 国家能源局",
+      "date": "2026-04-15",
+      "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
       "date": "2026-02-10",
       "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-25T05:47:53+00:00"
+  "synced_at": "2026-12-25T22:45:44+00:00"
 }
