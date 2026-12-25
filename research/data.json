@@ -99,6 +99,142 @@
   "news": [
     {
       "type": "energy",
+      "title": "特斯拉在圣诞节前夕向首位客户交付了Cybercab",
+      "date": "2026-12-25",
+      "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited areas where they can operate.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/"
+    },
+    {
+      "type": "hydrogen",
+      "title": "韩国研究人员开发出一种氮化钛涂层，可将从杂质气体中吸收氢气的速度提高近100倍",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/21/h2/korean-researchers-develop-titanium-nitride-coating-that-speeds-up-hydrogen-absorption-from-impure-gas-by-nearly-100-fold"
+    },
+    {
+      "type": "hydrogen",
+      "title": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/22/green-investment/5-million-euro-funding-for-hydrogen-powered-special-vehicles-in-schleswig-holstein"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成堆叠质量推广",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/09/electrolyzer/pulsenics-completes-stack-quality-rollout-at-europe-s-largest-soec-manufacturing-facility"
+    },
+    {
+      "type": "hydrogen",
+      "title": "氢动力列车命名为“Burghausen”",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/23/fuel-cells/hydrogen-train-christened-burghausen"
+    },
+    {
+      "type": "hydrogen",
+      "title": "波鸿鲁尔大学开发自主系统，以加快氢催化剂的发现",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/03/h2/ruhr-university-bochum-develops-autonomous-system-to-speed-hydrogen-catalyst-discovery"
+    },
+    {
+      "type": "hydrogen",
+      "title": "Stadler为意大利卡拉布里亚州打造的首批氢动力列车在区域部署前进入测试阶段",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/24/fuel-cells/stadler-s-first-hydrogen-trains-for-italy-s-calabria-enter-testing-ahead-of-regional-deployment"
+    },
+    {
+      "type": "hydrogen",
+      "title": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/16/h2/turning-waste-materials-into-hydrogen-fraunhofer-ist-and-fraunhofer-umsicht-continues-to-develop-membrane-technologies"
+    },
+    {
+      "type": "hydrogen",
+      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征求意见",
+      "date": "2026-12-24",
+      "summary": "",
+      "source": "Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2026/12/24/green-hydrogen/spain-opens-new-consultation-on-130mw-jaulon-green-hydrogen-project"
+    },
+    {
+      "type": "papers",
+      "title": "使用UMAP识别GWTC-5.0双黑洞并合样本中的子群和异常值",
+      "date": "2026-12-24",
+      "summary": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Pro",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39814v1"
+    },
+    {
+      "type": "papers",
+      "title": "使用类 Strassen 矩阵乘法算法更快地进行大型语言模型的推理和训练",
+      "date": "2026-12-24",
+      "summary": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performanc",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40290v1"
+    },
+    {
+      "type": "papers",
+      "title": "双重相互作用波动力学：计算波系统中的相位相干干涉和耗散积分",
+      "date": "2026-12-24",
+      "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40287v1"
+    },
+    {
+      "type": "papers",
+      "title": "关于具有扰动谐振子的薛定谔演化算子的调制空间和维纳-融合空间估计的注记",
+      "date": "2026-12-24",
+      "summary": "In this paper, we give estimates for the solution to the Schrödinger equation with perturbed harmonic oscillators in modulation spaces by the norm of the initial functions in Wiener-amalgam spaces, which follows the paper by K. Hamaoka, S. Takizawa and one of the authors.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40284v1"
+    },
+    {
+      "type": "papers",
+      "title": "ZrTe5中的位点选择性自旋抵消和应变可调表面自旋织构",
+      "date": "2026-12-24",
+      "summary": "The van der Waals material ZrTe$_5$ provides a platform for controlling electronic topology and spin-polarized surface states through strain. Using first-principles calculations combined with Wannier-based surface-state simulations, we investigate the microscopic evolution of the surface spin textur",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40276v1"
+    },
+    {
+      "type": "papers",
+      "title": "二次直觉的局限性：大步长 LLM 优化中的 Hessian 矩阵旋转",
+      "date": "2026-12-24",
+      "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. T",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40275v1"
+    },
+    {
+      "type": "papers",
+      "title": "通过量子多臂老虎机进行不依赖能隙的基态制备",
+      "date": "2026-12-24",
+      "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require nei",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40272v1"
+    },
+    {
+      "type": "papers",
+      "title": "CASCO：适用于分区中性原子架构的通信感知电路协同设计编译器",
+      "date": "2026-12-24",
+      "summary": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers opt",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40270v1"
+    },
+    {
+      "type": "energy",
       "title": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 - 国际新能源网",
       "date": "2026-12-24",
       "summary": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 国际新能源网",
@@ -107,7 +243,31 @@
     },
     {
       "type": "energy",
-      "title": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的指责",
+      "title": "先付费，后钻井：350万口废弃油井的教训",
+      "date": "2026-12-24",
+      "summary": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/"
+    },
+    {
+      "type": "energy",
+      "title": "特斯拉Model 3与拖拉机挂车发生致命碰撞，导致过失致死诉讼",
+      "date": "2026-12-24",
+      "summary": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 80 ... [con",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/"
+    },
+    {
+      "type": "energy",
+      "title": "德国的CHP改革是对其氢能计划的警示",
+      "date": "2026-12-24",
+      "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as supporting new CHP when renewables cannot meet",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/"
+    },
+    {
+      "type": "energy",
+      "title": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的质询",
       "date": "2026-12-24",
       "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk. The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -130,134 +290,6 @@
       "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/"
     },
     {
-      "type": "hydrogen",
-      "title": "现代汽车的氢燃料电池汽车“Nexo”将由出租车服务公司日本交通引进",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/20/fuel-cells/nihon-kotsu-introduces-five-hydrogen-vehicles-nexo-with-zero-co-emissions-while-driving-as-taxi-vehicle"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Hydrogen Afloat联盟获得70.3万英镑[90万美元]的英国氢动力运河船补助金",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/16/clean-energy/hydrogen-afloat-consortium-secures-703-000-us-900-000-uk-grant-for-hydrogen-canal-boat"
-    },
-    {
-      "type": "hydrogen",
-      "title": "德国为印度的Pudimadaka绿氨厂提供2997万欧元的资助",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/23/h2/germany-backs-india-s-pudimadaka-green-ammonia-plant-with-a-29-97-million-grant"
-    },
-    {
-      "type": "hydrogen",
-      "title": "Uniper成功完成向Hy24出售其在OPAL天然气管道中20%股份的交易",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/uniper-successfully-completes-the-sale-of-its-20-percent-stake-in-the-opal-gas-pipeline-to-hy24"
-    },
-    {
-      "type": "hydrogen",
-      "title": "FRV Pecém绿色氨厂获得巴西出口区地位",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/23/h2/frv-pecem-green-ammonia-plant-gets-brazil-export-zone-status"
-    },
-    {
-      "type": "hydrogen",
-      "title": "宾夕法尼亚大学喷气推进实验室与Valworx宣布建立合作伙伴关系，共同开发氢气供应系统和试验台",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/21/h2/penn-jet-propulsion-at-the-upenn-and-valworx-announce-partnership-for-developing-a-hydrogen-feed-system-and-test-stand"
-    },
-    {
-      "type": "hydrogen",
-      "title": "GH Power获得400万加元资金，用于在安大略省扩大再生铝制氢规模",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/07/green-investment/gh-power-secures-c-4-million-to-expand-hydrogen-production-from-recycled-aluminium-in-ontario"
-    },
-    {
-      "type": "hydrogen",
-      "title": "RealHyFC在巴黎公布最终成果！",
-      "date": "2026-12-23",
-      "summary": "",
-      "source": "Fuel Cells Works",
-      "url": "https://fuelcellsworks.com/2026/12/21/fuel-cells/realhyfc-presents-its-final-results-in-paris"
-    },
-    {
-      "type": "papers",
-      "title": "来自德林菲尔德结合子的非阿贝尔D-膜有效作用量",
-      "date": "2026-12-23",
-      "summary": "We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. We determine both by matching spacetim",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39767v1"
-    },
-    {
-      "type": "papers",
-      "title": "边界处的引力坍缩",
-      "date": "2026-12-23",
-      "summary": "Holography has provided valuable insights into the time evolution of strongly coupled gauge theories in fixed spacetimes. Here we extend this framework to dynamical spacetimes and use it to study gravitational collapse. To make the problem tractable, we approximate the boundary stress tensor by that",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39745v1"
-    },
-    {
-      "type": "papers",
-      "title": "第一性原理图解蒙特卡洛方法中的小极化子挑战",
-      "date": "2026-12-23",
-      "summary": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39730v1"
-    },
-    {
-      "type": "papers",
-      "title": "敏捷代理的可导演化",
-      "date": "2026-12-23",
-      "summary": "It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to continuous modeling, they are generally slower, we",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39717v1"
-    },
-    {
-      "type": "papers",
-      "title": "通过相干核对量子退火进行经典模拟",
-      "date": "2026-12-23",
-      "summary": "We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution. Her",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39709v1"
-    },
-    {
-      "type": "papers",
-      "title": "Reissner-Nordström黑洞T区域双振荡器表示的正则分析",
-      "date": "2026-12-23",
-      "summary": "The T-region of a nonextremal Reissner-Nordström black hole, whose geometry can be described by a homogeneous Kantowski-Sachs metric, is considered. Starting from the Einstein-Maxwell action with appropriate boundary terms, the Lagrangian of the model is derived and canonical analysis is carried out",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39694v1"
-    },
-    {
-      "type": "papers",
-      "title": "宇宙复合过程中低雷诺数下的湍流磁衰减",
-      "date": "2026-12-23",
-      "summary": "Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons. The typical scaling laws derived for the inverse",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39678v1"
-    },
-    {
-      "type": "papers",
-      "title": "超大质量黑洞--模糊暗物质孤子双星系统",
-      "date": "2026-12-23",
-      "summary": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schrödinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object. By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMB",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.39677v1"
-    },
-    {
       "type": "energy",
       "title": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 - 华北电力大学",
       "date": "2026-12-23",
@@ -272,38 +304,6 @@
       "summary": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/"
-    },
-    {
-      "type": "energy",
-      "title": "穿越阿尔卑斯山1300公里，我从太阳能电动自行车中学到了什么",
-      "date": "2026-12-23",
-      "summary": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-bike, I built solar-powered cameras. For more than 20 years, I have worked as a photographer and ...",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/"
-    },
-    {
-      "type": "energy",
-      "title": "SEG Solar将在德克萨斯州建造一座由人工智能驱动的全自动化4 GW组件工厂",
-      "date": "2026-12-23",
-      "summary": "HOUSTON, Texas — SEG Solar (“SEG”), a leading U.S. vertically integrated solar manufacturer, this week announced Tomball #3, its fourth U.S. module factory and its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG’s To",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas/"
-    },
-    {
-      "type": "energy",
-      "title": "新型太阳能电池板放弃电解槽，改用绿色氢气",
-      "date": "2026-12-23",
-      "summary": "The green hydrogen movement hit a roadblock here in the US last year, but signs of recovery have already begun to emerge. Last week California got the green light to move forward with its ARCHES renewable hydrogen network, and now word has dropped that a new cost-cutting green hydrogen system ... [c",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen/"
-    },
-    {
-      "type": "energy",
-      "title": "RadianX的新款Lumacore太阳能电池板在各种光照条件下均优于主流的传统电池板",
-      "date": "2026-12-23",
-      "summary": "In field testing, RadianX’s AlphaGlass™ perovskite panel harvests 61% more energy from the same active area than a market-leading camera solar panel when facing away from the sun and 16% more in direct sun. REDWOOD CITY, California — RadianX yesterday announced the Lumacore™ Solar Panel for wi",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/radianxs-new-lumacore-solar-panel-outperforms-leading-conventional-panel-in-all-kinds-of-light/"
     },
     {
       "type": "energy",
@@ -322,11 +322,11 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
     },
     {
-      "type": "energy",
+      "type": "policy",
       "title": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 - 世纪新能源网",
       "date": "2026-12-22",
       "summary": "国家能源局：氢能和绿色燃料纳入能源创新平台技术领域 世纪新能源网",
-      "source": "Google新闻·能源",
+      "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTks5M3JmaXVBX0dRRVMyYlZ1ZGZXZzY2VmViMkRXdG5TemNTSmF4YkFEXzhjc2NhNUJnVHczN3JoYUZBZkFJY05JalVSSkdvRXc?oc=5"
     },
     {
@@ -343,15 +343,15 @@
       "date": "2026-12-21",
       "summary": "时隔三十年《电力法》启动全面修订，氢能与绿色燃料首次写入 世纪新能源网",
       "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZlZ6UGlRb1lxcEJ6Ry10djdtLWIxVDFSWjV0NFpLUkFYd2swZUh5bHl6cjVuc1djcjdGUm0zQkhvT3YyVXhKVVl3RXphRnJYbFhwRA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1neVFnalU0eHdoUXJIdnRXMjBXVjNNdmRzNHhNX3U1UlZCbE1MZlh6bnVzQW9yRTB3a1oyQU5zcHdHOGZ0WHUyOHlDMUpDMm9MZUE?oc=5"
     },
     {
       "type": "policy",
-      "title": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 - 碳索氢能网",
-      "date": "2026-12-18",
-      "summary": "和新型储能并列！氢能和绿色燃料被纳入能源创新平台技术领域 碳索氢能网",
+      "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
+      "date": "2026-12-15",
+      "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
       "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zT3RQblVfU05mZldXeDlxS2dmbEJpWU02Mm1Zck9tZTdHcThFTHkzY21wbEZjd2FILTJUZXFPWWFwSVl6T0Z3R1E2azR2Vk04WEJ0eTFSZ1dJbjhrSXpj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
     },
     {
       "type": "energy",
@@ -395,6 +395,14 @@
     },
     {
       "type": "energy",
+      "title": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 - 碳索储能网",
+      "date": "2026-12-08",
+      "summary": "天加能源亮相上海国际电力展，展示绿氢全链路解决方案 碳索储能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MXg0eHFicjRoYjI2bVluc0JLdDVJZlBPdktfdEZoTzI2eEtwVl91WG5iS2dqZ0oybVBQc0VqUjQ0clJSNTBpNnZSOGY2VVR6X0NBZmNST2tNTW5Sallj?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
@@ -424,14 +432,6 @@
       "summary": "国家能源局边广琦：中国氢能生产消费规模全球领先，着力建设全球最大氢能产业体系 ThePaper.cn",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 - 国际新能源网",
-      "date": "2026-10-28",
-      "summary": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 国际新能源网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZVl2TGxsM1NlVmkzUGRhbVkwVTFFSEkwYm1faGJMRkcwMmhMNjQ0ZzdKX21MdTZCNGJnYVFwalFwVWpXUE95azJydGp2S2JhVzh0TXVNOHJzcXptZkJtek1QY2hvNFZy?oc=5"
     },
     {
       "type": "energy",
@@ -515,6 +515,14 @@
     },
     {
       "type": "policy",
+      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
+      "date": "2026-05-20",
+      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 - 中国日报网",
       "date": "2026-05-08",
       "summary": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 中国日报网",
@@ -523,19 +531,11 @@
     },
     {
       "type": "policy",
-      "title": "国家能源局新闻发布会文字实录 - 国家能源局",
-      "date": "2026-01-30",
-      "summary": "国家能源局新闻发布会文字实录 国家能源局",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR0k1eXlBcWtoRmNkX0RCM01XQldKMUsxdGI1ZVNTREVMbDJZNHJjTS1oV1l5Ujl5MHZETHNlNjVzRXR3YWp2MHNaYVBReFR6SWtiaXR6R0VMWUVfRml1dTJCTzNkOE52MHRKMl9CY29VeENuaW9kbzRMRQ?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 - 中华人民共和国国家发展和改革委员会",
-      "date": "2023-08-17",
-      "summary": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 中华人民共和国国家发展和改革委员会",
+      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
+      "date": "2026-02-10",
+      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
       "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRKY0JUY09mYnpfSmxQLWNpWDZ0OWNFUEpMaVlMLWF6U1h0V20tS1BxX1k5U2s2YkEtaTNTVVVxRmtTVEdXZGtEeERTN1pkQk9Mb0JkdHFoQUtQYmhwOXMzTm51SU1RTkRldXYxNW5ObTJzNGU2R0RPYklVV0VIdg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-24T22:45:59+00:00"
+  "synced_at": "2026-12-25T05:47:53+00:00"
 }
