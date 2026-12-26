@@ -99,6 +99,30 @@
   "news": [
     {
       "type": "energy",
+      "title": "超级厄尔尼诺现象可能终结美国的“气候静默”",
+      "date": "2026-12-26",
+      "summary": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations in the Earth’s climate, on the theory that public funds should not be wasted on such “woke” nonsense.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/"
+    },
+    {
+      "type": "energy",
+      "title": "中日合资汽车公司计划于2027年推出电动K-car",
+      "date": "2026-12-26",
+      "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 20",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/"
+    },
+    {
+      "type": "energy",
+      "title": "菲律宾监管机构放宽了对家用太阳能系统的要求，但加强了对安装商的监管",
+      "date": "2026-12-26",
+      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to gen",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/"
+    },
+    {
+      "type": "energy",
       "title": "两个月后，特斯拉的Robotaxi是否仍以每周20%的速度增长？",
       "date": "2026-12-25",
       "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I s",
@@ -131,7 +155,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "石勒苏益格-荷尔施泰因州为氢动力特种车辆提供500万欧元资助",
+      "title": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成堆叠质量推广",
+      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成了堆叠质量推广",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "将废弃物转化为氢气：弗劳恩霍夫IST和弗劳恩霍夫UMSICHT继续开发膜技术",
+      "title": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -179,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征求意见",
+      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征询",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -243,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "关于几何不变性理论商上的数值平坦层",
+      "title": "关于GIT商上的数值平坦层",
       "date": "2026-12-24",
       "summary": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
       "source": "arXiv",
@@ -267,7 +291,7 @@
     },
     {
       "type": "energy",
-      "title": "特斯拉Model 3与拖拉机挂车发生致命碰撞，导致过失致死诉讼",
+      "title": "特斯拉Model 3与拖拉机挂车发生致命碰撞事故，导致过失致死诉讼",
       "date": "2026-12-24",
       "summary": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 80 ... [con",
       "source": "CleanTechnica",
@@ -280,30 +304,6 @@
       "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as supporting new CHP when renewables cannot meet",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/"
-    },
-    {
-      "type": "energy",
-      "title": "SpaceX关于乌克兰的声明未能使首席执行官埃隆·马斯克（Elon Musk）免受国会的指责",
-      "date": "2026-12-24",
-      "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk. The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/"
-    },
-    {
-      "type": "energy",
-      "title": "美国太阳能行业对《农业法案》的通过表示欣喜",
-      "date": "2026-12-24",
-      "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and trillionaires may be flying high, but average people have been sweating just trying to get by, and that inc",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/"
-    },
-    {
-      "type": "energy",
-      "title": "美国太阳能学会面向SOLAR 2027征集参会者",
-      "date": "2026-12-24",
-      "summary": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshine, Sustainability, & the Next Gener",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/"
     },
     {
       "type": "energy",
@@ -515,19 +515,11 @@
     },
     {
       "type": "policy",
-      "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
-      "date": "2026-05-21",
-      "summary": "“绿电直连”升级版政策出台 推动绿电就近消纳 财新网",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "重磅！国家级绿电直连政策发布 - https://www.gdshe.org/",
+      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
       "date": "2026-05-20",
-      "summary": "重磅！国家级绿电直连政策发布 https://www.gdshe.org/",
+      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
       "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QW5pMEFqekZVQ3pLYkVqX0JhaGJuSVYxRWZKMnlvczgtVXVMQV9VaS1BY2NCdlRvNFZmLUpPcDA3bTdPT2sxbzRScE9MRkVrNUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
     },
     {
       "type": "policy",
@@ -536,6 +528,14 @@
       "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
+    },
+    {
+      "type": "policy",
+      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
+      "date": "2026-02-10",
+      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-26T05:41:11+00:00"
+  "synced_at": "2026-12-26T21:41:12+00:00"
 }
