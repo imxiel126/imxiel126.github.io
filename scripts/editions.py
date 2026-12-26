@@ -15,56 +15,58 @@ def section(title, text):
 
 if sys.argv[1] == "home":
     from playwright.sync_api import sync_playwright
+    from urllib.parse import urlsplit
+
+    issue = datetime.date.fromisoformat(os.environ["ISSUE_DATE"])
+    home = "https://xie-l.github.io/"
+
+    def safe_link(anchor):
+        url = anchor.get_attribute("href") or ""
+        if not url.startswith("https://") or not urlsplit(url).hostname:
+            raise ValueError("无效的原文链接")
+        return f'<a style="color:#195f92" href="{esc(url)}">{esc(anchor.inner_text().strip())}</a>'
+
     with sync_playwright() as driver:
         browser = driver.chromium.launch()
         page = browser.new_page(timezone_id="Asia/Shanghai")
-        page.goto("https://xie-l.github.io/", wait_until="domcontentloaded")
+        page.goto(home, wait_until="domcontentloaded")
         page.set_default_timeout(8000)
-        for card in page.locator("main section").all():
-            card_id = card.get_attribute("id")
-            heading = card.locator("h2").first
-            if not heading.count():
-                continue
-            title = heading.inner_text()
-            if card_id == "news-feed":
-                for tab in card.locator(".news-tab").all():
-                    label = tab.inner_text()
-                    try:
-                        tab.click()
-                        card.locator(".news-item, .news-status:not(:has(.fa-spinner))").first.wait_for(timeout=8000)
-                        section(label, card.locator("#news-content").inner_text())
-                    except Exception:
-                        section(label, "本栏目暂未取得实时数据，请查看原主页。")
-            elif card_id == "site-health":
-                try:
-                    page.wait_for_function("""() => {
-                        const box = document.getElementById("site-health");
-                        const hint = box && box.querySelector("p");
-                        const rows = box && box.querySelector('[aria-live="polite"]');
-                        return !!hint && hint.textContent.startsWith("本次检测：")
-                            && !!rows && rows.children.length >= 8;
-                    }""", timeout=15000)
-                    section(title, card.inner_text().split("\n",1)[-1])
-                except Exception:
-                    section(title, "运行状态未核实，请查看原主页。")
-            else:
-                try:
-                    if card_id:
-                        page.wait_for_function("(id) => { const el = document.getElementById(id); return el && !el.innerText.includes('加载中'); }", arg=card_id, timeout=8000)
-                    body = card.inner_text().split("\n",1)[-1]
-                    section(title, body)
-                except Exception:
-                    section(title, "本栏目暂未取得实时数据，请查看原主页。")
-        for city in page.locator(".wt-tab").all():
-            label = city.inner_text()
+        # Read only the lesson. A resource directory never counts as content.
+        card = page.locator("main #daily-open, main #daily-lesson-slot.fallback").first
+        card.wait_for()
+        title = card.locator("h1,h2").first.inner_text().strip()
+        stamp = card.locator(".do-kicker, small").first.inner_text()
+        core = card.locator(".do-core, p strong").first.inner_text().strip()
+        blocks = []
+        for heading in card.locator("h3").all():
+            label = heading.inner_text().strip()
+            detail = heading.locator("xpath=following-sibling::p[1]").inner_text().strip()
+            if label and detail:
+                blocks.append(f'<h3 style="font-size:16px;margin:18px 0 4px">{esc(label)}</h3>'
+                              f'<p style="margin:0">{esc(detail)}</p>')
+        if (issue.isoformat() not in stamp or not title or len(core) < 12
+                or "加载中" in core or len(blocks) < 3):
+            raise ValueError("每日一课日期不符或正文不完整，拒绝投递")
+        source = safe_link(card.locator(".do-source a, a[href^='https://']").first)
+        parts.append(f"""<main style="max-width:620px;margin:auto;padding:20px;color:#183347;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere">
+<p style="color:#11645e;border-bottom:2px solid #17766b;padding-bottom:10px">求索　/　每日一课　·　{issue}</p>
+<h2>{esc(title)}</h2>
+<p style="padding:12px 16px;border-left:4px solid #17766b;background:#edf7f5;color:#143e3c"><strong>{esc(core)}</strong></p>
+{''.join(blocks)}
+<p>参考资料　{source}</p>""")
+        news = []
+        for row in page.locator("main #brief-news p").all()[:3]:
+            meta = row.locator("small").inner_text().strip()
             try:
-                city.click()
-                section(label+"天气", page.locator("#w-weather").inner_text()+"\n"+page.locator("#w-weather-time").inner_text())
-            except Exception:
-                section(label+"天气", "天气数据暂未核实，请查看原主页。")
-        if not parts or all("暂未" in part or "未核实" in part for part in parts):
-            raise ValueError("主页晨报没有可用内容，拒绝投递")
-        section("原始主页", "https://xie-l.github.io/")
+                published = datetime.date.fromisoformat(meta.split(" · ")[1])
+                if 0 <= (issue - published).days <= 7:
+                    news.append(f'<p><small>{esc(meta)}</small><br>{safe_link(row.locator("a"))}</p>')
+            except (ValueError, IndexError):
+                continue
+        if news:
+            parts.append('<h2 style="font-size:20px;border-top:1px solid #dde6eb;padding-top:18px">行业速览</h2>')
+            parts.extend(news)
+        parts.append(f'<p><a href="{home}">打开主页</a>　<a href="{home}growth/#curated">专业知识库</a></p></main>')
         browser.close()
 else:
     url = "https://raw.githubusercontent.com/xie-l/xie-l.github.io/main/data/news.json"
