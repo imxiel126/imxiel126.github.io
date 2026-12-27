@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2026-12-26T10:40:01.812865+00:00",
+  "updated": "2026-12-27T07:22:06.558996+00:00",
   "books": [
     {
       "id": "561816",
@@ -9337,13 +9337,13 @@
       }
     },
     {
-      "id": "3300062449",
+      "id": "913053",
       "type": "ebook",
-      "title": "呼啸山庄（插图珍藏版）",
-      "author": "[英]艾米莉·勃朗特",
-      "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_jvtgmzwn9vyb8rsxajadrn/t6_cpplatform_jvtgmzwn9vyb8rsxajadrn1687661753.jpg",
-      "link": "https://weread.qq.com/web/reader/1ac32fb0813ab7ee4g019746",
-      "category": "文学-外国文学",
+      "title": "个人的体验",
+      "author": "大江健三郎",
+      "cover": "https://cdn.weread.qq.com/weread/cover/79/yuewen_913053/t6_yuewen_9130531695728850.jpg",
+      "link": "https://weread.qq.com/web/reader/66032cd05dee9d660783ee9",
+      "category": "精品小说-社会小说",
       "finished": false,
       "lastRead": 0,
       "progress": null,
@@ -9356,145 +9356,20 @@
       "summary": "",
       "summary_hash": "",
       "guide": {
-        "intro": "吉卜赛弃儿希斯克利夫偶然被呼啸山庄老主人厄恩肖收养后，与其女凯瑟琳结下了深厚情感。待老厄恩肖去世，其子欣德利对希斯克利夫百般折磨和凌辱，凯瑟琳嫁给了画眉田庄的少爷林顿，希斯克利夫不得不离开山庄。若干年后，他功成名就，回到山庄，对林顿一家及欣德利之子展开报复。",
-        "publisher": "江苏凤凰文艺出版社",
+        "intro": "诺贝尔文学奖得主大江健三郎根据亲身经历创作，大江文学的里程碑，一份寻求救赎的深刻记录。随着残疾婴儿的出生，身为父亲的“鸟”陷入了道德困境。梦想去非洲展开探险之旅的他，深怕自己就此被这婴儿拴住，可又不敢亲手了结他的生命，于是选择了逃避。鸟将新生儿弃置于医院，一心盼望他衰弱而死，自己则钻入旧情人火见子的温柔乡，用性与酒麻痹自己。陷入自我炼狱的鸟，该如何找寻人生的出路？“即使是在个人的体验里面，只要一个人渐渐深入那体验的洞穴，最终也一定会走到看得到人类普遍真实的近路上。”",
+        "publisher": "浙江文艺出版社",
         "rating": null,
-        "ratingCount": 714,
+        "ratingCount": 1226,
         "keywords": [
-          "文学",
-          "外国文学"
+          "精品小说",
+          "社会小说"
         ],
         "terms": [],
         "quote": {
-          "text": "我照样忙我的家务事，深信田庄里只有一个头脑是清醒的，这个头脑就长在我身上。",
-          "highlights": 864
+          "text": "我的儿子像阿波利奈尔一样头缠绷带，他在我完全不熟悉的黑暗战场上孤独地负伤。我只能像埋葬战死者那样埋葬我的儿子。鸟热泪不止。",
+          "highlights": 576
         },
         "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300172819",
-      "type": "ebook",
-      "title": "唐代长安与西域文明",
-      "author": "向达",
-      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_2gyy6fcrwbeaxc7tnltz8e/t6_cpplatform_2gyy6fcrwbeaxc7tnltz8e1761791580.jpg",
-      "link": "https://weread.qq.com/web/reader/f8f329a0813abaa01g019fc8",
-      "category": "历史-历史文化",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "《唐代长安与西域文明》博采中西史料，选取唐代长安与西域文明的有关者，诸如人物、宫室、服饰、饮食、绘画、乐舞、打毬、宗教等主题，描绘还原了一幅色彩斑斓的历史画卷，阐明了唐代在我国历史上“上汲汉、魏、六朝之余波，下启两宋文明之新运”的重要地位。向达先生除了利用传统的文献资料外，还十分重视使用新出土的墓志资料和文物材料，这样一方面大大补充了前人所辑昭武九姓粟特人的有关活动记载，另一方面也以文物材料形象地解释了西域文化在长安的表现。总之，此书是唐代中西文化交流史方面的力作，被李约瑟评价为“有关在唐代长安的西方人的zui出色",
-        "publisher": "广东旅游出版社出版发行",
-        "rating": null,
-        "ratingCount": 233,
-        "keywords": [
-          "历史",
-          "历史文化"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "康氏 康国人来中国，多以康为氏。",
-          "highlights": 64
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-24",
-        "reviewCheckedOn": "2026-11-24"
-      }
-    },
-    {
-      "id": "3300181463",
-      "type": "ebook",
-      "title": "西班牙简史",
-      "author": "[美]玛丽·普拉特·帕米利",
-      "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_7emjhabovdjmzlknscr5zt/t6_cpplatform_7emjhabovdjmzlknscr5zt1764837660.jpg",
-      "link": "https://weread.qq.com/web/reader/96e32aa0813abad62g0138ae",
-      "category": "历史-世界史",
-      "finished": false,
-      "lastRead": 0,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "全书涵盖了西班牙从远古到近代的历史，从早期伊比利亚半岛的文明起源，到公元前腓尼基人的影响，再到罗马帝国的统治，以及后来西哥特人的入驻等。书中详细讲述了西班牙历史上的重大事件，如收复失地运动、西班牙帝国的崛起与扩张、殖民征服、西班牙宗教裁判所等，同时也涉及政治、社会、文化等方面的发展变迁，展现了西班牙如何从一个多元文明交融的地区，逐渐发展成为一个具有独特民族国家。作者以简洁流畅的笔触，将复杂的历史事件和人物故事进行梳理，让读者能够快速把握西班牙历史的脉络和关键节点，是了解西班牙历史的入门佳作。",
-        "publisher": "",
-        "rating": null,
-        "ratingCount": 63,
-        "keywords": [
-          "历史",
-          "世界史"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "1814年，当斐迪南七世登上被废黜的父亲卡洛斯四世的王位时，他惊愕地发现自己竟被要求在一部使西班牙近乎共和国般自由的宪法下执政。",
-          "highlights": 976
-        },
-        "review": {
-          "text": "25年读的第37本书。美式西史。",
-          "author": "刘鲁静",
-          "stars": 5
-        },
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "3300163780",
-      "type": "ebook",
-      "title": "史记•货殖列传（外三种）",
-      "author": "[西汉]司马迁等著 刘子裕译注",
-      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_7etlvngv6grznjqkgnyedq/t6_cpplatform_7etlvngv6grznjqkgnyedq1757475744.jpg",
-      "link": "https://weread.qq.com/web/reader/0ba326b0813aba67ag010b03",
-      "category": "历史-历史典籍",
-      "finished": false,
-      "lastRead": 0,
-      "progress": null,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "《史记·货殖列传》是司马迁所著专门从事“货殖”活动的杰出人物的类传，是反映司马迁经济思想的重要典籍。货殖”是指谋求“滋生资货财利”以致富，即利用货物的生产与交换，进行商业活动，从中生财求利。其中包括各种手工业以及农、牧、渔、矿山、冶炼等行业在内的经营。史学界公认其文:“历史思想及于经济，是书盖为创举。”另收录《史记·平准书》《汉书·食货志》《资治通鉴·汉纪》(节选)三种关于汉代经济、财政政策的史料，以全面呈现汉代经济的发展脉络。",
-        "publisher": "",
-        "rating": null,
-        "ratingCount": 206,
-        "keywords": [
-          "历史",
-          "历史典籍"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "故善者因之，其次利道之，其次教诲之，其次整齐之，最下者与之争。",
-          "highlights": 408
-        },
-        "review": {
-          "text": "古人对财富、贸易的认知，到现在也有很多启示，让我们看到经济活动在历史长河中的鲜活印记，也为理解古代经济智慧打开了一扇窗。",
-          "author": "📚🌅✨ing✨🌅📚",
-          "stars": 5
-        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-24",
         "reviewCheckedOn": "2026-11-24"
@@ -9546,13 +9421,13 @@
       }
     },
     {
-      "id": "913053",
+      "id": "3300163780",
       "type": "ebook",
-      "title": "个人的体验",
-      "author": "大江健三郎",
-      "cover": "https://cdn.weread.qq.com/weread/cover/79/yuewen_913053/t6_yuewen_9130531695728850.jpg",
-      "link": "https://weread.qq.com/web/reader/66032cd05dee9d660783ee9",
-      "category": "精品小说-社会小说",
+      "title": "史记•货殖列传（外三种）",
+      "author": "[西汉]司马迁等著 刘子裕译注",
+      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_7etlvngv6grznjqkgnyedq/t6_cpplatform_7etlvngv6grznjqkgnyedq1757475744.jpg",
+      "link": "https://weread.qq.com/web/reader/0ba326b0813aba67ag010b03",
+      "category": "历史-历史典籍",
       "finished": false,
       "lastRead": 0,
       "progress": null,
@@ -9565,20 +9440,24 @@
       "summary": "",
       "summary_hash": "",
       "guide": {
-        "intro": "诺贝尔文学奖得主大江健三郎根据亲身经历创作，大江文学的里程碑，一份寻求救赎的深刻记录。随着残疾婴儿的出生，身为父亲的“鸟”陷入了道德困境。梦想去非洲展开探险之旅的他，深怕自己就此被这婴儿拴住，可又不敢亲手了结他的生命，于是选择了逃避。鸟将新生儿弃置于医院，一心盼望他衰弱而死，自己则钻入旧情人火见子的温柔乡，用性与酒麻痹自己。陷入自我炼狱的鸟，该如何找寻人生的出路？“即使是在个人的体验里面，只要一个人渐渐深入那体验的洞穴，最终也一定会走到看得到人类普遍真实的近路上。”",
-        "publisher": "浙江文艺出版社",
+        "intro": "《史记·货殖列传》是司马迁所著专门从事“货殖”活动的杰出人物的类传，是反映司马迁经济思想的重要典籍。货殖”是指谋求“滋生资货财利”以致富，即利用货物的生产与交换，进行商业活动，从中生财求利。其中包括各种手工业以及农、牧、渔、矿山、冶炼等行业在内的经营。史学界公认其文:“历史思想及于经济，是书盖为创举。”另收录《史记·平准书》《汉书·食货志》《资治通鉴·汉纪》(节选)三种关于汉代经济、财政政策的史料，以全面呈现汉代经济的发展脉络。",
+        "publisher": "",
         "rating": null,
-        "ratingCount": 1226,
+        "ratingCount": 206,
         "keywords": [
-          "精品小说",
-          "社会小说"
+          "历史",
+          "历史典籍"
         ],
         "terms": [],
         "quote": {
-          "text": "我的儿子像阿波利奈尔一样头缠绷带，他在我完全不熟悉的黑暗战场上孤独地负伤。我只能像埋葬战死者那样埋葬我的儿子。鸟热泪不止。",
-          "highlights": 576
+          "text": "故善者因之，其次利道之，其次教诲之，其次整齐之，最下者与之争。",
+          "highlights": 408
         },
-        "review": null,
+        "review": {
+          "text": "古人对财富、贸易的认知，到现在也有很多启示，让我们看到经济活动在历史长河中的鲜活印记，也为理解古代经济智慧打开了一扇窗。",
+          "author": "📚🌅✨ing✨🌅📚",
+          "stars": 5
+        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-24",
         "reviewCheckedOn": "2026-11-24"
@@ -9616,6 +9495,45 @@
         "quote": {
           "text": "不存在现在或未来，只有过去在当下一次又一次地发生。",
           "highlights": 255
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300023318",
+      "type": "ebook",
+      "title": "深蓝的故事（《三大队》秦昊剧版、张译电影版原著）（全4册）",
+      "author": "深蓝",
+      "cover": "https://cdn.weread.qq.com/weread/cover/75/cpplatform_gjfxbsebpdlq77nhxyhxjk/t6_cpplatform_gjfxbsebpdlq77nhxyhxjk1706775850.jpg",
+      "link": "https://weread.qq.com/web/reader/e3f329d0813ab6f9bg018b89",
+      "category": "精品小说-悬疑推理",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "一线民警真实案件记录，深挖从业多年目睹的大大小小案件。 故事中既有对子女教育问题的深思，也有对养老问题的哭笑不得，医闹与“碰瓷”的乱象，以权谋私最终自食其果的案件；有抓捕犯人不惜“卧底”11年的三大队队长，有平日冷漠脸、甩脸子实则自己连续潜伏60小时殉职的警长，还有为帮女友戒毒、自己当了警察的林所长，另外还有春节致命酒、高招诈骗、校园霸凌引发的误会和悲剧，以及改制、退休等一系列民生热点，也有对一线民警紧急忙碌工作的聚焦；另一方面，也有改过自新、重新做人的故事，活脱脱一番人间悲喜剧。 深蓝用亲身笔触写下这些，让普通读",
+        "publisher": "新星出版社",
+        "rating": null,
+        "ratingCount": 6096,
+        "keywords": [
+          "精品小说",
+          "悬疑推理"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "“难道说白书记的落马……” 朋友意味深长地看了我一眼，笑而不答。",
+          "highlights": 2480
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9663,13 +9581,56 @@
       }
     },
     {
-      "id": "3300023318",
+      "id": "3300181463",
       "type": "ebook",
-      "title": "深蓝的故事（《三大队》秦昊剧版、张译电影版原著）（全4册）",
-      "author": "深蓝",
-      "cover": "https://cdn.weread.qq.com/weread/cover/75/cpplatform_gjfxbsebpdlq77nhxyhxjk/t6_cpplatform_gjfxbsebpdlq77nhxyhxjk1706775850.jpg",
-      "link": "https://weread.qq.com/web/reader/e3f329d0813ab6f9bg018b89",
-      "category": "精品小说-悬疑推理",
+      "title": "西班牙简史",
+      "author": "[美]玛丽·普拉特·帕米利",
+      "cover": "https://cdn.weread.qq.com/weread/cover/31/cpplatform_7emjhabovdjmzlknscr5zt/t6_cpplatform_7emjhabovdjmzlknscr5zt1764837660.jpg",
+      "link": "https://weread.qq.com/web/reader/96e32aa0813abad62g0138ae",
+      "category": "历史-世界史",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "全书涵盖了西班牙从远古到近代的历史，从早期伊比利亚半岛的文明起源，到公元前腓尼基人的影响，再到罗马帝国的统治，以及后来西哥特人的入驻等。书中详细讲述了西班牙历史上的重大事件，如收复失地运动、西班牙帝国的崛起与扩张、殖民征服、西班牙宗教裁判所等，同时也涉及政治、社会、文化等方面的发展变迁，展现了西班牙如何从一个多元文明交融的地区，逐渐发展成为一个具有独特民族国家。作者以简洁流畅的笔触，将复杂的历史事件和人物故事进行梳理，让读者能够快速把握西班牙历史的脉络和关键节点，是了解西班牙历史的入门佳作。",
+        "publisher": "",
+        "rating": null,
+        "ratingCount": 63,
+        "keywords": [
+          "历史",
+          "世界史"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "1814年，当斐迪南七世登上被废黜的父亲卡洛斯四世的王位时，他惊愕地发现自己竟被要求在一部使西班牙近乎共和国般自由的宪法下执政。",
+          "highlights": 976
+        },
+        "review": {
+          "text": "25年读的第37本书。美式西史。",
+          "author": "刘鲁静",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "3300172819",
+      "type": "ebook",
+      "title": "唐代长安与西域文明",
+      "author": "向达",
+      "cover": "https://cdn.weread.qq.com/weread/cover/55/cpplatform_2gyy6fcrwbeaxc7tnltz8e/t6_cpplatform_2gyy6fcrwbeaxc7tnltz8e1761791580.jpg",
+      "link": "https://weread.qq.com/web/reader/f8f329a0813abaa01g019fc8",
+      "category": "历史-历史文化",
       "finished": false,
       "lastRead": 0,
       "progress": null,
@@ -9682,18 +9643,57 @@
       "summary": "",
       "summary_hash": "",
       "guide": {
-        "intro": "一线民警真实案件记录，深挖从业多年目睹的大大小小案件。 故事中既有对子女教育问题的深思，也有对养老问题的哭笑不得，医闹与“碰瓷”的乱象，以权谋私最终自食其果的案件；有抓捕犯人不惜“卧底”11年的三大队队长，有平日冷漠脸、甩脸子实则自己连续潜伏60小时殉职的警长，还有为帮女友戒毒、自己当了警察的林所长，另外还有春节致命酒、高招诈骗、校园霸凌引发的误会和悲剧，以及改制、退休等一系列民生热点，也有对一线民警紧急忙碌工作的聚焦；另一方面，也有改过自新、重新做人的故事，活脱脱一番人间悲喜剧。 深蓝用亲身笔触写下这些，让普通读",
-        "publisher": "新星出版社",
+        "intro": "《唐代长安与西域文明》博采中西史料，选取唐代长安与西域文明的有关者，诸如人物、宫室、服饰、饮食、绘画、乐舞、打毬、宗教等主题，描绘还原了一幅色彩斑斓的历史画卷，阐明了唐代在我国历史上“上汲汉、魏、六朝之余波，下启两宋文明之新运”的重要地位。向达先生除了利用传统的文献资料外，还十分重视使用新出土的墓志资料和文物材料，这样一方面大大补充了前人所辑昭武九姓粟特人的有关活动记载，另一方面也以文物材料形象地解释了西域文化在长安的表现。总之，此书是唐代中西文化交流史方面的力作，被李约瑟评价为“有关在唐代长安的西方人的zui出色",
+        "publisher": "广东旅游出版社出版发行",
         "rating": null,
-        "ratingCount": 6096,
+        "ratingCount": 233,
         "keywords": [
-          "精品小说",
-          "悬疑推理"
+          "历史",
+          "历史文化"
         ],
         "terms": [],
         "quote": {
-          "text": "“难道说白书记的落马……” 朋友意味深长地看了我一眼，笑而不答。",
-          "highlights": 2480
+          "text": "康氏 康国人来中国，多以康为氏。",
+          "highlights": 64
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-24",
+        "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300062449",
+      "type": "ebook",
+      "title": "呼啸山庄（插图珍藏版）",
+      "author": "[英]艾米莉·勃朗特",
+      "cover": "https://cdn.weread.qq.com/weread/cover/95/cpplatform_jvtgmzwn9vyb8rsxajadrn/t6_cpplatform_jvtgmzwn9vyb8rsxajadrn1687661753.jpg",
+      "link": "https://weread.qq.com/web/reader/1ac32fb0813ab7ee4g019746",
+      "category": "文学-外国文学",
+      "finished": false,
+      "lastRead": 0,
+      "progress": null,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "吉卜赛弃儿希斯克利夫偶然被呼啸山庄老主人厄恩肖收养后，与其女凯瑟琳结下了深厚情感。待老厄恩肖去世，其子欣德利对希斯克利夫百般折磨和凌辱，凯瑟琳嫁给了画眉田庄的少爷林顿，希斯克利夫不得不离开山庄。若干年后，他功成名就，回到山庄，对林顿一家及欣德利之子展开报复。",
+        "publisher": "江苏凤凰文艺出版社",
+        "rating": null,
+        "ratingCount": 714,
+        "keywords": [
+          "文学",
+          "外国文学"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "我照样忙我的家务事，深信田庄里只有一个头脑是清醒的，这个头脑就长在我身上。",
+          "highlights": 864
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9704,23 +9704,24 @@
   ],
   "stats": {
     "weekly": {
-      "seconds": 31338,
-      "days": 6,
-      "averageSeconds": 5223,
+      "seconds": 52571,
+      "days": 7,
+      "averageSeconds": 7510,
       "readTimes": {
         "1797782400": 10339,
         "1797868800": 7123,
         "1797955200": 2805,
         "1798041600": 4892,
         "1798128000": 2790,
-        "1798214400": 3389
+        "1798214400": 15264,
+        "1798300800": 9358
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 123475,
-      "days": 26,
-      "averageSeconds": 4749,
+      "seconds": 144708,
+      "days": 27,
+      "averageSeconds": 5359,
       "readTimes": {
         "1796054400": 5648,
         "1796140800": 1684,
@@ -9747,9 +9748,13 @@
         "1797955200": 2805,
         "1798041600": 4892,
         "1798128000": 2790,
-        "1798214400": 3389
+        "1798214400": 15264,
+        "1798300800": 9358
       },
       "categories": [
+        {
+          "name": "文学"
+        },
         {
           "name": "男生小说"
         },
@@ -9760,26 +9765,23 @@
           "name": "个人成长"
         },
         {
-          "name": "悬疑推理"
+          "name": "社会小说"
         },
         {
           "name": "经济理财"
         },
         {
-          "name": "文学"
+          "name": "悬疑推理"
         },
         {
           "name": "历史"
-        },
-        {
-          "name": "社会文化"
         }
       ]
     },
     "annually": {
-      "seconds": 1406280,
-      "days": 301,
-      "averageSeconds": 3906,
+      "seconds": 1427513,
+      "days": 302,
+      "averageSeconds": 3954,
       "readTimes": {
         "1767196800": 183440,
         "1769875200": 120641,
@@ -9792,7 +9794,7 @@
         "1788192000": 115495,
         "1790784000": 130914,
         "1793462400": 201570,
-        "1796054400": 123475
+        "1796054400": 144708
       },
       "categories": [
         {
@@ -9805,10 +9807,10 @@
           "name": "悬疑推理"
         },
         {
-          "name": "年代小说"
+          "name": "文学"
         },
         {
-          "name": "文学"
+          "name": "年代小说"
         },
         {
           "name": "心理"
@@ -9822,8 +9824,8 @@
       ]
     },
     "overall": {
-      "seconds": 3558637,
-      "days": 814,
+      "seconds": 3579870,
+      "days": 815,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9834,7 +9836,7 @@
         "1672502400": 223,
         "1704038400": 1359860,
         "1735660800": 782586,
-        "1767196800": 1406280
+        "1767196800": 1427513
       },
       "categories": [
         {
@@ -9859,7 +9861,7 @@
           "name": "社会小说"
         },
         {
-          "name": "政治军事"
+          "name": "文学"
         }
       ]
     }
