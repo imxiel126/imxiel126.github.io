@@ -99,6 +99,38 @@
   "news": [
     {
       "type": "energy",
+      "title": "气候问题已在电力和交通领域取得胜利，下一阶段需要更多实干家，更少空谈者",
+      "date": "2026-12-27",
+      "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many cl",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/"
+    },
+    {
+      "type": "energy",
+      "title": "小鹏“有翼”提供商务舱级别的Robotaxi服务",
+      "date": "2026-12-27",
+      "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In ...",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/"
+    },
+    {
+      "type": "energy",
+      "title": "欧洲的小型绿色氢能发动机仍在努力，因为俄罗斯（以及伊朗）",
+      "date": "2026-12-27",
+      "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too) appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/"
+    },
+    {
+      "type": "energy",
+      "title": "SpaceX 正在以比任何人都快的速度建设数据中心——它们是在帮助还是在损害气候？",
+      "date": "2026-12-27",
+      "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ...",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/"
+    },
+    {
+      "type": "energy",
       "title": "为您奉上12个月的气候故事，供您细细品味",
       "date": "2026-12-26",
       "summary": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continue",
@@ -107,7 +139,7 @@
     },
     {
       "type": "energy",
-      "title": "不要过早看衰美国风电行业",
+      "title": "不要过早看衰美国风电产业",
       "date": "2026-12-26",
       "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -123,35 +155,11 @@
     },
     {
       "type": "energy",
-      "title": "中日合资汽车公司计划于2027年推出电动轻型汽车",
+      "title": "日中合资汽车公司计划于2027年推出电动轻型汽车",
       "date": "2026-12-26",
       "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 20",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/"
-    },
-    {
-      "type": "energy",
-      "title": "菲律宾监管机构放宽了对家用太阳能系统的要求，但加强了对安装商的监管",
-      "date": "2026-12-26",
-      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to gen",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/"
-    },
-    {
-      "type": "energy",
-      "title": "两个月过去了，特斯拉的Robotaxi是否仍在以每周20%的速度增长？",
-      "date": "2026-12-25",
-      "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I s",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/"
-    },
-    {
-      "type": "energy",
-      "title": "特斯拉在圣诞节前夕向首位客户交付了Cybercab",
-      "date": "2026-12-25",
-      "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited areas where they can operate.",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/"
     },
     {
       "type": "hydrogen",
@@ -163,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "石勒苏益格-荷尔斯泰因州为氢动力特种车辆提供500万欧元资助",
+      "title": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成堆叠质量推广",
+      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成了堆叠质量推广",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术",
+      "title": "将废弃物转化为氢气：弗劳恩霍夫IST和弗劳恩霍夫UMSICHT继续开发膜技术",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -291,14 +299,6 @@
     },
     {
       "type": "energy",
-      "title": "先付费，后钻井：350万口废弃油井的教训",
-      "date": "2026-12-24",
-      "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/"
-    },
-    {
-      "type": "energy",
       "title": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 - 华北电力大学",
       "date": "2026-12-23",
       "summary": "【国家电网报】同向发力，助推能源强国建设——访华北电力大学党委常委、副校长房方 华北电力大学",
@@ -339,18 +339,10 @@
     },
     {
       "type": "energy",
-      "title": "时隔三十年《电力法》启动全面修订，氢能与绿色燃料首次写入 - 世纪新能源网",
-      "date": "2026-12-21",
-      "summary": "时隔三十年《电力法》启动全面修订，氢能与绿色燃料首次写入 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1neVFnalU0eHdoUXJIdnRXMjBXVjNNdmRzNHhNX3U1UlZCbE1MZlh6bnVzQW9yRTB3a1oyQU5zcHdHOGZ0WHUyOHlDMUpDMm9MZUE?oc=5"
-    },
-    {
-      "type": "policy",
       "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
       "date": "2026-12-15",
       "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
-      "source": "国家能源局",
+      "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
     },
     {
@@ -610,5 +602,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-27T05:31:21+00:00"
+  "synced_at": "2026-12-27T13:01:25+00:00"
 }
