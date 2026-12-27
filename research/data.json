@@ -99,6 +99,22 @@
   "news": [
     {
       "type": "energy",
+      "title": "为您奉上12个月的气候故事，供您细细品味",
+      "date": "2026-12-26",
+      "summary": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continue",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/"
+    },
+    {
+      "type": "energy",
+      "title": "不要过早看衰美国风电行业",
+      "date": "2026-12-26",
+      "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/"
+    },
+    {
+      "type": "energy",
       "title": "超级厄尔尼诺现象可能终结美国的“气候静默”",
       "date": "2026-12-26",
       "summary": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations in the Earth’s climate, on the theory that public funds should not be wasted on such “woke” nonsense.",
@@ -107,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "中日合资汽车公司计划于2027年推出电动K-car",
+      "title": "中日合资汽车公司计划于2027年推出电动轻型汽车",
       "date": "2026-12-26",
       "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 20",
       "source": "CleanTechnica",
@@ -123,7 +139,7 @@
     },
     {
       "type": "energy",
-      "title": "两个月后，特斯拉的Robotaxi是否仍以每周20%的速度增长？",
+      "title": "两个月过去了，特斯拉的Robotaxi是否仍在以每周20%的速度增长？",
       "date": "2026-12-25",
       "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I s",
       "source": "CleanTechnica",
@@ -136,14 +152,6 @@
       "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited areas where they can operate.",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/"
-    },
-    {
-      "type": "policy",
-      "title": "国家能源局科技司x中国氢能联盟:《氢能和绿色燃料试点典型案例2026｜投资分析》 - 发现报告",
-      "date": "2026-12-25",
-      "summary": "国家能源局科技司x中国氢能联盟:《氢能和绿色燃料试点典型案例2026｜投资分析》 发现报告",
-      "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zVjg0cDhkNmc4clhnSVh3NGt5VEZobU1rWVJ6cVN6eWt4bFhiMXpLa3hRa21aeWRHY1puMjlYbWxfOWt2MHBhODNxQTVveUh2?oc=5"
     },
     {
       "type": "hydrogen",
@@ -163,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成了堆叠质量推广",
+      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成堆叠质量推广",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征询",
+      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征求意见",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -267,7 +275,7 @@
     },
     {
       "type": "papers",
-      "title": "关于GIT商上的数值平坦层",
+      "title": "关于几何不变性理论商上的数值平坦层",
       "date": "2026-12-24",
       "summary": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
       "source": "arXiv",
@@ -288,22 +296,6 @@
       "summary": "A new report from the Sabine Center at Columbia University underscores crucial gaps in \"orphan well\" regulation across the US. The post Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/"
-    },
-    {
-      "type": "energy",
-      "title": "特斯拉Model 3与拖拉机挂车发生致命碰撞事故，导致过失致死诉讼",
-      "date": "2026-12-24",
-      "summary": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 80 ... [con",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/"
-    },
-    {
-      "type": "energy",
-      "title": "德国的CHP改革是对其氢能计划的警示",
-      "date": "2026-12-24",
-      "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as supporting new CHP when renewables cannot meet",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/"
     },
     {
       "type": "energy",
@@ -434,6 +426,14 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdTdEUWZiS0xiZlhxQnZ1cldkS0cwdUJ4WXRXclRFcDhnUW1ERUFoYmZMY2dIbVBHdG5vWUstSnREQl9YaXJVRnpBZ2pIdmNfTmxJN0JSWTlLN1Q5ODA2ag?oc=5"
     },
     {
+      "type": "policy",
+      "title": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 - 国际新能源网",
+      "date": "2026-10-28",
+      "summary": "国家发改委、能源局正式批准！强调充分挖掘新能源消纳空间 国际新能源网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PZVl2TGxsM1NlVmkzUGRhbVkwVTFFSEkwYm1faGJMRkcwMmhMNjQ0ZzdKX21MdTZCNGJnYVFwalFwVWpXUE95azJydGp2S2JhVzh0TXVNOHJzcXptZkJtek1QY2hvNFZy?oc=5"
+    },
+    {
       "type": "energy",
       "title": "氢能如何从“示范”走向“市场” - 人民日报",
       "date": "2026-10-26",
@@ -515,11 +515,11 @@
     },
     {
       "type": "policy",
-      "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
-      "date": "2026-05-20",
-      "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84Q1pxVjctTFAzRkNPdzJkSGZnc3ZuX2k5bGFLN1NXM3ZxbkFnaDFUdXQ2RHQtMGk0dnh4ZmtFM21oWUx2amZlckhxT0pUT250Qmt1WG9FRXEwVWhHOTBtSkN5TnI1UGI5ZS1Ccnk4VGRKUER0Ykd2MA?oc=5"
+      "title": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 - 中国日报网",
+      "date": "2026-05-08",
+      "summary": "跃升的中国氢能速度——2026中国氢能产业发展与“十五五”战略转型深度综述 中国日报网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90U1BVeU1OcmZqTlpJTmJfUGNWWTdHR2FBc3h2V19CcENEeDZleFRDNHpoQjdJS1JaUGFPNG5MS1lxSXVha3NUVUVHZkNzcnhPRXZCeWJfUUt4cVFlVVpmN3J1SExqUnhLR1FWMUgzV1FLRnhXRlhHUGt3OGE?oc=5"
     },
     {
       "type": "policy",
@@ -531,11 +531,11 @@
     },
     {
       "type": "policy",
-      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-      "date": "2026-02-10",
-      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
+      "title": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 - 中华人民共和国国家发展和改革委员会",
+      "date": "2023-08-17",
+      "summary": "国家发展改革委发布碳达峰碳中和重大宣示三周年重要成果 中华人民共和国国家发展和改革委员会",
       "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTRKY0JUY09mYnpfSmxQLWNpWDZ0OWNFUEpMaVlMLWF6U1h0V20tS1BxX1k5U2s2YkEtaTNTVVVxRmtTVEdXZGtEeERTN1pkQk9Mb0JkdHFoQUtQYmhwOXMzTm51SU1RTkRldXYxNW5ObTJzNGU2R0RPYklVV0VIdg?oc=5"
     }
   ],
   "writing": [
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-26T21:41:12+00:00"
+  "synced_at": "2026-12-27T05:31:21+00:00"
 }
