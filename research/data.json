@@ -99,7 +99,23 @@
   "news": [
     {
       "type": "energy",
-      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+      "title": "Solaris将向格丁尼亚交付20辆纯电动巴士",
+      "date": "2026-12-27",
+      "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year of signing the contracts. GKM also plans to expand its fleet by a further 20 electric buses. The purc",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/"
+    },
+    {
+      "type": "energy",
+      "title": "大国与小国的博弈开始了",
+      "date": "2026-12-27",
+      "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US. The post It’s Game On For Big Power Vs. Little Power appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/"
+    },
+    {
+      "type": "energy",
+      "title": "气候问题已在电力和交通领域取得胜利，下一阶段需要更多行动者，更少空谈者",
       "date": "2026-12-27",
       "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many cl",
       "source": "CleanTechnica",
@@ -107,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
+      "title": "小鹏汽车的“小P”提供商务舱级别的Robotaxi服务",
       "date": "2026-12-27",
       "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In ...",
       "source": "CleanTechnica",
@@ -115,7 +131,7 @@
     },
     {
       "type": "energy",
-      "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+      "title": "欧洲的小型绿色氢能发动机仍在努力，因为俄罗斯（以及伊朗）",
       "date": "2026-12-27",
       "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too) appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -123,7 +139,7 @@
     },
     {
       "type": "energy",
-      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+      "title": "SpaceX 正在以比任何人都快的速度建设数据中心——它们是在帮助还是在损害气候？",
       "date": "2026-12-27",
       "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ...",
       "source": "CleanTechnica",
@@ -131,7 +147,7 @@
     },
     {
       "type": "energy",
-      "title": "12 Months Of Climate Stories For You To Savor",
+      "title": "为您奉上12个月的气候故事，供您细细品味",
       "date": "2026-12-26",
       "summary": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continue",
       "source": "CleanTechnica",
@@ -139,31 +155,15 @@
     },
     {
       "type": "energy",
-      "title": "Don’t Count The US Wind Industry Out Yet",
+      "title": "不要过早看衰美国风电产业",
       "date": "2026-12-26",
       "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Wind Industry Out Yet appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/"
     },
     {
-      "type": "energy",
-      "title": "Super El Niño Could End “Climate Hushing” In The US",
-      "date": "2026-12-26",
-      "summary": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations in the Earth’s climate, on the theory that public funds should not be wasted on such “woke” nonsense.",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/"
-    },
-    {
-      "type": "energy",
-      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 Launch",
-      "date": "2026-12-26",
-      "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 20",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/"
-    },
-    {
       "type": "hydrogen",
-      "title": "Korean Researchers Develop Titanium Nitride Coating that Speeds up Hydrogen Absorption From Impure Gas by Nearly 100-Fold",
+      "title": "韩国研究人员开发出一种氮化钛涂层，可将从不纯气体中吸收氢气的速度提高近100倍",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "5 Million Euro Funding for Hydrogen-Powered Special Vehicles in Schleswig-Holstein",
+      "title": "石勒苏益格-荷尔斯泰因州为氢动力专用车辆提供500万欧元资助",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -179,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Pulsenics Completes Stack Quality Rollout at Europe’s Largest SOEC Manufacturing Facility",
+      "title": "Pulsenics 在欧洲最大的 SOEC 制造厂完成堆叠质量推广",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Hydrogen Train Christened \"Burghausen\"",
+      "title": "氢动力列车命名为“Burghausen”",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -195,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Ruhr University Bochum Develops Autonomous System to Speed Hydrogen Catalyst Discovery",
+      "title": "波鸿鲁尔大学开发自主系统，以加快氢催化剂的发现",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -203,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Stadler’s First Hydrogen Trains for Italy’s Calabria Enter Testing Ahead of Regional Deployment",
+      "title": "Stadler为意大利卡拉布里亚大区打造的首批氢动力列车在区域部署前进入测试阶段",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -211,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Turning Waste Materials Into Hydrogen: Fraunhofer IST and Fraunhofer UMSICHT Continues to Develop Membrane Technologies",
+      "title": "将废弃物转化为氢气：弗劳恩霍夫IST研究所和弗劳恩霍夫UMSICHT研究所继续开发膜技术",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -219,7 +219,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Spain Opens New Consultation on 130MW Jaulón Green Hydrogen Project",
+      "title": "西班牙就130兆瓦Jaulón绿氢项目启动新一轮征求意见",
       "date": "2026-12-24",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -227,7 +227,7 @@
     },
     {
       "type": "papers",
-      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+      "title": "五维无扭曲陈-西蒙斯引力的球面约化：永恒和蒸发的BTZ黑洞",
       "date": "2026-12-24",
       "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches,",
       "source": "arXiv",
@@ -235,7 +235,7 @@
     },
     {
       "type": "papers",
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "title": "MO-GEPA：反思性文本演化中的帕累托感知多目标搜索",
       "date": "2026-12-24",
       "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
       "source": "arXiv",
@@ -243,7 +243,7 @@
     },
     {
       "type": "papers",
-      "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+      "title": "AT 2021aeuk的第三次耀斑：更亮、更长、最后一次？",
       "date": "2026-12-24",
       "summary": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gai",
       "source": "arXiv",
@@ -251,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "Twisted endoscopy and triality",
+      "title": "扭曲内窥镜和三元性",
       "date": "2026-12-24",
       "summary": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes",
       "source": "arXiv",
@@ -259,7 +259,7 @@
     },
     {
       "type": "papers",
-      "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "title": "高压下层流边界层中稀氢火焰的火焰-壁面相互作用",
       "date": "2026-12-24",
       "summary": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300",
       "source": "arXiv",
@@ -267,7 +267,7 @@
     },
     {
       "type": "papers",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "title": "RSI-Galaxy：为总代理商提供演进、扩展和内部化线束",
       "date": "2026-12-24",
       "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
       "source": "arXiv",
@@ -275,7 +275,7 @@
     },
     {
       "type": "papers",
-      "title": "A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra",
+      "title": "用于高效模拟线性与非线性振动电子光谱的统一框架",
       "date": "2026-12-24",
       "summary": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physica",
       "source": "arXiv",
@@ -283,7 +283,7 @@
     },
     {
       "type": "papers",
-      "title": "On Numerically Flat Bundles on GIT Quotients",
+      "title": "关于几何不变性理论商上的数值平坦层",
       "date": "2026-12-24",
       "summary": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
       "source": "arXiv",
@@ -499,6 +499,14 @@
     },
     {
       "type": "policy",
+      "title": "“绿电直连”升级版政策出台 推动绿电就近消纳 - 财新网",
+      "date": "2026-05-21",
+      "summary": "“绿电直连”升级版政策出台 推动绿电就近消纳 财新网",
+      "source": "发改委政策",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMlBNM202bzhnVTNOY1dhUHB5NEtVOUtBYmNLT1Q1cWZ5Y3p6MHF1WFRXXzhUQ1drUVlza1ZZRUw4N2c0Mm5JRHktdEVfNWpqYVo1VEpaYWdBUG40?oc=5"
+    },
+    {
+      "type": "policy",
       "title": "发改委688号文！有序推动多用户绿电直连发展！ - 新浪财经",
       "date": "2026-05-20",
       "summary": "发改委688号文！有序推动多用户绿电直连发展！ 新浪财经",
@@ -520,14 +528,6 @@
       "summary": "国家能源局召开能源领域氢能区域试点工作推进会 国家能源局",
       "source": "国家能源局",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81dzBrY2Ixb1JQTVh2VGFTb2NlVEVYYVZZR1R4dGIxenRiV0dqXzNROURDQ1hpSzl1cEZsSW40RjRmZjdCMzdFQzN2SDAxX1daWkZhY29oT25jbGltaFhVd29GRjFpektRQWhjc0xRN0FGUy1SSU5vbGxIZw?oc=5"
-    },
-    {
-      "type": "policy",
-      "title": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” - 新京报",
-      "date": "2026-02-10",
-      "summary": "全国超50项目获批，绿电直连正从“能源供给”走向“产业磁石” 新京报",
-      "source": "发改委政策",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc25KeDlSQXNkNUJDZDdvNkhwOTF3MjJsWXNDX0YxZi0wYUQxS2oxMjV1U3VaNWtwcHVqNnYzc0N5c0tIWGtnajlPRVBqWUV4eEhLTE91ZXRFbUM3ZzNZY3FB?oc=5"
     }
   ],
   "writing": [
@@ -602,5 +602,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-27T22:07:20+00:00"
+  "synced_at": "2026-12-28T06:03:56+00:00"
 }
