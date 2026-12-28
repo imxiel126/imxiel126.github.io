@@ -47,13 +47,18 @@ if sys.argv[1] == "home":
         if (issue.isoformat() not in stamp or not title or len(core) < 12
                 or "加载中" in core or len(blocks) < 3):
             raise ValueError("每日一课日期不符或正文不完整，拒绝投递")
+        lesson_id = card.get_attribute("data-lesson") or ""
+        library = home + "growth/lessons.html"
+        review = ""
+        if lesson_id.isascii() and lesson_id.replace("-", "").isalnum():
+            review = f'<p><a href="{library}#{lesson_id}">复习本课与自测</a>　<a href="{library}">查找全部课程</a></p>'
         source = safe_link(card.locator(".do-source a, a[href^='https://']").first)
         parts.append(f"""<main style="max-width:620px;margin:auto;padding:20px;color:#183347;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere">
 <p style="color:#11645e;border-bottom:2px solid #17766b;padding-bottom:10px">求索　/　每日一课　·　{issue}</p>
 <h2>{esc(title)}</h2>
 <p style="padding:12px 16px;border-left:4px solid #17766b;background:#edf7f5;color:#143e3c"><strong>{esc(core)}</strong></p>
 {''.join(blocks)}
-<p>参考资料　{source}</p>""")
+<p>参考资料　{source}</p>{review}""")
         news = []
         for row in page.locator("main #brief-news p").all()[:3]:
             meta = row.locator("small").inner_text().strip()
