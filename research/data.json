@@ -98,6 +98,70 @@
   },
   "news": [
     {
+      "type": "energy",
+      "title": "拥堵的超大城市如何让中国成为世界电动汽车超级大国",
+      "date": "2026-12-29",
+      "summary": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with Dr. Si-Chung Chang, then CEO of what was going to be Chery Motors Philippines, Inc. We were headed to ... [continued] The post How Choking",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/how-choking-megacities-made-china-the-worlds-ev-superpower/"
+    },
+    {
+      "type": "energy",
+      "title": "埃隆·马斯克在2011年对比亚迪的爆笑言论",
+      "date": "2026-12-29",
+      "summary": "Back when we started covering electric vehicles here on CleanTechnica in the early 2010s, BYD had one electric vehicle, the e6. Admittedly, it was not a fun car to drive and was not very technologically advanced. It was not a leader in the field, and was actually a joke of ... [continued] The post E",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011/"
+    },
+    {
+      "type": "energy",
+      "title": "丰田的技术开发：电池和动力总成",
+      "date": "2026-12-29",
+      "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fue",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/"
+    },
+    {
+      "type": "energy",
+      "title": "2027 款日产聆风问答 — 35,190 美元",
+      "date": "2026-12-29",
+      "summary": "NASHVILLE, Tennessee — The Nissan LEAF returns for model year 2027 with faster Level 2 charging and a streamlined gradewalk. For 2027, the LEAF lineup begins with the well-equipped SV+ grade, with Manufacturer’s Suggested Retail Prices (MSRP) starting at $35,1901. Manufacturer’s Suggeste",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/qa-on-2027-nissan-leaf-35190/"
+    },
+    {
+      "type": "energy",
+      "title": "比亚迪希望进入美国市场",
+      "date": "2026-12-29",
+      "summary": "60 Minutes did an episode on BYD the other day, and as I was looking at the short video preview the other day, I thought, “But why is 60 Minutes doing an episode on BYD, a company that can’t sell its electric cars in the USA?” That was what I ... [continued] The post BYD Wants To E",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/byd-wants-to-enter-the-usa/"
+    },
+    {
+      "type": "energy",
+      "title": "电动汽车已经节省了开支，而总拥有成本 (TCO) 只是一个开始",
+      "date": "2026-12-29",
+      "summary": "EVs already beat conventional cars on a Total Cost of Ownership basis. The question now is how fast, and how soon, they can reach parity on up-front costs, too. The post EVs Already Save Money And TCO Is Just For Starters appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/affordable-evs-tco-lexus-porsche-bmw-mini-mercedes-benz-gmc-chevrolet/"
+    },
+    {
+      "type": "energy",
+      "title": "“通过屋顶光伏发电为15分钟电动微出行城市赋能”",
+      "date": "2026-12-29",
+      "summary": "The 15-minute city framework promotes local accessibility but struggles when residents travel further for a better choice of amenities. We propose a 15-minute electric micromobility city model powered by rooftop photovoltaics. Evaluating 52 global cities, we find the spatial range of this model is 1",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/empowering-a-15-minute-electric-micromobility-city-with-rooftop-photovoltaics/"
+    },
+    {
+      "type": "energy",
+      "title": "Envision Energy与DHL合作，以加强土耳其风电运维供应链能力",
+      "date": "2026-12-29",
+      "summary": "ISTANBUL, Turkiye — Envision Energy, a global leader in green technology, has announced a strategic partnership with DHL to strengthen its local operations and maintenance (O&M) supply chain for wind farms in Türkiye. The cooperation will explore integrated warehousing, transportation, and logis",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/"
+    },
+    {
       "type": "hydrogen",
       "title": "中国氢能与燃料电池新闻 | 周报，2023年12月20–26日",
       "date": "2026-12-28",
@@ -115,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Northern、SEFE、GASCADE和Copenhagen Energy Islands成立博恩霍尔姆氢能联盟，探索从博恩霍尔姆到德国的氢能价值链",
+      "title": "Northern、SEFE、GASCADE和哥本哈根能源岛成立博恩霍尔姆氢能联盟，探索从博恩霍尔姆到德国的氢能价值链",
       "date": "2026-12-28",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "清洁氢能合作伙伴关系奖表彰创新、外联和领导力",
+      "title": "清洁氢能合作伙伴关系奖表彰创新、推广和领导力",
       "date": "2026-12-28",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "希腊DESFA计划于2028年开通一条耗资3.21亿欧元的氢气兼容天然气管道",
+      "title": "希腊DESFA计划于2028年建成一条耗资3.21亿欧元的氢气兼容天然气管道",
       "date": "2026-12-28",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -162,156 +226,76 @@
       "url": "https://fuelcellsworks.com/2026/12/28/fuel-cells/aurelia-to-trial-onboard-hydrogen-production-from-ammonia-and-methanol"
     },
     {
+      "type": "papers",
+      "title": "Evo4D：用于视频生成的可见与不可见 4D 世界的自主进化",
+      "date": "2026-12-28",
+      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45392v1"
+    },
+    {
+      "type": "papers",
+      "title": "Reelvolve：递归式自我进化代码-视频代理",
+      "date": "2026-12-28",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45391v1"
+    },
+    {
+      "type": "papers",
+      "title": "具有位置相关质量的线性谐振子的一种新的精确可解模型以及拉盖尔多项式与埃尔米特多项式之间的极限关系",
+      "date": "2026-12-28",
+      "summary": "We constructed a new exactly solvable model of the non-relativistic quantum linear harmonic oscillator with a position-dependent mass $M(x) = m_{0}\\exp( - αx)$. For this model, we solved the Schrödinger equation in the absence and presence of a deformed external homogeneous field. It is shown that,",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45378v1"
+    },
+    {
+      "type": "papers",
+      "title": "三面旗帜的份量",
+      "date": "2026-12-28",
+      "summary": "We prove that Schubert, the problem of computing type A Schubert structure constants, belongs to $\\#\\mathrm{P}$. Together with our earlier reduction from $\\#\\mathrm{SAT}$ to Schubert, this establishes $\\#\\mathrm{P}$-completeness under polynomial-time metric reductions. Our proof rests on a new count",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45309v1"
+    },
+    {
+      "type": "papers",
+      "title": "无人机群辅助异构物联网网络中的稳健隐蔽通信",
+      "date": "2026-12-28",
+      "summary": "Heterogeneous Internet of Things (IoT) networks assisted by unmanned aerial vehicles (UAVs) operate across diverse protocols (e.g., WiFi, LoRa, and Zigbee) to collect and offload data from distributed sensors. Ensuring timely and covert communication and coordination in such environments is challeng",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45292v1"
+    },
+    {
+      "type": "papers",
+      "title": "通过非均匀态制备和时间演化实现多重猝灭",
+      "date": "2026-12-28",
+      "summary": "We study the time evolution from a spatially inhomogeneous initial system described by a two-dimensional holographic conformal field theory (CFT), which admits a gravitational description. In a specific parameter regime, the initial system approximately consists of mutually unentangled subregions, a",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45285v1"
+    },
+    {
+      "type": "papers",
+      "title": "在量子泰希米勒理论中填充穿孔",
+      "date": "2026-12-28",
+      "summary": "We quantize the operation of filling a puncture on a marked surface with non-empty boundary, in the setting of Fock and Goncharov's framed $\\mathrm{PGL}_2$-local systems. Classically, this is a coisotropic reduction: one imposes trivial monodromy around the puncture and forgets the framing there. We",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45274v1"
+    },
+    {
+      "type": "papers",
+      "title": "通过相空间中的变分承诺子学习揭示惯性效应",
+      "date": "2026-12-28",
+      "summary": "When inertia matters, the committor depends on velocities as well as on configurations. We show that time-symmetric variational objectives suppress the part of the committor that changes sign under velocity reversal, although this part alone carries the reactive flux. We introduce a phase-space comm",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45273v1"
+    },
+    {
       "type": "energy",
       "title": "中国能建携手中国石化，深化绿色氢基能源等方向合作！ - 世纪新能源网",
       "date": "2026-12-28",
       "summary": "中国能建携手中国石化，深化绿色氢基能源等方向合作！ 世纪新能源网",
       "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ieGNxQVF2SFlzMnZzNUpmMVBsdEZVU2xUNFo5dW43bEFMbjBxUzlCdUVMRjl5ak5mMGhmbEliOVNtajc1X2pMN2JmV0RXNXRmZGpYdg?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "浙江：加快航运领域绿色甲醇推广应用，探索氢氨醇一体化 - 世纪新能源网",
-      "date": "2026-12-28",
-      "summary": "浙江：加快航运领域绿色甲醇推广应用，探索氢氨醇一体化 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsamdQWkpERkYzOVFhcUp6ZXpQaXFCMTN1d25pcGZNak9oM0lkS3c4N0JBT3AtcGlQZUctSHpoR2dmeW9UV0VZZzUyMVFGYTk5U2N4Qw?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "太阳能行业内部人士对我们闻所未闻的BAAJA的解读",
-      "date": "2026-12-28",
-      "summary": "Stakeholders in the rooftop solar field are among those anticipating a good outcome from the new BAAJA federal permitting reform law. The post BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/"
-    },
-    {
-      "type": "energy",
-      "title": "特斯拉的竞争对手Lucid Motors永怀希望",
-      "date": "2026-12-28",
-      "summary": "Lucid Motors is banking on its new Atlas family of 800V+ electric drive units to help drive down the cost of its forthcoming Cosmos and Earth EVs. The post Hope Springs Eternal For Tesla Rival Lucid Motors appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/"
-    },
-    {
-      "type": "energy",
-      "title": "新英格兰19天的严寒考验了电网的灵活性",
-      "date": "2026-12-28",
-      "summary": "New England’s 19-day cold spell shows why grid reliability depends on energy inventories, replenishment and dependable reserves alongside fast flexibility. The post New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/"
-    },
-    {
-      "type": "energy",
-      "title": "向电动交通的转变正在为世界各地开辟新的职业道路",
-      "date": "2026-12-28",
-      "summary": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon future isn’t just an ideal: It’s a necessity. Companies and industries must reduce emissions to ensure p",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/"
-    },
-    {
-      "type": "energy",
-      "title": "购买（和不购买）Rivian 股票的更多理由",
-      "date": "2026-12-28",
-      "summary": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian’s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is ... [conti",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/"
-    },
-    {
-      "type": "energy",
-      "title": "Solaris将向格丁尼亚交付20辆电动巴士",
-      "date": "2026-12-27",
-      "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year of signing the contracts. GKM also plans to expand its fleet by a further 20 electric buses. The purc",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/"
-    },
-    {
-      "type": "energy",
-      "title": "大国与小国的博弈开始了",
-      "date": "2026-12-27",
-      "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US. The post It’s Game On For Big Power Vs. Little Power appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/"
-    },
-    {
-      "type": "energy",
-      "title": "气候问题已在电力和交通领域取得胜利，下一阶段需要更多实干家，更少空谈者",
-      "date": "2026-12-27",
-      "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many cl",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/"
-    },
-    {
-      "type": "papers",
-      "title": "五维无扭曲陈-西蒙斯引力的球面约化：永恒和蒸发的BTZ黑洞",
-      "date": "2026-12-24",
-      "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches,",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41452v1"
-    },
-    {
-      "type": "papers",
-      "title": "MO-GEPA：反思性文本演化中的帕累托感知多目标搜索",
-      "date": "2026-12-24",
-      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41428v1"
-    },
-    {
-      "type": "papers",
-      "title": "AT 2021aeuk的第三次耀斑：更亮、更长、最后一次？",
-      "date": "2026-12-24",
-      "summary": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gai",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41385v1"
-    },
-    {
-      "type": "papers",
-      "title": "扭曲内窥镜和三元性",
-      "date": "2026-12-24",
-      "summary": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41383v1"
-    },
-    {
-      "type": "papers",
-      "title": "高压下层流边界层中稀氢火焰的火焰-壁面相互作用",
-      "date": "2026-12-24",
-      "summary": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41369v1"
-    },
-    {
-      "type": "papers",
-      "title": "RSI-Galaxy：为总代理商提供演进、扩展和内部化线束",
-      "date": "2026-12-24",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41368v1"
-    },
-    {
-      "type": "papers",
-      "title": "用于高效模拟线性与非线性振动电子光谱的统一框架",
-      "date": "2026-12-24",
-      "summary": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physica",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41360v1"
-    },
-    {
-      "type": "papers",
-      "title": "关于GIT商上的数值平坦层",
-      "date": "2026-12-24",
-      "summary": "Let $k$ be an algebraically closed field. Let $G$ be a connected reductive affine algebraic group over $k$ acting on a connected smooth projective $k$--variety $X$, and let $X/\\!\\!/{G}$ be the GIT quotient of $X$ with respect to a $G$--linearized ample line bundle whose semistable locus is non-empty",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.41353v1"
-    },
-    {
-      "type": "energy",
-      "title": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 - 国际新能源网",
-      "date": "2026-12-24",
-      "summary": "四川南充市：到2030年，电力储能装机规模达到30万千瓦 国际新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sN2Q1eUNpZmFEUTZBZ2Y2ZUstVU9VVlU3bVFjTHpzSDBXb1h4aUxTRXZfNllOTkx1b080eU00QUN0RHhUNXFnRWhRTFV0TERYc25WTWdSRmJqeTQzazBURVdYODlGTWsy?oc=5"
     },
     {
       "type": "energy",
@@ -328,6 +312,14 @@
       "summary": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02193-5"
+    },
+    {
+      "type": "policy",
+      "title": "氢能周报 |11个项目动态6项氢能有关政策发布；国家能源局发布能源创新平台相关内容…… - 碳索氢能网",
+      "date": "2026-12-22",
+      "summary": "氢能周报 |11个项目动态6项氢能有关政策发布；国家能源局发布能源创新平台相关内容…… 碳索氢能网",
+      "source": "国家能源局",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wc1JVdUlnRk5malJIRFpuX1dzMlZyQ1Q4cHFNZkw2d05wSnlxM2NsaElodGliVmI0bWVmdjBHYzlWNHFQTWMtLWEwbWdKbUc4WVdjR1hxbnJ1UGRGYjRFdw?oc=5"
     },
     {
       "type": "policy",
@@ -354,11 +346,11 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
     },
     {
-      "type": "policy",
+      "type": "energy",
       "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
       "date": "2026-12-15",
       "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
-      "source": "国家能源局",
+      "source": "Google新闻·能源",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
     },
     {
@@ -456,6 +448,14 @@
       "summary": "绿电一步直达工厂车间零碳园区、算力设施用电将更便宜- 湖北日报新闻客户端 湖北日报传媒集团",
       "source": "发改委政策",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TbXBCNUxHbHlNTmxXR2UwRFBPZ0FpMzFGYmYyb0JJYk1pSnlKbDNCam5UOV9OYXllTGRzdXdGem1rWFJ3SmZIekh6ZmZzUUtKX2x4Zy05ZHdPYTBjSXc?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 - ideacarbon.org",
+      "date": "2026-08-21",
+      "summary": "深化氢电协同融合 助力新型能源体系建设——《中国氢能发展报告（2026）》解读 ideacarbon.org",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPOWtVS1NIbUdyY0JvcEJIcU1NTTIxclp4enVIQ0M3aGJOdThYWDJhZUxyV2lEQUlJT0l6cUFFeF8zbWJnamNRNUt4N2VrNnM?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-29T01:46:24+00:00"
+  "synced_at": "2026-12-29T14:54:26+00:00"
 }
