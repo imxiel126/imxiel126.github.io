@@ -98,8 +98,64 @@
   },
   "news": [
     {
+      "type": "energy",
+      "title": "科林电气与常山北明签署战略合作协议 共同打造“新能源电力＋算力”融合应用场景 - 世纪新能源网",
+      "date": "2026-12-30",
+      "summary": "科林电气与常山北明签署战略合作协议 共同打造“新能源电力＋算力”融合应用场景 世纪新能源网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HaEJrTXRNQndhOHNZSjZNNGpPa2JJRjUyYTRhM3NoN2wtb1M3TVBuWXRjMWVROGc3anV3Zklfemo0ZjlqWjNKSW5fZlI5Mkd4QjNTWQ?oc=5"
+    },
+    {
+      "type": "energy",
+      "title": "Op-Ed: Impressed by What BYD EVs Can Do? Well, I Told You So",
+      "date": "2026-12-30",
+      "summary": "We already saw last year what shocked CBS 60 Minutes in Zhengzhou just now When CBS News aired its 60 Minutes segment on Sunday, December 27 millions of American viewers watched correspondent Bill Whitaker walk through BYD’s operations in Zhengzhou and sit down with Executive Vice President St",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/30/op-ed-impressed-by-what-byd-evs-can-do-well-i-told-you-so/"
+    },
+    {
+      "type": "energy",
+      "title": "What Drove 2026’s Extraordinary Heat & Storms? El Niño Is Only Part of the Answer",
+      "date": "2026-12-30",
+      "summary": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in the preindustrial era.",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/what-drove-2026s-extraordinary-heat-storms-el-nino-is-only-part-of-the-answer/"
+    },
+    {
+      "type": "energy",
+      "title": "10 Years as a One-Car Family: Saving Thousands in Atlanta with E-bikes, Public Transit, & EVs",
+      "date": "2026-12-30",
+      "summary": "NRDC research finds that a family of four saved almost $30,000 on insurance, gas, and car payments, swapping a few short car trips per week—and making life better along the way. By Ali Lehman, Mobility Choices Research Associate, Climate & Energy, NRDC; Sarah Dougherty, Senior Advisor & Econ",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/10-years-as-a-one-car-family-saving-thousands-in-atlanta-with-e-bikes-public-transit-evs/"
+    },
+    {
+      "type": "energy",
+      "title": "California Industrial Decarbonization: 3 Policy Priorities for 2027",
+      "date": "2026-12-30",
+      "summary": "California can cut manufacturing emissions with industrial electricity rates, a clean building materials program, and cleaner cement. By Lauren Kubiak, Senior Scientist, California, Climate & Energy, NRDC California is one of the top manufacturing states in the country, with a robust cement sect",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/california-industrial-decarbonization-3-policy-priorities-for-2027/"
+    },
+    {
+      "type": "energy",
+      "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
+      "date": "2026-12-30",
+      "summary": "XPENG’s chip business arm, XENITH, partners with SENIOR AUTO and JOYNEXT to jointly develop high-performance domain controllers and L4 Physical AI solutions for heavy-duty transportation and industrial applications. Expanding Turing AI chip commercialization beyond passenger vehicles, followin",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/"
+    },
+    {
+      "type": "energy",
+      "title": "ID. EVERY1 Becomes ID. Up",
+      "date": "2026-12-30",
+      "summary": "Small name with a great success story — Volkswagen is continuing its naming strategy and bringing back the up! as the all-electric ID. Up Entry-level mobility — the ID. Up carries the idea of the small, clever Volkswagen with everyday suitability into the electric future Successful history — the up!",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up/"
+    },
+    {
       "type": "hydrogen",
-      "title": "Holthausen 产能翻番至 3.5 兆瓦——小规模、真氢能、真实客户",
+      "title": "Holthausen Doubles to 3.5 MW — Small Numbers, Real Hydrogen, Actual Customers",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -107,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "据报道，德国7500万欧元的HydroNet氢能项目面临不确定性，其资金将于2026年底到期",
+      "title": "Germany’s €75M HydroNet Hydrogen Project Faces Uncertainty as Funding Reportedly Expires at End of 2026",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -115,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "中国从全球最大的工厂向欧洲运送首批基于绿氢的甲醇",
+      "title": "China Ships First Green Hydrogen-Based Methanol to Europe From World’s Largest Plant",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -123,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "萨尔茨吉特接收100兆瓦绿色氢气厂的最后一组电解槽堆",
+      "title": "Salzgitter Receives Final Electrolyser Stack for 100 MW Green Hydrogen Plant",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -131,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "First Atlas Reports与Maritime Drilling Ltd签署新斯科舍省氢能项目合同",
+      "title": "First Atlas Reports Signs Contract with Maritime Drilling Ltd Nova Scotia Hydrogen Project",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "韩国考虑将氢能政策从乘用车转向巴士和卡车",
+      "title": "South Korea Considers Shifting Hydrogen Policy From Passenger Cars to Buses and Trucks",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +203,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "CAeS和赛峰集团完成BETA项目",
+      "title": "CAeS and SAFRAN Complete Project BETA",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +211,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "智利安托法加斯塔推出一款免费工具，可精确绘制生产绿色氢能的地点及成本",
+      "title": "Chile’s Antofagasta Launches a Free Tool That Maps Exactly Where — and at What Cost — to Make Green Hydrogen",
       "date": "2026-12-29",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -163,79 +219,71 @@
     },
     {
       "type": "papers",
-      "title": "循环是否真的能缩短推理大语言模型中的“思维链”长度？",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
       "date": "2026-12-29",
-      "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether p",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45939v1"
+      "url": "https://arxiv.org/abs/2612.47187v1"
     },
     {
       "type": "papers",
-      "title": "梯度流数据驱动建模的变分原理：从非配对粒子快照中学习自由能",
+      "title": "Predictive Information Beyond Output Statistics",
       "date": "2026-12-29",
-      "summary": "We develop a variational approach for data-driven modeling of gradient flows that learns unknown free energies from observations under a prescribed dissipation structure, with applications to learning continuum models from unpaired particle snapshots of microscopic dynamics. Our approach can be view",
+      "summary": "In many physical systems, we can reduce our uncertainty about future observations by observing past outputs. This reduction is measured by the mutual information between past and future observations, known as predictive information. How much additional predictive information would we gain by recordi",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45928v1"
+      "url": "https://arxiv.org/abs/2612.47184v1"
     },
     {
       "type": "papers",
-      "title": "基于相干德布罗意波的暗光频标尺",
+      "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
       "date": "2026-12-29",
-      "summary": "Coherence de Broglie waves (CBWs) enable phase superresolution through cascaded interferometric transformations without requiring multiphoton entanglement. Although this mechanism has been demonstrated experimentally, extending interferometer cascades to higher orders requires increasingly complex o",
+      "summary": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45927v1"
+      "url": "https://arxiv.org/abs/2612.47183v1"
     },
     {
       "type": "papers",
-      "title": "全息猝灭中的多体纠缠：形成、饱和和历史依赖性",
+      "title": "Full support conjecture for certain Beauville-Mukai systems",
       "date": "2026-12-29",
-      "summary": "We study the dynamics of multipartite entanglement following global quenches in a holographic CFT on a spatial circle, described by one-sided AdS$_3$-Vaidya collapse. For an instantaneous quench, both genuine multi-entropy (GM) and the Markov gap initially grow as $t^4$, in contrast to the $t^2$ gro",
+      "summary": "Let $(S,H)$ be a polarized K3 surface. We determine the summands of the Decomposition Theorem for the Beauville-Mukai system with Mukai vector $(0,2H,χ)$. If $χ$ is even, the summands have full support. A key ingredient to attain the result is the study of the compactified Jacobians of double curves",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45886v1"
+      "url": "https://arxiv.org/abs/2612.47161v1"
     },
     {
       "type": "papers",
-      "title": "串联服务器截止时间调度的最优阈值策略",
+      "title": "Optimal widths of simultaneous confidence intervals for high-dimensional means",
       "date": "2026-12-29",
-      "summary": "We study deadline scheduling on a tandem processing system with tandem servers and multiple exit points (e.g., departing locations), where each job can be processed by a subset of servers sequentially before departure at individual exits. Our focus is on the expected system cost minimization based o",
+      "summary": "Strong correlations can substantially reduce the width of simultaneous confidence intervals for $d$ means. We ask how much of this reduction can be achieved from $n$ independent observations when the covariance matrix is unknown and the observations need not be Gaussian. Each population has its own",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45859v1"
+      "url": "https://arxiv.org/abs/2612.47154v1"
     },
     {
       "type": "papers",
-      "title": "热激活约瑟夫森结概率比特及其计算应用",
+      "title": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
       "date": "2026-12-29",
-      "summary": "Probabilistic computing uses programmable probabilistic bits (p-bits) to enable probabilistic sampling and stochastic state evolution. It offers a new computational paradigm for combinatorial optimization, scientific computing and neural networks. However, existing p-bit devices still face several c",
+      "summary": "Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Low and Somma [arXiv:2508.19238] posed whether a linear com",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45834v1"
+      "url": "https://arxiv.org/abs/2612.47144v1"
     },
     {
       "type": "papers",
-      "title": "量子相位估算振铃误差的病态示例",
+      "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",
       "date": "2026-12-29",
-      "summary": "We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which bec",
+      "summary": "In this work, we combine symmetry projection with quantum phase estimation (QPE) and its iterative version (IQPE) to estimate the ground-state energies of many-body systems. The projection algorithm was originally formulated for spin systems. Here, we extend it to fermionic systems, where both spin",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45821v1"
+      "url": "https://arxiv.org/abs/2612.47138v1"
     },
     {
       "type": "papers",
-      "title": "Arch2Sim：一种从设计描述生成和演化微体系结构模型的架构到仿真器代理",
+      "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
       "date": "2026-12-29",
-      "summary": "Microarchitectural models of cycle-level simulators are usually written by hand, a bottleneck of pre-silicon performance evaluation. Large language models (LLMs) have been used to build accelerator simulators, mostly standalone programs with regular structure. Processor microarchitectural models mus",
+      "summary": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxie",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.45817v1"
+      "url": "https://arxiv.org/abs/2612.47134v1"
     },
     {
       "type": "energy",
-      "title": "吉林省氢能院：推动固态储氢产业化加速发展 - 世纪新能源网",
-      "date": "2026-12-29",
-      "summary": "吉林省氢能院：推动固态储氢产业化加速发展 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rcElfMEJYUF9iVGlxS2h0QTk5U2Z3LUdqWE5xdlkxUl9JazRXQ050cVhRZVlRY0ZOZUczNnJrcXk1bGEwOEdfLXhkVDBpQWM5Tmt3SA?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "Stella Li刚刚对华盛顿政府关于在美国造车的虚张声势作出了回应",
+      "title": "Stella Li Just Called Washington’s Bluff on Building Cars in America",
       "date": "2026-12-29",
       "summary": "Two weeks ago, the House of Representatives passed a bill to lock Chinese vehicles and connected software out of the United States until 2042. Lawmakers argued that Beijing posed a national security threat to American highways. On December 16, the Senate unanimously passed an amended version of the",
       "source": "CleanTechnica",
@@ -243,7 +291,7 @@
     },
     {
       "type": "energy",
-      "title": "福特为新款Fathom电动皮卡车作出的总结陈词是……小狗？！",
+      "title": "Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!?",
       "date": "2026-12-29",
       "summary": "Ford is pitching the new Fathom electric truck as a \"lifestyle truck\" in a nod to the American penchant for using pickup trucks as display. The post Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!? appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -251,51 +299,11 @@
     },
     {
       "type": "energy",
-      "title": "加拿大工厂预制房屋背后的订单簿",
-      "date": "2026-12-29",
-      "summary": "Canada can manufacture apartment buildings. Hälsa, Assembly and a proposed Ontario portfolio show why housing factories need binding orders and reliable payments. The post The Order Book Behind Canada’s Factory-Built Housing appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/29/order-book-canada-factory-built-housing/"
-    },
-    {
-      "type": "energy",
-      "title": "全球最疯狂的电动汽车回来了（CleanTechnica独家专访，第2部分）",
-      "date": "2026-12-29",
-      "summary": "The craziest-looking EV in the world is a one-of-a-kind all-electric float making its debut at the Rose Parade in Pasadena, California on New Year's Day. The post The World’s Craziest EV Is Back (Exclusive CleanTechnica Interview, Part 2) appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/"
-    },
-    {
-      "type": "energy",
-      "title": "拥堵不堪的超大城市如何让中国成为世界电动汽车超级大国",
-      "date": "2026-12-29",
-      "summary": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with Dr. Si-Chung Chang, then CEO of what was going to be Chery Motors Philippines, Inc. We were headed to ... [continued] The post How Choking",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/29/how-choking-megacities-made-china-the-worlds-ev-superpower/"
-    },
-    {
-      "type": "energy",
-      "title": "埃隆·马斯克在2011年对比亚迪的搞笑言论",
-      "date": "2026-12-29",
-      "summary": "Back when we started covering electric vehicles here on CleanTechnica in the early 2010s, BYD had one electric vehicle, the e6. Admittedly, it was not a fun car to drive and was not very technologically advanced. It was not a leader in the field, and was actually a joke of ... [continued] The post E",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011/"
-    },
-    {
-      "type": "energy",
-      "title": "丰田的技术开发：电池和动力总成",
-      "date": "2026-12-29",
-      "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fue",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/"
-    },
-    {
-      "type": "energy",
-      "title": "2027 款日产聆风问答 — 35,190 美元",
-      "date": "2026-12-29",
-      "summary": "NASHVILLE, Tennessee — The Nissan LEAF returns for model year 2027 with faster Level 2 charging and a streamlined gradewalk. For 2027, the LEAF lineup begins with the well-equipped SV+ grade, with Manufacturer’s Suggested Retail Prices (MSRP) starting at $35,1901. Manufacturer’s Suggeste",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/28/qa-on-2027-nissan-leaf-35190/"
+      "title": "青海省能源发展“十五五”规划：推动风光制氢氨醇产业发展，适时布局就近消纳利用的绿电制氢项目 - 国际氢能网",
+      "date": "2026-12-28",
+      "summary": "青海省能源发展“十五五”规划：推动风光制氢氨醇产业发展，适时布局就近消纳利用的绿电制氢项目 国际氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HXzl0dFlma2pWc0VuTTBHUFcxdHFiLWRNYjFSV3gyQjNvWEZ4QjlUUHVqVHluNlpwSFRBYldtYTMtaTFIeHk1X3U1UmJmN2RENXZrc3d3?oc=5"
     },
     {
       "type": "energy",
@@ -307,7 +315,7 @@
     },
     {
       "type": "energy",
-      "title": "出版商勘误：消费者能源资源控制的韧性影响",
+      "title": "Publisher Correction: Resilience implications of consumer energy resources control",
       "date": "2026-12-22",
       "summary": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
       "source": "Nature Energy",
@@ -319,7 +327,7 @@
       "date": "2026-12-22",
       "summary": "氢能周报 |11个项目动态6项氢能有关政策发布；国家能源局发布能源创新平台相关内容…… 碳索氢能网",
       "source": "国家能源局",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOSzRJQm4wbFFkdEdiTDRuX0M0Z2VkRkZqNnpKLURJdjFsRVRyaDVBZU1JN3JRMzNHY2hycTBJQVpLdW5oemJlWXpkUUh6V2c2Q09Tb2k1cDQ0VWFsVmVJ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wc1JVdUlnRk5malJIRFpuX1dzMlZyQ1Q4cHFNZkw2d05wSnlxM2NsaElodGliVmI0bWVmdjBHYzlWNHFQTWMtLWEwbWdKbUc4WVdjR1hxbnJ1UGRGYjRFdw?oc=5"
     },
     {
       "type": "policy",
@@ -331,7 +339,7 @@
     },
     {
       "type": "energy",
-      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气加工的钙钛矿-有机串联组件",
+      "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
       "source": "Nature Energy",
@@ -339,23 +347,7 @@
     },
     {
       "type": "energy",
-      "title": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum - World Economic Forum",
-      "date": "2026-12-21",
-      "summary": "什么是绿氢，我们为何需要它？专家详解其益处| World Economic Forum World Economic Forum",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0J0T1hqWWFTTGZaTGxZVlU4elFUOUtXOHA5OFBZdFY0UlZuY2ttRkFlX1hfV2Q1YzVqckM3eDBNaXVvLTNfN3NKemkxYi1QYmIwa2hVY2dfQ09VcmU1VTRmckZ4alBhVkFwZ2JrMlpsZzI5QXYzRG5uSkxhbVBScF9NVzl4RzRMb2VQSzRnLTctcFljZ2VKN1NhUng?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ - 碳索氢能网",
-      "date": "2026-12-15",
-      "summary": "国家能源局：新型储能项目管理规范，氢氨醇储能被纳入适用范围！ 碳索氢能网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNjQ3RWI5dUFiYmh2TUxQVlZET1pzQWk3S3ZSbnRVeFVrSE1GZUVpU2ZaZnVTZkgyUlRoc0pPQWpUTVlmTld6NHNxcUtEbF9JRXJvYVhDQkZnZ2IwcDdB?oc=5"
-    },
-    {
-      "type": "energy",
-      "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
+      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by ine",
       "source": "Nature Energy",
@@ -363,7 +355,7 @@
     },
     {
       "type": "energy",
-      "title": "消费者能源资源控制对韧性的影响",
+      "title": "Resilience implications of consumer energy resources control",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
@@ -387,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "稳定间隙银实现了可扩展的碲化铋发电",
+      "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
       "date": "2026-12-08",
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
@@ -395,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -403,7 +395,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极子",
+      "title": "Orienting molecular dipoles at soft interfaces",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -411,11 +403,19 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能",
+      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
       "url": "https://www.nature.com/articles/s41560-026-02165-9"
+    },
+    {
+      "type": "energy",
+      "title": "绿色氢能革命已经开始， 无法阻挡 - World Economic Forum",
+      "date": "2026-11-23",
+      "summary": "绿色氢能革命已经开始， 无法阻挡 World Economic Forum",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25KUU8ydzNMSlh3RzkxRU1jcWsxMFJiWW5kWG1aOXhHeEotakVndWpLY0MwY00zR1hreWN0SzVVaThnUkxlZXl6c08zQVg1SWZyTHV4eVdrOTYxUWptcF9hZ0s2Z1BibHd4Q3VxaXpRQ3VMOXV5SEktUXZEZWZkbXlqdU0wckd4WHdTX0t3S0tLQWl6SUU5QVRONUwzd3VuQ0w4cHNSbWlfcmdkX1p2bw?oc=5"
     },
     {
       "type": "policy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-30T06:02:57+00:00"
+  "synced_at": "2026-12-30T23:31:11+00:00"
 }
