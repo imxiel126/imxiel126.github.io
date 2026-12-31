@@ -99,7 +99,23 @@
   "news": [
     {
       "type": "energy",
-      "title": "美国国家公路交通安全管理局（NHTSA）为特斯拉送上一份惊喜的节日礼物",
+      "title": "Media Predicts Massive Charging Chaos Over Holidays",
+      "date": "2026-12-31",
+      "summary": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. This is what EV owners attempting to charge were expected to face! The reality proved to be: busy but coping; short queues if any at",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/"
+    },
+    {
+      "type": "energy",
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "date": "2026-12-31",
+      "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India’s largest pure-play renewable power producer, reached 20.76 GW of ... [con",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/"
+    },
+    {
+      "type": "energy",
+      "title": "NHTSA Delivers A Surprise Holiday Gift To Tesla",
       "date": "2026-12-31",
       "summary": "The NHTSA has just expanded its investigation into Tesla door handle malfunctions to cover all models and all years. The post NHTSA Delivers A Surprise Holiday Gift To Tesla appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -107,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "PowerStead 前往弗吉尼亚州，协助实施 1 月 1 日生效的插电式太阳能法律，以帮助降低电费",
+      "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
       "date": "2026-12-31",
       "summary": "The veteran-owned company is developing solar kits for sunny balconies, decks, patios and yards ARLINGTON, Virginia — PowerStead Energy plans to bring its plug-in solar kits to Virginia as a new state law makes it simpler for homeowners and eligible renters to generate some of their own electricity.",
       "source": "CleanTechnica",
@@ -115,7 +131,7 @@
     },
     {
       "type": "energy",
-      "title": "最新消息：中国4000米高空飞行发电机最新进展",
+      "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
       "date": "2026-12-31",
       "summary": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power experiments are pushing renewable energy into an entirely new operating environment. Instead of building",
       "source": "CleanTechnica",
@@ -123,7 +139,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "中国保定接收120辆氢燃料电池环卫车",
+      "title": "China’s Baoding Takes Delivery of 120 Hydrogen Fuel Cell Sanitation Vehicles",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -131,7 +147,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Omterra将以单一单元的形式出售氢能和蒸汽涡轮机业务",
+      "title": "Omterra to Sell Hydrogen and Steam Turbine Businesses as a Single Unit",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -139,7 +155,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "德国为海上氢能试点项目拨款3780万欧元，却悄然将其规模缩减三分之二",
+      "title": "Germany Funds Its Offshore Hydrogen Pilot at €37.8 Million — and Quietly Shrinks It by Two-Thirds",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +163,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "一汽解放推出首款搭载固态储氢系统的重型卡车",
+      "title": "FAW Jiefang Rolls Out Its First Heavy-Duty Truck with Solid-State Hydrogen Storage",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "意大利的104面镜太阳能碟形聚光器使用氢气填充发动机发电和供热",
+      "title": "Italy’s 104-Mirror Solar Dish Uses Hydrogen-Filled Engine to Generate Electricity and Heat",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -163,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "中国石油利用中国苏里格气田的废水扩大绿色氢能试验规模",
+      "title": "PetroChina Scales up Green Hydrogen Trial Using Wastewater From China’s Sulige Gas Field",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "西班牙财团开发氢动力无人机，用于电力基础设施的巡检",
+      "title": "Spanish Consortium Develops Hydrogen-Powered Drone for Electricity Infrastructure Inspections",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -179,7 +195,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "印度北方铁路计划将氢能列车服务延伸至德里",
+      "title": "India’s Northern Railway Plans to Extend Hydrogen Train Service to Delhi",
       "date": "2026-12-30",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,71 +203,71 @@
     },
     {
       "type": "papers",
-      "title": "广义Weyl代数的极值投影和约化代数",
+      "title": "A Near Linear EPTAS for Square Packing in Polygonal Domains",
       "date": "2026-12-30",
-      "summary": "In this paper we prove that any affine generalized Weyl algebra (also known as a triangular GWA) of rank one, under mild conditions, has an extremal projector. Special cases include the known projectors for $\\mathfrak{sl}_2$, $\\mathfrak{osp}(1|2)$, and $\\mathfrak{sl}(1|1)$, as well as for the quantu",
+      "summary": "Given a polygonal domain $P$ (possibly with holes) of $n$ vertices, maximum square packing problem seeks to find the maximum number of axis-aligned interior-disjoint unit squares that can fit inside of $P$. The problem was recently proved to be NP-hard even in the case of simple polygons due to Abra",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47765v1"
+      "url": "https://arxiv.org/abs/2612.49140v1"
     },
     {
       "type": "papers",
-      "title": "CellRUA：用于工业机器人代理的共享运行时",
+      "title": "Against PVM-fundamentalism: On the philosophy of generalized measurements",
       "date": "2026-12-30",
-      "summary": "When jobs share a robot, a fixture change or an extra sensor reading for one part can make another late. We present CellRUA, a shared runtime that coordinates dispatch, optional sensing and operation-specific report acceptance after order release. On 144 boards with verified orders in a three-arm Mu",
+      "summary": "This article examines the claim that POVMs are reducible to projective measurements (PVMs). The classic textbook presentation of quantum mechanics poses two forms of state update: continuous unitary evolution and discontinuous projection conditional on a measurement outcome. The tension between thes",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47752v1"
+      "url": "https://arxiv.org/abs/2612.49137v1"
     },
     {
       "type": "papers",
-      "title": "用于电路级量子LDPC解码的先验概率神经校准",
+      "title": "Continuity and non-vanishing of cohomologically induced functionals",
       "date": "2026-12-30",
-      "summary": "We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural network (GNN) to adjust circuit error-mechanism proba",
+      "summary": "Cohomological induction attaches to a reductive pair and to a character of the subgroup an equivariant functional on a Harish-Chandra module. We study the continuity of this functional for the topology of the Casselman--Wallach globalization, and its restriction to the bottom layer. Under a transver",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47748v1"
+      "url": "https://arxiv.org/abs/2612.49121v1"
     },
     {
       "type": "papers",
-      "title": "在单目标SHADE中，真正由多样性驱动的个体层面操作员选择多目标化所产生的影响",
+      "title": "Multiplicity one for Harish-Chandra modules and automatic continuity",
       "date": "2026-12-30",
-      "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging. This paper proposes a genuine multiobjectivisati",
+      "summary": "Let $G$ be a real reductive group, $H$ a reductive subgroup and $V$ a cohomologically induced Harish-Chandra module. We study the equivariant linear functionals on the $K$-finite vectors of $V$ for a character of $H$, without assuming that they are continuous. We give geometric conditions, on the or",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47740v1"
+      "url": "https://arxiv.org/abs/2612.49099v1"
     },
     {
       "type": "papers",
-      "title": "ChainSDP：用于可认证轨迹优化的GPU内点求解器",
+      "title": "Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme",
       "date": "2026-12-30",
-      "summary": "Moment and sum-of-squares (SOS) relaxations provide a route to certifiable trajectory optimization, but the resulting semidefinite programs (SDPs) remain expensive to solve. GPU first-order solvers exploit temporal sparsity but often reach only moderate accuracy. We investigate the hypothesis that t",
+      "summary": "Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire Rapids, each co",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47725v1"
+      "url": "https://arxiv.org/abs/2612.49098v1"
     },
     {
       "type": "papers",
-      "title": "使用Riesz投影算子跨越奇异点进行黑洞振荡的稳定计算",
+      "title": "Optimal quantum dissipative linear ordinary differential equation solver",
       "date": "2026-12-30",
-      "summary": "Near an exceptional point (EP), two black-hole quasinormal modes (QNMs) become almost linearly dependent: their contributions to ringdown are large and nearly cancel each other, and a mode-by-mode calculation becomes numerically unstable. This raises the question of whether black-hole spectroscopy c",
+      "summary": "Simulating dissipative linear ordinary differential equations is an important application of quantum computing across classical and quantum dynamical systems. Given block-encodings of a Hamiltonian and a factor of a positive-semidefinite dissipation operator, Hamiltonian evolution alone requires que",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47718v1"
+      "url": "https://arxiv.org/abs/2612.49078v1"
     },
     {
       "type": "papers",
-      "title": "在生产 MIP 求解器中实现 LLM 引导的算法开发",
+      "title": "Experimental observation of single-trajectory speed limits",
       "date": "2026-12-30",
-      "summary": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose ei",
+      "summary": "Thermodynamic time-information speed limits constrain the evolution of probability distributions and observables, whereas mesoscopic processes unfold one fluctuating trajectory at a time. Here we experimentally estimate temporal stochastic Fisher information along individual trajectories of a period",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47670v1"
+      "url": "https://arxiv.org/abs/2612.49077v1"
     },
     {
       "type": "papers",
-      "title": "量子操作速度极限的实验观测",
+      "title": "Gravitational waves from phase transitions: what can simulations teach us?",
       "date": "2026-12-30",
-      "summary": "Influenced by the success of the Mandelstam-Tamm bound, most existing tools for describing the quantum speed limit (QSL) are lower-bound-type tools. In experimental studies, lower-bound-type QSLs are typically evaluated using measured dynamical observables, such as state overlaps or expectation valu",
+      "summary": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garcés and Maya Hager. We first discuss how to determi",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.47638v1"
+      "url": "https://arxiv.org/abs/2612.49064v1"
     },
     {
       "type": "energy",
-      "title": "小鹏汽车 2026 年第 10 万辆海外交付车辆花落回头客，后者将挪威首辆 G9L 驶回家中",
+      "title": "XPENG’S 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L",
       "date": "2026-12-30",
       "summary": "XPENG marked its 100,000th overseas vehicle delivery of 2026 in Norway, the company’s first overseas market and the starting point of its international expansion. The milestone vehicle was the XPENG G9L, Next-Gen AI Flagship SUV, which starts at over €70,000 in key overseas markets and has att",
       "source": "CleanTechnica",
@@ -259,7 +275,7 @@
     },
     {
       "type": "energy",
-      "title": "丰田的技术开发：机器人与工厂自动化",
+      "title": "Tech Development at Toyota: Robotics & Factory Automation",
       "date": "2026-12-30",
       "summary": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world. Who can forget Honda’s ASIMO, Softbank’s world’s first mass-produced humanoid service robot Pepper, or Toyota’s own series of m",
       "source": "CleanTechnica",
@@ -267,27 +283,11 @@
     },
     {
       "type": "energy",
-      "title": "“Red E”准备好弥合电动汽车领域的性别鸿沟",
+      "title": "“Red E” Is Ready To Close The EV Gender Gap",
       "date": "2026-12-30",
       "summary": "Public EV charging is getting loads easier, with GM and Red E among the stakeholders offering new plug-and-go services that should help narrow the EV sales gender gap. The post “Red E” Is Ready To Close The EV Gender Gap appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/"
-    },
-    {
-      "type": "energy",
-      "title": "荷兰的地热供暖为何发展如此缓慢？",
-      "date": "2026-12-30",
-      "summary": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger. The Aardwarmte Polanen network supplies water at temperatures reaching 89°C, hot enough to be useful without first running a power plant. Twenty-thre",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/"
-    },
-    {
-      "type": "energy",
-      "title": "评论：对比亚迪电动汽车的性能印象深刻？我就说嘛",
-      "date": "2026-12-30",
-      "summary": "We already saw last year what shocked CBS 60 Minutes in Zhengzhou just now When CBS News aired its 60 Minutes segment on Sunday, December 27 millions of American viewers watched correspondent Bill Whitaker walk through BYD’s operations in Zhengzhou and sit down with Executive Vice President St",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/30/op-ed-impressed-by-what-byd-evs-can-do-well-i-told-you-so/"
     },
     {
       "type": "energy",
@@ -307,7 +307,7 @@
     },
     {
       "type": "energy",
-      "title": "出版商勘误：消费者能源资源控制的韧性影响",
+      "title": "Publisher Correction: Resilience implications of consumer energy resources control",
       "date": "2026-12-22",
       "summary": "Nature Energy, Published online: 22 December 2026; doi:10.1038/s41560-026-02193-5 Publisher Correction: Resilience implications of consumer energy resources control",
       "source": "Nature Energy",
@@ -323,7 +323,7 @@
     },
     {
       "type": "energy",
-      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气加工的钙钛矿-有机串联组件",
+      "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
       "source": "Nature Energy",
@@ -339,7 +339,7 @@
     },
     {
       "type": "energy",
-      "title": "三峰型颗粒堆积可保持高负载固态正极中的离子传输",
+      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02169-5 There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by ine",
       "source": "Nature Energy",
@@ -347,7 +347,7 @@
     },
     {
       "type": "energy",
-      "title": "消费者能源资源控制对韧性的影响",
+      "title": "Resilience implications of consumer energy resources control",
       "date": "2026-12-14",
       "summary": "Nature Energy, Published online: 14 December 2026; doi:10.1038/s41560-026-02176-6 Australia’s rapid uptake of rooftop solar and household batteries offers both opportunities and challenges for electricity system resilience, raising new tensions over control and equity. The Australian experience offe",
       "source": "Nature Energy",
@@ -371,7 +371,7 @@
     },
     {
       "type": "energy",
-      "title": "稳定间隙银实现了可扩展的碲化铋发电",
+      "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
       "date": "2026-12-08",
       "summary": "Nature Energy, Published online: 08 December 2026; doi:10.1038/s41560-026-02166-8 Silver ions intercalated into the van der Waals gaps of n-type bismuth telluride can improve thermoelectric transport but tend to migrate under heat and electrical bias. Now, sulfur-assisted ion pinning is shown to sup",
       "source": "Nature Energy",
@@ -379,7 +379,7 @@
     },
     {
       "type": "energy",
-      "title": "通过颗粒堆积理论诊断和克服全固态电池中复合电极的性能限制",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
       "date": "2026-12-03",
       "summary": "Nature Energy, Published online: 03 December 2026; doi:10.1038/s41560-026-02168-6 Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite",
       "source": "Nature Energy",
@@ -387,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "在软界面上定向分子偶极子",
+      "title": "Orienting molecular dipoles at soft interfaces",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use",
       "source": "Nature Energy",
@@ -395,7 +395,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率电容储能",
+      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2026-12-31T06:03:42+00:00"
+  "synced_at": "2026-12-31T23:27:19+00:00"
 }
