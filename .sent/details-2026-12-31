@@ -1,4 +1,5 @@
 report_id=news-20261231
-status=pending
-claim_id=53085524434-1
-claimed_at=2027-01-01T04:00:10Z
+status=smtp_accepted
+smtp_accepted_at=2027-01-01T04:00:15Z
+smtp_accepted_recipients=1
+final_delivery=unverified
