@@ -1,4 +1,5 @@
 report_id=home-20270101
-status=pending
-claim_id=53072062237-1
-claimed_at=2027-01-01T01:53:47Z
+status=smtp_accepted
+smtp_accepted_at=2027-01-01T01:53:54Z
+smtp_accepted_recipients=1
+final_delivery=unverified
