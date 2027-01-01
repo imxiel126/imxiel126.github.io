@@ -99,7 +99,15 @@
   "news": [
     {
       "type": "energy",
-      "title": "特斯拉和比亚迪在欧洲市场 34% 的纯电动汽车份额中表现出色——11 月电动汽车销量更新",
+      "title": "中国通过恢复电动汽车购买补贴来推动本地汽车销售",
+      "date": "2027-01-01",
+      "summary": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal combustion engines and domestic bran",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/"
+    },
+    {
+      "type": "energy",
+      "title": "特斯拉和比亚迪在欧洲市场 34% 的纯电动汽车份额中表现出色——11 月电动汽车销量最新情况",
       "date": "2027-01-01",
       "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY). This meant that pure electrics surpassed plugless hybrids (34% share vs 32% sha",
       "source": "CleanTechnica",
@@ -115,7 +123,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "Clean Planet将量子氢能开发设施扩建并迁至新横滨",
+      "title": "Clean Planet将量子氢能开发设施扩建并迁至新横浜",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -123,7 +131,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "城南市完成官方巴士车队的氢能动力转换",
+      "title": "城南市完成其官方巴士车队的氢能化改造",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -147,7 +155,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "德国和奥地利的教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较",
+      "title": "德国和奥地利教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,71 +179,71 @@
     },
     {
       "type": "papers",
-      "title": "用于分数阶平流-扩散的基于傅里叶变换的PINN-FNO复合求解器：迈向多维问题",
+      "title": "具有扭量的五维陈-西蒙斯引力的球面约化：黑洞、宇宙学和半经典反作用",
       "date": "2026-12-31",
-      "summary": "High-dimensional fractional advection--diffusion problems are challenging because the fractional Laplacian introduces costly nonlocal interactions in physical space. We propose a Fourier-based PINN--FNO composite solver as a step toward high-dimensional fractional advection--diffusion. For linear pr",
+      "summary": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49699v1"
+      "url": "https://arxiv.org/abs/2612.51198v1"
     },
     {
       "type": "papers",
-      "title": "具有近线性工作量和多对数跨度的并行 $(Δ+1)$-边着色",
+      "title": "某些阿贝尔六重曲面的基本约化素数有无穷多个",
       "date": "2026-12-31",
-      "summary": "Vizing's theorem states that every simple graph with $n$ vertices, $m$ edges, and maximum degree $Δ$ admits a proper $(Δ+1)$-edge coloring. Assadi et al.\\ showed how to find such a coloring sequentially in $O(m\\logΔ)$ time with high probability. Recently, Chae et al.\\ gave the first parallel algorit",
+      "summary": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding. Elkies proved, by a Euclid-style argument, that $E$ has infinitely many primes of supersingular reduction. Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves wit",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49689v1"
+      "url": "https://arxiv.org/abs/2612.51196v1"
     },
     {
       "type": "papers",
-      "title": "PoseCue：超越快照的意图导向型人体姿态编辑",
+      "title": "植物中极性生长素运输的多尺度模型。第2部分. 同向流运输",
       "date": "2026-12-31",
-      "summary": "Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after ca",
+      "summary": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This second part of a two-part study considers the with-the-flux hypothesis, where each membrane recruits PIN propo",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49669v1"
+      "url": "https://arxiv.org/abs/2612.51191v1"
     },
     {
       "type": "papers",
-      "title": "用于液冷多芯片封装温度估算的物理信息神经网络",
+      "title": "扭曲伯恩赛德过程的对偶性和精确约化",
       "date": "2026-12-31",
-      "summary": "The cost of high-fidelity computational fluid dynamics (CFD) simulations motivates temperature estimation with few training geometries. This study develops a quick temperature estimation method using physical priors and few training geometries for a 2,700 W multi-chip package with liquid cooling. A",
+      "summary": "We extend the primal-dual framework for Burnside processes to finite two-component Gibbs samplers. We characterize when a partition reduces a Gibbs sampler without losing information. A partition preserves the dual kernel if and only if it preserves the one-step total variation distance to stationar",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49637v1"
+      "url": "https://arxiv.org/abs/2612.51183v1"
     },
     {
       "type": "papers",
-      "title": "用于物理气候风险评估的端到端框架",
+      "title": "使用黑箱模拟器的高维贝叶斯反演",
       "date": "2026-12-31",
-      "summary": "Central banks and financial supervisors increasingly need to assess how physical climate hazards affect the economy and the financial system. A full chain of risk assessment from climate hazards to financial risk metrics, however, is still rarely reported. Here we propose an end-to-end framework for",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-ba",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49627v1"
+      "url": "https://arxiv.org/abs/2612.51164v1"
     },
     {
       "type": "papers",
-      "title": "用于自我改进语言代理的信息受限记忆演化",
+      "title": "通过再加热导电间隙的原始磁场",
       "date": "2026-12-31",
-      "summary": "External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information",
+      "summary": "The magnetic fields observed on cosmological scales, often explained with inflationary magnetogenesis mechanisms, are one of the most compelling avenues to probe the early universe. On the other hand, predicting observable quantities requires that we also take into account the post-inflationary evol",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49604v1"
+      "url": "https://arxiv.org/abs/2612.51124v1"
     },
     {
       "type": "papers",
-      "title": "便携式机器人可操纵导丝的设计和建模",
+      "title": "希格斯质量的临界点：接近质量阈值的亚稳态界限",
       "date": "2026-12-31",
-      "summary": "Robotically steerable guidewires offer improved navigation capabilities for minimally invasive endovascular interventions, but compact actuation and accurate tip-position prediction remain challenging. This paper presents the design, modeling, and experimental evaluation of a portable four-degree-of",
+      "summary": "The metastability of the electroweak vacuum imposes an upper bound on the Higgs mass. This bound plays a central role in several approaches to the hierarchy problem. We refine the derivation of this bound to account for field-independent contributions to the particle masses, which become particularl",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49597v1"
+      "url": "https://arxiv.org/abs/2612.51115v1"
     },
     {
       "type": "papers",
-      "title": "在无滑移边界条件下，可压缩Navier-Stokes方程有限能量弱解的不适定性问题",
+      "title": "非负曲率二维亚历山大罗夫空间的施泰纳比：归约至平盘扩展定理",
       "date": "2026-12-31",
-      "summary": "We establish an ill-posedness result for the isentropic compressible Navier-Stokes equations in the unit disk under the no-slip boundary condition. Suppose that the initial density has distinct one-sided limits at a point where a $C^1$ interface meets the boundary transversely. For every weak soluti",
+      "summary": "We reduce the sharp Steiner ratio problem for complete two-dimensional Alexandrov spaces of nonnegative curvature to the intrinsic flat-disk extension theorem of G.~Tong (Theorem~3.1 of his preprint, 19 December 2026), using the boundary-preserving compression constructed by Naya and Innami. Subject",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.49583v1"
+      "url": "https://arxiv.org/abs/2612.51104v1"
     },
     {
       "type": "energy",
-      "title": "对于2027年我们将要食用的食物，我们应该做出哪些新年计划？",
+      "title": "对于2027年我们将食用的食物，我们应该做出哪些新年计划？",
       "date": "2026-12-31",
       "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year’s resolutions to set goals ... [continued] The po",
       "source": "CleanTechnica",
@@ -243,7 +251,7 @@
     },
     {
       "type": "energy",
-      "title": "特朗普与国会禁止中国汽车进入美国市场",
+      "title": "特朗普和国会禁止中国汽车进入美国",
       "date": "2026-12-31",
       "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets ...",
       "source": "CleanTechnica",
@@ -267,7 +275,7 @@
     },
     {
       "type": "energy",
-      "title": "随着欧盟禁令的生效，中国的电子甲醇收益将成为俄罗斯的液化天然气损失",
+      "title": "随着欧盟禁令生效，中国的电子甲醇收益将成为俄罗斯的液化天然气损失",
       "date": "2026-12-31",
       "summary": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027. The post China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In appeared first on CleanTechnica .",
       "source": "CleanTechnica",
@@ -275,27 +283,11 @@
     },
     {
       "type": "energy",
-      "title": "欧洲的氢气管道计划需要客户检验",
+      "title": "欧洲的氢气管道计划需要进行客户核查",
       "date": "2026-12-31",
       "summary": "Europe’s hydrogen pipelines need credible customers. ACER’s evidence tests demand, investment risks and the next EU priority list. The post Europe’s Hydrogen Pipeline Plans Need a Customer Check appeared first on CleanTechnica .",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/"
-    },
-    {
-      "type": "energy",
-      "title": "媒体预测节假日期间将出现大规模充电混乱",
-      "date": "2026-12-31",
-      "summary": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. This is what EV owners attempting to charge were expected to face! The reality proved to be: busy but coping; short queues if any at",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/"
-    },
-    {
-      "type": "energy",
-      "title": "吉林省氢能院：推动固态储氢产业化加速发展 - 世纪新能源网",
-      "date": "2026-12-29",
-      "summary": "吉林省氢能院：推动固态储氢产业化加速发展 世纪新能源网",
-      "source": "Google新闻·能源",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rcElfMEJYUF9iVGlxS2h0QTk5U2Z3LUdqWE5xdlkxUl9JazRXQ050cVhRZVlRY0ZOZUczNnJrcXk1bGEwOEdfLXhkVDBpQWM5Tmt3SA?oc=5"
     },
     {
       "type": "energy",
@@ -331,7 +323,7 @@
     },
     {
       "type": "energy",
-      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均质化，用于空气工艺钙钛矿-有机串联组件",
+      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
       "source": "Nature Energy",
@@ -475,6 +467,14 @@
     },
     {
       "type": "energy",
+      "title": "国家能源局，拟立项48项氢基能源行业标准-碳索氢能网 - 碳索氢能网",
+      "date": "2026-07-30",
+      "summary": "国家能源局，拟立项48项氢基能源行业标准-碳索氢能网 碳索氢能网",
+      "source": "Google新闻·能源",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lZ1J2SUgwbG1xc2NJSVlhUm5LbGVnZFRZNlRnM0E4M256bnVQQVpYY2hUVGoxdEhuU0t4TEQ1S2NLWnB6aC1OanZXR2t3aUlBMVpUbEFrY2hHYmpTYUFz?oc=5"
+    },
+    {
+      "type": "energy",
       "title": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 - UN News",
       "date": "2026-07-25",
       "summary": "【前方视野】解码绿氢：能源转型的“最后一块拼图” ——专访水电水利规划设计总院副院长张益国 UN News",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2027-01-01T06:37:38+00:00"
+  "synced_at": "2027-01-01T19:44:34+00:00"
 }
