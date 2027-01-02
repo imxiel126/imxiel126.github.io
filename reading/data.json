@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "ready": true,
-  "updated": "2027-01-01T11:53:53.664297+00:00",
+  "updated": "2027-01-02T07:49:56.444240+00:00",
   "books": [
     {
       "id": "561816",
@@ -1489,133 +1489,6 @@
       }
     },
     {
-      "id": "811769",
-      "type": "ebook",
-      "title": "动物农场",
-      "author": "乔治·奥威尔",
-      "cover": "https://cdn.weread.qq.com/weread/cover/38/YueWen_811769/t6_YueWen_811769.jpg",
-      "link": "https://weread.qq.com/web/reader/b74324c05c62f9b743e3e8a",
-      "category": "精品小说-社会小说",
-      "finished": false,
-      "lastRead": 1776906271,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "《动物农场》是一部政治寓言体小说，故事描述了一场“动物主义”革命的酝酿、兴起和最终蜕变；一个农庄的动物不堪人类主人的压迫，在猪的带领下起来反抗，赶走了农场主，牲畜们实现了“当家作主”的愿望，农场更名为“动物农场”，奉行“所有动物一律平等”；之后，两只处于领导地位的猪为了权力而互相倾轧，胜利者一方宣布另一方是叛徒、内奸。此后，获取了领导权的猪拥有了越来越大的权力，成为新的特权阶级；动物们稍有不满，便会招致血腥的清洗：农庄的理想被修正为“有的动物较之其他动物更为平等”，动物们又恢复到从前的悲惨状况。",
-        "publisher": "北京联合出版公司",
-        "rating": null,
-        "ratingCount": 9504,
-        "keywords": [
-          "精品小说",
-          "社会小说"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "实际上，他们总是发现，讲话的是谁，他们就会同意谁的。",
-          "highlights": 7956
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "38245897",
-      "type": "ebook",
-      "title": "自卑与超越",
-      "author": "[奥]阿尔弗雷德·阿德勒",
-      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/897/38245897/t6_38245897.jpg",
-      "link": "https://weread.qq.com/web/reader/b37327f072479609b371503",
-      "category": "心理-心理学研究",
-      "finished": false,
-      "lastRead": 1776906256,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "本书是个体心理学奠基人阿尔弗雷德·阿德勒晚期的重要作品。全书从自卑这一基础情感出发，深入剖析其对个人家庭、教育、职业、婚姻、交际等多个领域的影响，以及对童年、青春期、成年等不同人生阶段的阻碍。作者详细分析了影响人格形成的内外因素，为个体的自我认知、兴趣发展、未来规划提供了具体可行的指导性方法。帮助个人发掘潜在能力，摆脱自卑情结与自我局限，成就更有价值的人生。",
-        "publisher": "江苏凤凰文艺出版社",
-        "rating": null,
-        "ratingCount": 168,
-        "keywords": [
-          "心理学",
-          "心理",
-          "心理学研究"
-        ],
-        "terms": [
-          {
-            "name": "心理学",
-            "definition": "研究行为、心理过程及其机制的学科。"
-          }
-        ],
-        "quote": {
-          "text": "境况不能赋予生命任何意义，是我们对境况的解读方式决定了我们的人生。",
-          "highlights": 378
-        },
-        "review": {
-          "text": "一本用于了解社会，了解人类基本情感的基础性图书。可以帮助我们更好的理解这个世界的发展规律，更好的了解自己，找到适合自己的生活方式。",
-          "author": "MK",
-          "stars": 5
-        },
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "3300140469",
-      "type": "ebook",
-      "title": "分解工作法：聪明人如何解决复杂问题",
-      "author": "[日]菅原健一",
-      "cover": "https://cdn.weread.qq.com/weread/cover/84/cpplatform_6nk8dczoqqiazys8rvccrf/t6_cpplatform_6nk8dczoqqiazys8rvccrf1744188226.jpg",
-      "link": "https://weread.qq.com/web/reader/66f32ab0813ab9d5eg01997d",
-      "category": "个人成长-人在职场",
-      "finished": false,
-      "lastRead": 1776905839,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "如果上司要求“把本年度的销售额翻倍”，你该怎么办？ 这是一本专为职场人士打造的高效工作指南，旨在帮助读者通过“分解思维”解决复杂问题、提升工作效率、实现职业目标。年轻职场人要想在工作上取得成就，单靠努力是不够的，关键在于运用脑力。无论是个人还是组织，要想解决问题，就必须选择更清晰的思维方法——分解问题。 无论是面对30天的冲刺目标，还是3年的职业规划，本书都能帮你化繁为简，让工作效率提升50%以上。通过实践“分解思维法”，你将不再盲目苦干，而是能够将大目标分解成小目标，逐个击破，让你的努力事半功倍，成为职场中的高效",
-        "publisher": "人民邮电出版社有限公司",
-        "rating": null,
-        "ratingCount": 122,
-        "keywords": [
-          "个人成长",
-          "人在职场"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "所谓“破壁”，是指对模糊的想法或还没找到解决方案的问题进行梳理，提供解决方案。",
-          "highlights": 85
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
       "id": "630480",
       "type": "ebook",
       "title": "星际穿越",
@@ -1649,55 +1522,6 @@
           "highlights": 451
         },
         "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "31933731",
-      "type": "ebook",
-      "title": "爆笑吧！心理学大神来了",
-      "author": "迟毓凯",
-      "cover": "https://cdn.weread.qq.com/weread/cover/82/YueWen_31933731/t6_YueWen_31933731.jpg",
-      "link": "https://weread.qq.com/web/reader/133327c071e745231336a6f",
-      "category": "心理-心理学应用",
-      "finished": false,
-      "lastRead": 1776736228,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "在本书中，作者以心理学大神们的奇闻轶事为切入点，用最简单直接的语言和轻松幽默的方式，讲述了心理学的主要学派、发展历史和改变我们生活的重要研究。书中叙述时采用了现代视角，加入富有韵律的字句和戏谑之语，令人捧腹。能够让懂心理学的人了解心理学家背后的鲜活世界和历史细节，让不了解心理学的人爱上心理学。",
-        "publisher": "北京联合出版公司",
-        "rating": null,
-        "ratingCount": 1786,
-        "keywords": [
-          "心理学",
-          "心理",
-          "心理学应用"
-        ],
-        "terms": [
-          {
-            "name": "心理学",
-            "definition": "研究行为、心理过程及其机制的学科。"
-          }
-        ],
-        "quote": {
-          "text": "“一个男人若不会抽烟就不要指望成为心理学家。”",
-          "highlights": 1524
-        },
-        "review": {
-          "text": "用段子拆解心理学，弗洛伊德变梗王，马斯洛需求成脱口秀。专业与搞笑齐飞，笑着学知识，笑着治愈自己——心理学从未如此下饭！",
-          "author": "一梦如是",
-          "stars": 5
-        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-23",
         "reviewCheckedOn": "2026-11-23"
@@ -2386,45 +2210,6 @@
       }
     },
     {
-      "id": "22291759",
-      "type": "ebook",
-      "title": "谁杀了她",
-      "author": "东野圭吾",
-      "cover": "https://cdn.weread.qq.com/weread/cover/45/yuewen_22291759/t6_yuewen_222917591785220014.jpg",
-      "link": "https://weread.qq.com/web/reader/d9332f907154252fd93842e",
-      "category": "精品小说-悬疑推理",
-      "finished": false,
-      "lastRead": 1775485292,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "一个死者、两个嫌疑人、两个带着不同目的寻找真相的人，构成了整个故事。 直到结尾，对读者的考验才真正开始。 东野圭吾BEST10作品，一本需要读者自己去寻找答案的小说。加贺恭一郎系列杰作，高手的对决，加贺面临前所未有的挑战！",
-        "publisher": "北京十月文艺出版社",
-        "rating": null,
-        "ratingCount": 12144,
-        "keywords": [
-          "精品小说",
-          "悬疑推理"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "那天夜里，两人一同躺到了那张小小的床上。",
-          "highlights": 4816
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
       "id": "3300196014",
       "type": "ebook",
       "title": "话语权",
@@ -2581,88 +2366,6 @@
       }
     },
     {
-      "id": "34880565",
-      "type": "ebook",
-      "title": "能人",
-      "author": "冯骥才",
-      "cover": "https://cdn.weread.qq.com/weread/cover/17/YueWen_34880565/t6_YueWen_34880565.jpg",
-      "link": "https://weread.qq.com/web/reader/d733227072143c35d73e028",
-      "category": "文学-经典作品",
-      "finished": false,
-      "lastRead": 1774919733,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "天津是个码头，码头上的人争强好胜，自然是谁有本事佩服谁。这种心理衍及社会各行各业，都是钦佩能人。所谓能人是真有本事的人，技高一筹的人，身怀绝技的人。大回、酒婆、甄一口、管万斤、李铁柱、卓乃丽……这些人中既有显耀上层，更有市井小民，既能空手拿贼，又能平地抠饼，性格又辣又热，又爽又嘎，行事出人意表却又坚持着自己的道义，令人称奇叫绝，钦佩不已。冯骥才执笔50年白金纪念版经典小说集《能人》，从清末民初到改革开放，有奇人异事，也有生活纪实，或幽默诙谐，或讽刺批判，或感怀过往，或温馨治愈，全面呈现天津卫近百位奇人异士的生活风貌",
-        "publisher": "天津人民出版社",
-        "rating": null,
-        "ratingCount": 1336,
-        "keywords": [
-          "文学",
-          "经典作品"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "爱的本质就是生命的相互依赖。",
-          "highlights": 850
-        },
-        "review": {
-          "text": "冯老的津版“故事汇”，许多情节令人触动🙏🤔",
-          "author": "🚴🏻‍♂️福星🏃‍💙🌈",
-          "stars": 5
-        },
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "812442",
-      "type": "ebook",
-      "title": "曾在天涯",
-      "author": "阎真",
-      "cover": "https://cdn.weread.qq.com/weread/cover/77/YueWen_812442/t6_YueWen_812442.jpg",
-      "link": "https://weread.qq.com/web/reader/c1132bd05c659ac1164b3b9",
-      "category": "精品小说-社会小说",
-      "finished": false,
-      "lastRead": 1774843081,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "在遥远的北美异国，高力伟走过了一段难忘的人生旅程，灵魂的漂泊比躯体的漂泊更令他刻骨铭心。小说对爱情心理的表现达到了相当高的水平，它表明了什么才是纯文学的爱情小说。男女主人公在这个过程中的心理活动表现得丝丝入扣，作者在一个长篇中实现了张爱玲式的心灵细腻性。",
-        "publisher": "人民文学出版社",
-        "rating": null,
-        "ratingCount": 1081,
-        "keywords": [
-          "精品小说",
-          "社会小说"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "现在我知道成熟是怎么一回事了，那就是有勇气正视生存现实沉默的冷漠，就是有力量拒绝真诚的善意的温柔的自我欺骗。",
-          "highlights": 357
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
       "id": "230108",
       "type": "ebook",
       "title": "幻夜",
@@ -2694,90 +2397,6 @@
         "quote": {
           "text": "他想起了新海美冬脖颈上的两颗黑痣。",
           "highlights": 7293
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "3300020482",
-      "type": "ebook",
-      "title": "一桩事先张扬的凶杀案",
-      "author": "[哥]加西亚•马尔克斯",
-      "cover": "https://cdn.weread.qq.com/weread/cover/82/3300020482/t6_3300020482.jpg",
-      "link": "https://weread.qq.com/web/reader/b4432e10813ab6e80g01239a",
-      "category": "文学-外国文学",
-      "finished": false,
-      "lastRead": 1774350175,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "★《一桩事先张扬的凶杀案》在某种程度上综合了我以往作品的所有因素。我真正做到了我自己想做的事情。……我自己也出场了，这是未曾有过的。事隔三十年之后，我才领悟到我们小说家常常忽略的事情，即真实永远是文学的尤其好的模式。——加西亚·马尔克斯 ★本书中圣地亚哥‧纳萨尔的被害是魔幻现实主义图景中荒诞的一幕，是阴险、邪恶的人类心灵的一次曝光，是种种命运的巧合、微妙的心理动机、怪诞的机遇之偶然的汇聚。——戴锦华 ★这是一个荒诞国度并不罕见的黑幕中的“意外”……“意外”的每一个细节都被重新审视、被各方利用，结果在扑朔迷离之中，绝",
-        "publisher": "南海出版公司",
-        "rating": null,
-        "ratingCount": 11300,
-        "keywords": [
-          "文学",
-          "外国文学"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "“他们把我杀了，韦内姑娘。”他说。",
-          "highlights": 5661
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "510909",
-      "type": "ebook",
-      "title": "弗洛伊德9：自我与本我",
-      "author": "[奥]弗洛伊德",
-      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/909/510909/t6_510909.jpg",
-      "link": "https://weread.qq.com/web/reader/c71327f057cbbdc71ea4731",
-      "category": "心理-心理学研究",
-      "finished": false,
-      "lastRead": 1774316955,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "此卷收录四部分内容。《超越快乐原则》修正了弗洛伊德早期的本能学说，第一次提出人存在着死的本能与生的本能，并把这两种作用相反、同时并存的力量的斗争视为整个生命运动历程的决定者。《群体心理学与自我的分析》系统论述了关于“群体的本质就在于它自身存在的力比多联系”的理论。《自我与本我》谈及意识、前意识、潜意识，阐述了自我从本我、超我从自我分化的过程。《抑制、症状与焦虑》是弗洛伊德对压抑与焦虑及心理防御机制关系理论进行修正与补充的主要论著。",
-        "publisher": "九州出版社",
-        "rating": null,
-        "ratingCount": 139,
-        "keywords": [
-          "心理学",
-          "心理",
-          "心理学研究"
-        ],
-        "terms": [
-          {
-            "name": "心理学",
-            "definition": "研究行为、心理过程及其机制的学科。"
-          }
-        ],
-        "quote": {
-          "text": "“因为不管怎么说，朝向某个目标的倾向并不意味着目标的达到，而且因为，一般地说，这个目标只能近似地达到……”",
-          "highlights": 112
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -3336,84 +2955,6 @@
       }
     },
     {
-      "id": "849134",
-      "type": "ebook",
-      "title": "金色梦乡（同名电影原著）",
-      "author": "伊坂幸太郎",
-      "cover": "https://cdn.weread.qq.com/weread/cover/65/YueWen_849134/t6_YueWen_849134.jpg",
-      "link": "https://weread.qq.com/web/reader/7f132a105cf4ee7f1e8ac79",
-      "category": "精品小说-治愈小说",
-      "finished": false,
-      "lastRead": 1773581447,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "《金色梦乡》是日本知名作家伊坂幸太郎的代表作，讲述了一场一个普通人奇迹般的逃亡。平凡的快递员青柳雅春突然被栽赃为暗杀首相的凶手，无奈开始逃亡。一路上，不起眼的小小善意逐渐汇聚起来，在像巨人般无比强大的敌人面前，如同烟火般绚烂璀璨，帮助青柳在黑暗中前行，做成了几乎不可能做到的奇迹。《金色梦乡》获第5届日本书店大奖、第21届山本周五郎奖，日文版销量突破114万册，堺雅人、竹内结子主演同名电影。对于《金色梦乡》的创作初衷，伊坂幸太郎在访谈中说道：“人类有多不成熟、这个世界有多艰辛，不用说也知道。如果读者读了《金色梦乡》会",
-        "publisher": "南海出版公司",
-        "rating": null,
-        "ratingCount": 17053,
-        "keywords": [
-          "精品小说",
-          "治愈小说"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "青柳雅春低头看了看盖在左手的印章。是一朵可爱的小花，正中间还有字——“做得非常好”。",
-          "highlights": 10127
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "567360",
-      "type": "ebook",
-      "title": "灿烂千阳",
-      "author": "卡勒德·胡赛尼",
-      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/360/567360/t6_567360.jpg",
-      "link": "https://weread.qq.com/web/reader/8e4325c058a8408e4894ef4",
-      "category": "文学-外国文学",
-      "finished": false,
-      "lastRead": 1773581442,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "私生女玛丽雅姆在父亲的宅院门口苦苦守候，回到家却看到因绝望而上吊自杀的母亲。那天是她十五岁的生日，而童年戛然而止。玛丽雅姆随后由父亲安排远嫁喀布尔四十多岁的鞋匠拉希德，几经流产，终因无法生子而长期生活在家暴阴影之下。 十八年后，少女莱拉的父母死于战火，青梅竹马的恋人也在战乱中失踪，举目无亲的莱拉别无选择，被迫嫁给拉希德。两名阿富汗女性各自带着属于不同时代的悲惨回忆，共同经受着战乱、贫困与家庭暴力的重压，心底潜藏着的悲苦与忍耐相互交织，让她们曾经水火不容，又让她们缔结情谊，如母女般相濡以沫。然而，多年的骗局终有被揭穿",
-        "publisher": "上海人民出版社",
-        "rating": null,
-        "ratingCount": 45561,
-        "keywords": [
-          "文学",
-          "外国文学"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "就像指南针总是指向北方一样，男人怪罪的手指总是指向女人。",
-          "highlights": 27296
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
       "id": "3300046691",
       "type": "ebook",
       "title": "夜莺",
@@ -3757,45 +3298,6 @@
         "quote": {
           "text": "在最好、最友爱、最简单的关系中奉承或称赞是必需的，正如车轮必须有润滑油才能走起来。",
           "highlights": 330
-        },
-        "review": null,
-        "checkedOn": "2026-11-23",
-        "quoteCheckedOn": "2026-11-23",
-        "reviewCheckedOn": "2026-11-23"
-      }
-    },
-    {
-      "id": "852254",
-      "type": "ebook",
-      "title": "秘密：实践版",
-      "author": "朗达·拜恩",
-      "cover": "https://cdn.weread.qq.com/weread/cover/24/YueWen_852254/t6_YueWen_852254.jpg",
-      "link": "https://weread.qq.com/web/reader/c7232bc05d011ec726ea6c8",
-      "category": "个人成长-人生哲学",
-      "finished": false,
-      "lastRead": 1773103106,
-      "progress": 0,
-      "notes": {
-        "highlights": 0,
-        "thoughts": 0,
-        "bookmarks": 0
-      },
-      "excerpts": [],
-      "summary": "",
-      "summary_hash": "",
-      "guide": {
-        "intro": "心灵导师朗达·拜恩力作！集合“秘密”三部曲所有精华，教你21天学会“吸引力法则”！奥普拉、杨澜、毕淑敏、梁晓声、张德芬、大S、范晓萱都在谈论！ 通过一年的时间，朗达拜恩遍访各行各业的佼佼者，并且现身说法告诉你：吸引力法则是可以践行的。了解这个秘密，你就可能做到你想做的事；当你学会这个秘密，你将会知道如何去拥有、成为、或去做你想要的。通过《秘密实践版》的练习，你会知道自己的真实面目。",
-        "publisher": "湖南文艺出版社",
-        "rating": null,
-        "ratingCount": 2968,
-        "keywords": [
-          "个人成长",
-          "人生哲学"
-        ],
-        "terms": [],
-        "quote": {
-          "text": "学会发现事物美好的一面，当你面对逆境时更要如此。我们遭遇的每件事都有助于自己成长，这意味着它们终究是对我们有利的。",
-          "highlights": 6606
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9214,6 +8716,49 @@
       }
     },
     {
+      "id": "34880565",
+      "type": "ebook",
+      "title": "能人",
+      "author": "冯骥才",
+      "cover": "https://cdn.weread.qq.com/weread/cover/17/YueWen_34880565/t6_YueWen_34880565.jpg",
+      "link": "https://weread.qq.com/web/reader/d733227072143c35d73e028",
+      "category": "文学-经典作品",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "天津是个码头，码头上的人争强好胜，自然是谁有本事佩服谁。这种心理衍及社会各行各业，都是钦佩能人。所谓能人是真有本事的人，技高一筹的人，身怀绝技的人。大回、酒婆、甄一口、管万斤、李铁柱、卓乃丽……这些人中既有显耀上层，更有市井小民，既能空手拿贼，又能平地抠饼，性格又辣又热，又爽又嘎，行事出人意表却又坚持着自己的道义，令人称奇叫绝，钦佩不已。冯骥才执笔50年白金纪念版经典小说集《能人》，从清末民初到改革开放，有奇人异事，也有生活纪实，或幽默诙谐，或讽刺批判，或感怀过往，或温馨治愈，全面呈现天津卫近百位奇人异士的生活风貌",
+        "publisher": "天津人民出版社",
+        "rating": null,
+        "ratingCount": 1336,
+        "keywords": [
+          "文学",
+          "经典作品"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "爱的本质就是生命的相互依赖。",
+          "highlights": 850
+        },
+        "review": {
+          "text": "冯老的津版“故事汇”，许多情节令人触动🙏🤔",
+          "author": "🚴🏻‍♂️福星🏃‍💙🌈",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
       "id": "3300062449",
       "type": "ebook",
       "title": "呼啸山庄（插图珍藏版）",
@@ -9284,6 +8829,84 @@
         "quote": {
           "text": "自律是解决人生问题最主要的工具，也是消除人生痛苦最重要的方法。",
           "highlights": 26736
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "22291759",
+      "type": "ebook",
+      "title": "谁杀了她",
+      "author": "东野圭吾",
+      "cover": "https://cdn.weread.qq.com/weread/cover/45/yuewen_22291759/t6_yuewen_222917591785220014.jpg",
+      "link": "https://weread.qq.com/web/reader/d9332f907154252fd93842e",
+      "category": "精品小说-悬疑推理",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "一个死者、两个嫌疑人、两个带着不同目的寻找真相的人，构成了整个故事。 直到结尾，对读者的考验才真正开始。 东野圭吾BEST10作品，一本需要读者自己去寻找答案的小说。加贺恭一郎系列杰作，高手的对决，加贺面临前所未有的挑战！",
+        "publisher": "北京十月文艺出版社",
+        "rating": null,
+        "ratingCount": 12144,
+        "keywords": [
+          "精品小说",
+          "悬疑推理"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "那天夜里，两人一同躺到了那张小小的床上。",
+          "highlights": 4816
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "3300020482",
+      "type": "ebook",
+      "title": "一桩事先张扬的凶杀案",
+      "author": "[哥]加西亚•马尔克斯",
+      "cover": "https://cdn.weread.qq.com/weread/cover/82/3300020482/t6_3300020482.jpg",
+      "link": "https://weread.qq.com/web/reader/b4432e10813ab6e80g01239a",
+      "category": "文学-外国文学",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "★《一桩事先张扬的凶杀案》在某种程度上综合了我以往作品的所有因素。我真正做到了我自己想做的事情。……我自己也出场了，这是未曾有过的。事隔三十年之后，我才领悟到我们小说家常常忽略的事情，即真实永远是文学的尤其好的模式。——加西亚·马尔克斯 ★本书中圣地亚哥‧纳萨尔的被害是魔幻现实主义图景中荒诞的一幕，是阴险、邪恶的人类心灵的一次曝光，是种种命运的巧合、微妙的心理动机、怪诞的机遇之偶然的汇聚。——戴锦华 ★这是一个荒诞国度并不罕见的黑幕中的“意外”……“意外”的每一个细节都被重新审视、被各方利用，结果在扑朔迷离之中，绝",
+        "publisher": "南海出版公司",
+        "rating": null,
+        "ratingCount": 11300,
+        "keywords": [
+          "文学",
+          "外国文学"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "“他们把我杀了，韦内姑娘。”他说。",
+          "highlights": 5661
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9415,6 +9038,55 @@
       }
     },
     {
+      "id": "31933731",
+      "type": "ebook",
+      "title": "爆笑吧！心理学大神来了",
+      "author": "迟毓凯",
+      "cover": "https://cdn.weread.qq.com/weread/cover/82/YueWen_31933731/t6_YueWen_31933731.jpg",
+      "link": "https://weread.qq.com/web/reader/133327c071e745231336a6f",
+      "category": "心理-心理学应用",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "在本书中，作者以心理学大神们的奇闻轶事为切入点，用最简单直接的语言和轻松幽默的方式，讲述了心理学的主要学派、发展历史和改变我们生活的重要研究。书中叙述时采用了现代视角，加入富有韵律的字句和戏谑之语，令人捧腹。能够让懂心理学的人了解心理学家背后的鲜活世界和历史细节，让不了解心理学的人爱上心理学。",
+        "publisher": "北京联合出版公司",
+        "rating": null,
+        "ratingCount": 1786,
+        "keywords": [
+          "心理学",
+          "心理",
+          "心理学应用"
+        ],
+        "terms": [
+          {
+            "name": "心理学",
+            "definition": "研究行为、心理过程及其机制的学科。"
+          }
+        ],
+        "quote": {
+          "text": "“一个男人若不会抽烟就不要指望成为心理学家。”",
+          "highlights": 1524
+        },
+        "review": {
+          "text": "用段子拆解心理学，弗洛伊德变梗王，马斯洛需求成脱口秀。专业与搞笑齐飞，笑着学知识，笑着治愈自己——心理学从未如此下饭！",
+          "author": "一梦如是",
+          "stars": 5
+        },
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
       "id": "3300017152",
       "type": "ebook",
       "title": "元认知：如何成为洞悉底层逻辑的思维高手",
@@ -9452,6 +9124,51 @@
         "quote": {
           "text": "一个人想要获得成功，做正确的事远远比正确地做事重要得多。",
           "highlights": 476
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "510909",
+      "type": "ebook",
+      "title": "弗洛伊德9：自我与本我",
+      "author": "[奥]弗洛伊德",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/909/510909/t6_510909.jpg",
+      "link": "https://weread.qq.com/web/reader/c71327f057cbbdc71ea4731",
+      "category": "心理-心理学研究",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "此卷收录四部分内容。《超越快乐原则》修正了弗洛伊德早期的本能学说，第一次提出人存在着死的本能与生的本能，并把这两种作用相反、同时并存的力量的斗争视为整个生命运动历程的决定者。《群体心理学与自我的分析》系统论述了关于“群体的本质就在于它自身存在的力比多联系”的理论。《自我与本我》谈及意识、前意识、潜意识，阐述了自我从本我、超我从自我分化的过程。《抑制、症状与焦虑》是弗洛伊德对压抑与焦虑及心理防御机制关系理论进行修正与补充的主要论著。",
+        "publisher": "九州出版社",
+        "rating": null,
+        "ratingCount": 139,
+        "keywords": [
+          "心理学",
+          "心理",
+          "心理学研究"
+        ],
+        "terms": [
+          {
+            "name": "心理学",
+            "definition": "研究行为、心理过程及其机制的学科。"
+          }
+        ],
+        "quote": {
+          "text": "“因为不管怎么说，朝向某个目标的倾向并不意味着目标的达到，而且因为，一般地说，这个目标只能近似地达到……”",
+          "highlights": 112
         },
         "review": null,
         "checkedOn": "2026-11-23",
@@ -9500,6 +9217,45 @@
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-24",
         "reviewCheckedOn": "2026-11-24"
+      }
+    },
+    {
+      "id": "3300140469",
+      "type": "ebook",
+      "title": "分解工作法：聪明人如何解决复杂问题",
+      "author": "[日]菅原健一",
+      "cover": "https://cdn.weread.qq.com/weread/cover/84/cpplatform_6nk8dczoqqiazys8rvccrf/t6_cpplatform_6nk8dczoqqiazys8rvccrf1744188226.jpg",
+      "link": "https://weread.qq.com/web/reader/66f32ab0813ab9d5eg01997d",
+      "category": "个人成长-人在职场",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "如果上司要求“把本年度的销售额翻倍”，你该怎么办？ 这是一本专为职场人士打造的高效工作指南，旨在帮助读者通过“分解思维”解决复杂问题、提升工作效率、实现职业目标。年轻职场人要想在工作上取得成就，单靠努力是不够的，关键在于运用脑力。无论是个人还是组织，要想解决问题，就必须选择更清晰的思维方法——分解问题。 无论是面对30天的冲刺目标，还是3年的职业规划，本书都能帮你化繁为简，让工作效率提升50%以上。通过实践“分解思维法”，你将不再盲目苦干，而是能够将大目标分解成小目标，逐个击破，让你的努力事半功倍，成为职场中的高效",
+        "publisher": "人民邮电出版社有限公司",
+        "rating": null,
+        "ratingCount": 122,
+        "keywords": [
+          "个人成长",
+          "人在职场"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "所谓“破壁”，是指对模糊的想法或还没找到解决方案的问题进行梳理，提供解决方案。",
+          "highlights": 85
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
       }
     },
     {
@@ -9585,6 +9341,45 @@
       }
     },
     {
+      "id": "812442",
+      "type": "ebook",
+      "title": "曾在天涯",
+      "author": "阎真",
+      "cover": "https://cdn.weread.qq.com/weread/cover/77/YueWen_812442/t6_YueWen_812442.jpg",
+      "link": "https://weread.qq.com/web/reader/c1132bd05c659ac1164b3b9",
+      "category": "精品小说-社会小说",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "在遥远的北美异国，高力伟走过了一段难忘的人生旅程，灵魂的漂泊比躯体的漂泊更令他刻骨铭心。小说对爱情心理的表现达到了相当高的水平，它表明了什么才是纯文学的爱情小说。男女主人公在这个过程中的心理活动表现得丝丝入扣，作者在一个长篇中实现了张爱玲式的心灵细腻性。",
+        "publisher": "人民文学出版社",
+        "rating": null,
+        "ratingCount": 1081,
+        "keywords": [
+          "精品小说",
+          "社会小说"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "现在我知道成熟是怎么一回事了，那就是有勇气正视生存现实沉默的冷漠，就是有力量拒绝真诚的善意的温柔的自我欺骗。",
+          "highlights": 357
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
       "id": "3300172819",
       "type": "ebook",
       "title": "唐代长安与西域文明",
@@ -9624,6 +9419,45 @@
       }
     },
     {
+      "id": "567360",
+      "type": "ebook",
+      "title": "灿烂千阳",
+      "author": "卡勒德·胡赛尼",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/360/567360/t6_567360.jpg",
+      "link": "https://weread.qq.com/web/reader/8e4325c058a8408e4894ef4",
+      "category": "文学-外国文学",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "私生女玛丽雅姆在父亲的宅院门口苦苦守候，回到家却看到因绝望而上吊自杀的母亲。那天是她十五岁的生日，而童年戛然而止。玛丽雅姆随后由父亲安排远嫁喀布尔四十多岁的鞋匠拉希德，几经流产，终因无法生子而长期生活在家暴阴影之下。 十八年后，少女莱拉的父母死于战火，青梅竹马的恋人也在战乱中失踪，举目无亲的莱拉别无选择，被迫嫁给拉希德。两名阿富汗女性各自带着属于不同时代的悲惨回忆，共同经受着战乱、贫困与家庭暴力的重压，心底潜藏着的悲苦与忍耐相互交织，让她们曾经水火不容，又让她们缔结情谊，如母女般相濡以沫。然而，多年的骗局终有被揭穿",
+        "publisher": "上海人民出版社",
+        "rating": null,
+        "ratingCount": 45561,
+        "keywords": [
+          "文学",
+          "外国文学"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "就像指南针总是指向北方一样，男人怪罪的手指总是指向女人。",
+          "highlights": 27296
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
       "id": "3300056380",
       "type": "ebook",
       "title": "从负债2000万到心想事成每一天",
@@ -9657,6 +9491,94 @@
           "highlights": 6138
         },
         "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "811769",
+      "type": "ebook",
+      "title": "动物农场",
+      "author": "乔治·奥威尔",
+      "cover": "https://cdn.weread.qq.com/weread/cover/38/YueWen_811769/t6_YueWen_811769.jpg",
+      "link": "https://weread.qq.com/web/reader/b74324c05c62f9b743e3e8a",
+      "category": "精品小说-社会小说",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "《动物农场》是一部政治寓言体小说，故事描述了一场“动物主义”革命的酝酿、兴起和最终蜕变；一个农庄的动物不堪人类主人的压迫，在猪的带领下起来反抗，赶走了农场主，牲畜们实现了“当家作主”的愿望，农场更名为“动物农场”，奉行“所有动物一律平等”；之后，两只处于领导地位的猪为了权力而互相倾轧，胜利者一方宣布另一方是叛徒、内奸。此后，获取了领导权的猪拥有了越来越大的权力，成为新的特权阶级；动物们稍有不满，便会招致血腥的清洗：农庄的理想被修正为“有的动物较之其他动物更为平等”，动物们又恢复到从前的悲惨状况。",
+        "publisher": "北京联合出版公司",
+        "rating": null,
+        "ratingCount": 9504,
+        "keywords": [
+          "精品小说",
+          "社会小说"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "实际上，他们总是发现，讲话的是谁，他们就会同意谁的。",
+          "highlights": 7956
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "38245897",
+      "type": "ebook",
+      "title": "自卑与超越",
+      "author": "[奥]阿尔弗雷德·阿德勒",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/897/38245897/t6_38245897.jpg",
+      "link": "https://weread.qq.com/web/reader/b37327f072479609b371503",
+      "category": "心理-心理学研究",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "本书是个体心理学奠基人阿尔弗雷德·阿德勒晚期的重要作品。全书从自卑这一基础情感出发，深入剖析其对个人家庭、教育、职业、婚姻、交际等多个领域的影响，以及对童年、青春期、成年等不同人生阶段的阻碍。作者详细分析了影响人格形成的内外因素，为个体的自我认知、兴趣发展、未来规划提供了具体可行的指导性方法。帮助个人发掘潜在能力，摆脱自卑情结与自我局限，成就更有价值的人生。",
+        "publisher": "江苏凤凰文艺出版社",
+        "rating": null,
+        "ratingCount": 168,
+        "keywords": [
+          "心理学",
+          "心理",
+          "心理学研究"
+        ],
+        "terms": [
+          {
+            "name": "心理学",
+            "definition": "研究行为、心理过程及其机制的学科。"
+          }
+        ],
+        "quote": {
+          "text": "境况不能赋予生命任何意义，是我们对境况的解读方式决定了我们的人生。",
+          "highlights": 378
+        },
+        "review": {
+          "text": "一本用于了解社会，了解人类基本情感的基础性图书。可以帮助我们更好的理解这个世界的发展规律，更好的了解自己，找到适合自己的生活方式。",
+          "author": "MK",
+          "stars": 5
+        },
         "checkedOn": "2026-11-23",
         "quoteCheckedOn": "2026-11-23",
         "reviewCheckedOn": "2026-11-23"
@@ -9700,37 +9622,117 @@
         "quoteCheckedOn": "2026-11-24",
         "reviewCheckedOn": "2026-11-24"
       }
+    },
+    {
+      "id": "849134",
+      "type": "ebook",
+      "title": "金色梦乡（同名电影原著）",
+      "author": "伊坂幸太郎",
+      "cover": "https://cdn.weread.qq.com/weread/cover/65/YueWen_849134/t6_YueWen_849134.jpg",
+      "link": "https://weread.qq.com/web/reader/7f132a105cf4ee7f1e8ac79",
+      "category": "精品小说-治愈小说",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "《金色梦乡》是日本知名作家伊坂幸太郎的代表作，讲述了一场一个普通人奇迹般的逃亡。平凡的快递员青柳雅春突然被栽赃为暗杀首相的凶手，无奈开始逃亡。一路上，不起眼的小小善意逐渐汇聚起来，在像巨人般无比强大的敌人面前，如同烟火般绚烂璀璨，帮助青柳在黑暗中前行，做成了几乎不可能做到的奇迹。《金色梦乡》获第5届日本书店大奖、第21届山本周五郎奖，日文版销量突破114万册，堺雅人、竹内结子主演同名电影。对于《金色梦乡》的创作初衷，伊坂幸太郎在访谈中说道：“人类有多不成熟、这个世界有多艰辛，不用说也知道。如果读者读了《金色梦乡》会",
+        "publisher": "南海出版公司",
+        "rating": null,
+        "ratingCount": 17053,
+        "keywords": [
+          "精品小说",
+          "治愈小说"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "青柳雅春低头看了看盖在左手的印章。是一朵可爱的小花，正中间还有字——“做得非常好”。",
+          "highlights": 10127
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
+    },
+    {
+      "id": "852254",
+      "type": "ebook",
+      "title": "秘密：实践版",
+      "author": "朗达·拜恩",
+      "cover": "https://cdn.weread.qq.com/weread/cover/24/YueWen_852254/t6_YueWen_852254.jpg",
+      "link": "https://weread.qq.com/web/reader/c7232bc05d011ec726ea6c8",
+      "category": "个人成长-人生哲学",
+      "finished": false,
+      "lastRead": 0,
+      "progress": 0,
+      "notes": {
+        "highlights": 0,
+        "thoughts": 0,
+        "bookmarks": 0
+      },
+      "excerpts": [],
+      "summary": "",
+      "summary_hash": "",
+      "guide": {
+        "intro": "心灵导师朗达·拜恩力作！集合“秘密”三部曲所有精华，教你21天学会“吸引力法则”！奥普拉、杨澜、毕淑敏、梁晓声、张德芬、大S、范晓萱都在谈论！ 通过一年的时间，朗达拜恩遍访各行各业的佼佼者，并且现身说法告诉你：吸引力法则是可以践行的。了解这个秘密，你就可能做到你想做的事；当你学会这个秘密，你将会知道如何去拥有、成为、或去做你想要的。通过《秘密实践版》的练习，你会知道自己的真实面目。",
+        "publisher": "湖南文艺出版社",
+        "rating": null,
+        "ratingCount": 2968,
+        "keywords": [
+          "个人成长",
+          "人生哲学"
+        ],
+        "terms": [],
+        "quote": {
+          "text": "学会发现事物美好的一面，当你面对逆境时更要如此。我们遭遇的每件事都有助于自己成长，这意味着它们终究是对我们有利的。",
+          "highlights": 6606
+        },
+        "review": null,
+        "checkedOn": "2026-11-23",
+        "quoteCheckedOn": "2026-11-23",
+        "reviewCheckedOn": "2026-11-23"
+      }
     }
   ],
   "stats": {
     "weekly": {
-      "seconds": 30592,
-      "days": 5,
-      "averageSeconds": 6118,
+      "seconds": 30894,
+      "days": 6,
+      "averageSeconds": 5149,
       "readTimes": {
         "1798387200": 8608,
         "1798473600": 15199,
         "1798560000": 3234,
         "1798646400": 2579,
-        "1798732800": 972
+        "1798732800": 972,
+        "1798819200": 302
       },
       "categories": []
     },
     "monthly": {
-      "seconds": 972,
-      "days": 1,
-      "averageSeconds": 972,
+      "seconds": 1274,
+      "days": 2,
+      "averageSeconds": 637,
       "readTimes": {
-        "1798732800": 972
+        "1798732800": 972,
+        "1798819200": 302
       },
       "categories": []
     },
     "annually": {
-      "seconds": 972,
-      "days": 1,
-      "averageSeconds": 972,
+      "seconds": 1274,
+      "days": 2,
+      "averageSeconds": 637,
       "readTimes": {
-        "1798732800": 972,
+        "1798732800": 1274,
         "1801411200": 0,
         "1803830400": 0,
         "1806508800": 0,
@@ -9746,8 +9748,8 @@
       "categories": []
     },
     "overall": {
-      "seconds": 3612241,
-      "days": 820,
+      "seconds": 3612543,
+      "days": 821,
       "averageSeconds": 0,
       "readTimes": {
         "1514736000": 0,
@@ -9759,7 +9761,7 @@
         "1704038400": 1359860,
         "1735660800": 782586,
         "1767196800": 1458912,
-        "1798732800": 972
+        "1798732800": 1274
       },
       "categories": [
         {
