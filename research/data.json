@@ -99,6 +99,22 @@
   "news": [
     {
       "type": "energy",
+      "title": "科华数据在全球PCS（>750 kW）出货量中位居中国品牌第一，巩固了其在公用事业级储能领域的实力",
+      "date": "2027-01-01",
+      "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/"
+    },
+    {
+      "type": "energy",
+      "title": "美国国防部押注于全太阳能动力无人驾驶电动飞机",
+      "date": "2027-01-01",
+      "summary": "The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight. The post US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft appeared first on CleanTechnica .",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/"
+    },
+    {
+      "type": "energy",
       "title": "中国通过恢复电动汽车购买补贴来推动本地汽车销售",
       "date": "2027-01-01",
       "summary": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal combustion engines and domestic bran",
@@ -107,7 +123,7 @@
     },
     {
       "type": "energy",
-      "title": "特斯拉和比亚迪在欧洲市场 34% 的纯电动汽车份额中表现出色——11 月电动汽车销量最新情况",
+      "title": "特斯拉和比亚迪在欧洲市场 34% 的 BEV 份额中表现出色——11 月电动汽车销量更新",
       "date": "2027-01-01",
       "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY). This meant that pure electrics surpassed plugless hybrids (34% share vs 32% sha",
       "source": "CleanTechnica",
@@ -115,7 +131,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "2026年定义氢能的故事",
+      "title": "2026年氢能行业的重要事件",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -155,7 +171,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "德国和奥地利教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较",
+      "title": "德国和奥地利的教师将宝马的氢燃料电池SUV与曼恩的氢内燃机卡车进行比较",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -163,7 +179,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "核心网络持续扩张：下萨克森州三条氢气管道开始施工",
+      "title": "核心网络持续扩张：下萨克森州三条氢气管道开工建设",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -171,7 +187,7 @@
     },
     {
       "type": "hydrogen",
-      "title": "马德里批准为CIEMAT的飞机、船舶和重型车辆氢能和燃料电池研究拨款35万欧元",
+      "title": "马德里批准为CIEMAT的飞机、船舶和重型车辆氢能与燃料电池研究拨款35万欧元",
       "date": "2026-12-31",
       "summary": "",
       "source": "Fuel Cells Works",
@@ -187,7 +203,7 @@
     },
     {
       "type": "papers",
-      "title": "某些阿贝尔六重曲面的基本约化素数有无穷多个",
+      "title": "某些阿贝尔六重集的无限多个基本约简素数",
       "date": "2026-12-31",
       "summary": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding. Elkies proved, by a Euclid-style argument, that $E$ has infinitely many primes of supersingular reduction. Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves wit",
       "source": "arXiv",
@@ -235,7 +251,7 @@
     },
     {
       "type": "papers",
-      "title": "非负曲率二维亚历山大罗夫空间的施泰纳比：归约至平盘扩展定理",
+      "title": "非负曲率二维亚历山大罗夫空间的施泰纳比：归约为平盘扩展定理",
       "date": "2026-12-31",
       "summary": "We reduce the sharp Steiner ratio problem for complete two-dimensional Alexandrov spaces of nonnegative curvature to the intrinsic flat-disk extension theorem of G.~Tong (Theorem~3.1 of his preprint, 19 December 2026), using the boundary-preserving compression constructed by Naya and Innami. Subject",
       "source": "arXiv",
@@ -243,7 +259,7 @@
     },
     {
       "type": "energy",
-      "title": "对于2027年我们将食用的食物，我们应该做出哪些新年计划？",
+      "title": "对于2027年我们将要食用的食物，我们应该做出哪些新年决心？",
       "date": "2026-12-31",
       "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year’s resolutions to set goals ... [continued] The po",
       "source": "CleanTechnica",
@@ -251,7 +267,7 @@
     },
     {
       "type": "energy",
-      "title": "特朗普和国会禁止中国汽车进入美国",
+      "title": "特朗普与国会禁止中国汽车进入美国市场",
       "date": "2026-12-31",
       "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets ...",
       "source": "CleanTechnica",
@@ -272,22 +288,6 @@
       "summary": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans’ increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much of the population is still very uninformed and inexperienced when it comes to electric vehicles,",
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/"
-    },
-    {
-      "type": "energy",
-      "title": "随着欧盟禁令生效，中国的电子甲醇收益将成为俄罗斯的液化天然气损失",
-      "date": "2026-12-31",
-      "summary": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027. The post China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/"
-    },
-    {
-      "type": "energy",
-      "title": "欧洲的氢气管道计划需要进行客户核查",
-      "date": "2026-12-31",
-      "summary": "Europe’s hydrogen pipelines need credible customers. ACER’s evidence tests demand, investment risks and the next EU priority list. The post Europe’s Hydrogen Pipeline Plans Need a Customer Check appeared first on CleanTechnica .",
-      "source": "CleanTechnica",
-      "url": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/"
     },
     {
       "type": "energy",
@@ -323,7 +323,7 @@
     },
     {
       "type": "energy",
-      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气处理的钙钛矿-有机串联组件",
+      "title": "使用自组装分子使宽带隙钙钛矿中的阳离子均匀化，用于空气加工的钙钛矿-有机串联组件",
       "date": "2026-12-21",
       "summary": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with ca",
       "source": "Nature Energy",
@@ -387,7 +387,7 @@
     },
     {
       "type": "energy",
-      "title": "通过混合堆叠实现层状电介质的织构工程，用于高效率的电容储能",
+      "title": "通过混合堆叠实现层状介电材料的织构工程，用于高效率电容储能",
       "date": "2026-12-02",
       "summary": "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02165-9 Achieving both high energy density and high efficiency in dielectric capacitors is limited by the intrinsic trade-off between polarization and breakdown strength. Here the authors decouple these parameters through text",
       "source": "Nature Energy",
@@ -610,5 +610,5 @@
       "url": "https://xie-l.github.io/blog/tech/%E5%88%98%E5%BC%BA%E4%B8%9C%E8%87%AA%E6%88%91%E7%AE%A1%E7%90%86-%E5%AF%B9%E6%88%91%E8%BF%99%E4%B8%AA%E6%B0%A2%E8%83%BD%E7%AE%A1%E5%9F%B9%E7%94%9F%E7%9A%84%E5%90%AF%E7%A4%BA%EF%BC%882026.04%EF%BC%89%EF%BC%88202604%EF%BC%89.html"
     }
   ],
-  "synced_at": "2027-01-01T19:44:34+00:00"
+  "synced_at": "2027-01-02T05:54:32+00:00"
 }
